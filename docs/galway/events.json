@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:28Z",
+ "generated_at": "2026-11-29T07:58Z",
  "failed_sources": [
   "Galway City Museum"
  ],
@@ -14,7 +14,7 @@
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 43
+  "galway_city_museum": 44
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -64,111 +64,6 @@
    "category": "Exhibition",
    "id": "139595c4326c",
    "first_seen": "2026-09-27"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Name In LIghts",
-   "date": "2026-11-27",
-   "end_date": "2026-11-28",
-   "url": "https://tht.ie/4889/name-in-lights",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173668913",
-   "category": "Community",
-   "id": "e18c86989068",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Monroe's Late Night Venue: DJ Flako",
-   "date": "2026-11-28",
-   "time": "Doors 11pm",
-   "url": "https://monroes.ie/products/monroes-late-night-venue-dj-flako-4",
-   "category": "Music",
-   "id": "31a9c3396414",
-   "first_seen": "2026-11-11"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Robbie Monaghan",
-   "date": "2026-11-28",
-   "time": "Doors 7.30pm",
-   "url": "https://monroes.ie/products/robbie-monaghan",
-   "category": "Music",
-   "id": "a31773dd9443",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Noughties - Postponed",
-   "date": "2026-11-28",
-   "time": "Doors 10pm",
-   "url": "https://monroes.ie/products/noughty-1",
-   "category": "Music",
-   "id": "86d861f57d18",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Last Orders",
-   "date": "2026-11-28",
-   "time": "11:30pm",
-   "url": "https://roisindubh.net/listings/last-orders-2026-11-28-233000-81347",
-   "category": "Music",
-   "id": "47f1a42a64d3",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Pa Sheehy",
-   "date": "2026-11-28",
-   "time": "7:30pm",
-   "url": "https://roisindubh.net/listings/pa-sheehy-2026-11-28-193000-81224",
-   "category": "Music",
-   "id": "2f22a4a5d8d2",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "TechnoParty!",
-   "date": "2026-11-28",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/technoparty%21-2026-11-28-230000-81895",
-   "category": "Music",
-   "id": "c865d44a5522",
-   "first_seen": "2026-11-11"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Powerhaus",
-   "date": "2026-11-28",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/powerhuas-2026-11-28-230000-81115",
-   "category": "Music",
-   "id": "c31556bb4307",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "gfs",
@@ -928,6 +823,7 @@
    "time": "7pm",
    "url": "https://www.leisureland.ie/calendar/tommy-tiernan-world-tour-of-galway-2/",
    "category": "Comedy",
+   "sold_out": true,
    "merged_from": [
     "leisureland",
     "roisindubh"
@@ -1529,6 +1425,20 @@
    "category": "Music",
    "id": "4e5d88699aa6",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Sunflower Sessions Presents The Winter Solstice Ball",
+   "date": "2026-12-21",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/sunflower-sessions-presents-the-winter-solstice-ball-2026-12-21-193000-81936",
+   "booking_url": "https://www.eventbrite.ie/e/sunflower-sessions-winter-solstice-ball-tickets-2005366368792",
+   "category": "Music",
+   "id": "62aa9801f0fd",
+   "first_seen": "2026-11-29"
   },
   {
    "source": "roisindubh",
@@ -3233,6 +3143,19 @@
    "category": "Music, Classical",
    "id": "e51f6678ae9a",
    "first_seen": "2026-11-11"
+  },
+  {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Full Irish",
+   "date": "2027-03-05",
+   "url": "https://tht.ie/4960/the-full-irish",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670280",
+   "category": "Musical",
+   "id": "8f4ff387e9b6",
+   "first_seen": "2026-11-29"
   },
   {
    "source": "roisindubh",
