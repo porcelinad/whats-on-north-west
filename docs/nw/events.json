@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T07:39Z",
+ "generated_at": "2026-11-29T07:16Z",
  "failed_sources": [
   "Hawk's Well Theatre",
   "The Model"
@@ -7,7 +7,7 @@
  "source_last_run": {
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
-  "eaf": "2026-11-22T06:39Z",
+  "eaf": "2026-11-29T07:16Z",
   "hawkswell": "2026-11-01T02:14Z",
   "craftmonth_donegal": "2026-11-27T08:17Z",
   "craftmonth_derry": "2026-11-27T08:17Z",
@@ -17,19 +17,19 @@
   "craftmonth_tyrone": "2026-11-27T08:17Z",
   "craftmonth_fermanagh": "2026-11-27T08:17Z",
   "heritageweek": "2026-11-27T08:17Z",
-  "allingham": "2026-11-26T08:07Z",
+  "allingham": "2026-11-29T07:16Z",
   "fomhair": "2026-11-27T08:17Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 3,
+  "abbey": 4,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 25,
+  "hawkswell": 26,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -42,7 +42,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 62,
+  "themodel": 63,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -370,20 +370,6 @@
    "first_seen": "2026-09-24"
   },
   {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Frozen: The Musical",
-   "date": "2026-11-24",
-   "end_date": "2026-11-28",
-   "url": "https://angrianan.com/event/frozen-the-musical/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873666467",
-   "category": "Theatre",
-   "id": "517906038277",
-   "first_seen": "2026-07-31"
-  },
-  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -409,97 +395,6 @@
    "category": "Panto",
    "id": "12670eb3048d",
    "first_seen": "2026-09-09"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Glenshane Forest",
-   "town": "Limavady",
-   "county": "Derry",
-   "title": "The Antrim Rambler Guided Walks: The Glenshane Circuit in County Derry",
-   "date": "2026-11-28",
-   "time": "10:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/the-antrim-rambler-guided-walks-the-glenshane-circuit-in-county-derry/",
-   "category": null,
-   "id": "7901a9635c53",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Palestinian Culture Night",
-   "date": "2026-11-28",
-   "time": "6:30 pm",
-   "url": "https://regionalculturalcentre.com/events/palestinian-culture-night/",
-   "category": "Music",
-   "merged_from": [
-    "rcc"
-   ],
-   "id": "39799fc2ab47",
-   "first_seen": "2026-11-11"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "RCC Make! Photography with Declan Devlin",
-   "date": "2026-11-28",
-   "time": "2:00 pm",
-   "url": "https://regionalculturalcentre.com/events/rcc-make-photography-with-declan-devlin/",
-   "category": "Workshop",
-   "id": "f95ed0c2875f",
-   "first_seen": "2026-08-05"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Steelstown GAC presents&#8230; The City Quid Games",
-   "date": "2026-11-28",
-   "url": "https://www.saintcolumbshall.com/whatson/steelstown-gac-presents-the-city-quid-games/",
-   "category": null,
-   "id": "1ac66dc78200",
-   "first_seen": "2026-09-19"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Let It Be – The Music of The Beatles",
-   "date": "2026-11-28",
-   "time": "8:00pm",
-   "url": "https://struleartscentre.co.uk/show/let-it-be-the-music-of-the-beatles/",
-   "category": "Music",
-   "id": "28451598f528",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "playhouse",
-   "venue": "The Playhouse",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Gearóid Farrelly: No Pressure",
-   "date": "2026-11-28",
-   "url": "https://www.derryplayhouse.co.uk/event/gearoid-farrelly-no-pressure",
-   "category": null,
-   "id": "31ab60b198e4",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "playhouse",
-   "venue": "The Playhouse",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Wreath Making Workshop",
-   "date": "2026-11-28",
-   "url": "https://www.derryplayhouse.co.uk/event/wreath-making-workshop",
-   "category": null,
-   "id": "602f1a85b831",
-   "first_seen": "2026-11-07"
   },
   {
    "source": "an_grianan",
@@ -733,6 +628,7 @@
    "time": "7:30pm",
    "url": "https://struleartscentre.co.uk/show/community-carol-service/",
    "category": "Music",
+   "sold_out": true,
    "id": "5250783a114e",
    "first_seen": "2026-10-10"
   },
@@ -3623,20 +3519,6 @@
    "first_seen": "2026-10-25"
   },
   {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Emily Waszak – Cailleach Dhubh",
-   "date": "2027-10-17",
-   "end_date": "2026-11-28",
-   "time": "1:00 pm",
-   "url": "https://regionalculturalcentre.com/exhibitions/emily-waszak/",
-   "category": "Exhibition",
-   "id": "fb8bf411af05",
-   "first_seen": "2026-10-25"
-  },
-  {
    "source": "eventbrite_donegal",
    "venue": "The Nesbitt Arms Boutique Hotel",
    "town": "Ardara",
@@ -4246,6 +4128,32 @@
    "category": null,
    "id": "94a7f9495ffb",
    "first_seen": "2026-11-28"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "St.John Bosco Centre",
+   "town": "Donegal Town",
+   "county": "Donegal",
+   "title": "ANAM - Traditional Irish Music, Song and Dance Show",
+   "date": "2027-11-21",
+   "time": "20:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/anam-traditional-irish-music-song-and-dance-show/",
+   "category": null,
+   "id": "88663c24878d",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "The Old Courthouse",
+   "town": "Lifford",
+   "county": "Donegal",
+   "title": "Tanya McCole",
+   "date": "2027-11-21",
+   "time": "20:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/tanya-mccole/",
+   "category": null,
+   "id": "34aa16d10c61",
+   "first_seen": "2026-11-29"
   }
  ]
 }
