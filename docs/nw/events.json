@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-11-29T07:16Z",
+ "generated_at": "2026-11-30T08:06Z",
  "failed_sources": [
+  "Abbey Arts Centre",
   "Hawk's Well Theatre",
   "The Model"
  ],
@@ -9,27 +10,27 @@
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-11-29T07:16Z",
   "hawkswell": "2026-11-01T02:14Z",
-  "craftmonth_donegal": "2026-11-27T08:17Z",
-  "craftmonth_derry": "2026-11-27T08:17Z",
-  "craftmonth_derry_city": "2026-11-27T08:17Z",
-  "craftmonth_leitrim": "2026-11-27T08:17Z",
-  "craftmonth_sligo": "2026-11-27T08:17Z",
-  "craftmonth_tyrone": "2026-11-27T08:17Z",
-  "craftmonth_fermanagh": "2026-11-27T08:17Z",
-  "heritageweek": "2026-11-27T08:17Z",
+  "craftmonth_donegal": "2026-11-30T08:06Z",
+  "craftmonth_derry": "2026-11-30T08:06Z",
+  "craftmonth_derry_city": "2026-11-30T08:06Z",
+  "craftmonth_leitrim": "2026-11-30T08:06Z",
+  "craftmonth_sligo": "2026-11-30T08:06Z",
+  "craftmonth_tyrone": "2026-11-30T08:06Z",
+  "craftmonth_fermanagh": "2026-11-30T08:06Z",
+  "heritageweek": "2026-11-30T08:06Z",
   "allingham": "2026-11-29T07:16Z",
-  "fomhair": "2026-11-27T08:17Z"
+  "fomhair": "2026-11-30T08:06Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 4,
+  "abbey": 5,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 26,
+  "hawkswell": 27,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -42,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 63,
+  "themodel": 64,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -356,19 +357,6 @@
   "https://www.balorartscentre.com/?event=the-ghostlight-sessions-november-2026": "Now in it’s 9th year The Ghostlight Sessions is one of the country’s longest running established original emerging music nights. Each night features 3 30 minute sets performed by some of Ireland’s best new musical talent. November’s Ghostlight is the final one of 2026. We’re excited to introduce Heron Red and Porter Boys Social Club while our resident MC Dean Maywood also takes the spotlight."
  },
  "events": [
-  {
-   "source": "nervecentre",
-   "venue": "Nerve Centre & Brunswick Moviebowl",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Foyle Film Festival 2026",
-   "date": "2026-11-18",
-   "end_date": "2026-11-29",
-   "url": "https://nervecentre.org/whats-on/foyle-film-festival-2026",
-   "category": "Film",
-   "id": "230367e68313",
-   "first_seen": "2026-09-24"
-  },
   {
    "source": "playhouse",
    "venue": "The Playhouse",
@@ -902,6 +890,18 @@
    "category": null,
    "id": "0df145f9aa90",
    "first_seen": "2026-09-19"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Ocean with David Attenborough – Leitrim Environmental Network",
+   "date": "2026-12-15",
+   "url": "https://www.thedock.ie/whats-on/ocean-with-david-attenborough",
+   "category": "Film",
+   "id": "8158626aadf2",
+   "first_seen": "2026-11-30"
   },
   {
    "source": "ardhowen",
