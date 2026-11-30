@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:58Z",
+ "generated_at": "2026-11-30T09:00Z",
  "failed_sources": [
   "Galway City Museum"
  ],
@@ -14,7 +14,7 @@
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 44
+  "galway_city_museum": 45
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -25,46 +25,6 @@
   "https://tht.ie/4927/rituals-of-the-sidhe": "Circle of Life Garden, Salthill"
  },
  "events": [
-  {
-   "source": "mick_lally",
-   "venue": "Mick Lally Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Shamtown",
-   "date": "2026-11-15",
-   "end_date": "2026-11-29",
-   "url": "https://www.druid.ie/about/the-mick-lally-theatre/whats-on/shamtown",
-   "category": "Theatre",
-   "id": "a425af52264c",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "tht",
-   "venue": "The Mick Lally Theatre, Druid Lane",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Shamtown - A Musical Show",
-   "date": "2026-11-15",
-   "end_date": "2026-11-29",
-   "url": "https://tht.ie/4810/shamtown-a-musical-show",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173667297",
-   "category": "Theatre",
-   "id": "be205868b430",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "source": "tht",
-   "venue": "Black Box Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "LEO Galway's Annual Local Food & Craft Gift Fair 2026",
-   "date": "2026-11-24",
-   "end_date": "2026-11-29",
-   "url": "https://tht.ie/4873/galway-annual-local-food-craft-gift-fair-2026",
-   "category": "Exhibition",
-   "id": "139595c4326c",
-   "first_seen": "2026-09-27"
-  },
   {
    "source": "gfs",
    "venue": "Eye Cinema",
@@ -78,68 +38,6 @@
    "category": "Film",
    "id": "c0fb0f993e96",
    "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "John Conneely Inc.",
-   "date": "2026-11-29",
-   "time": "11:59pm",
-   "url": "https://roisindubh.net/listings/john-conneely-inc.-2026-11-29-235900-80902",
-   "category": "Music",
-   "id": "709645ba12fe",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Open Mic Night",
-   "date": "2026-11-29",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/open-mic-night-2026-11-29-200000-81030",
-   "category": "Music",
-   "id": "fc076efcccdb",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Seán Ronayne : Untold Sounds",
-   "date": "2026-11-29",
-   "time": "2pm & 8pm",
-   "url": "https://roisindubh.net/listings/se%C3%A1n-ronayne-untold-sounds-2026-11-29-140000-81720",
-   "sessions": [
-    {
-     "time": "2pm",
-     "url": "https://roisindubh.net/listings/se%C3%A1n-ronayne-untold-sounds-2026-11-29-140000-81720"
-    },
-    {
-     "time": "8pm",
-     "url": "https://roisindubh.net/listings/se%C3%A1n-ronayne-untold-sounds-2026-11-29-200000-81692"
-    }
-   ],
-   "category": "Music",
-   "id": "f4967d191e98",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Mike Denver with Guest Claudia Buckley",
-   "date": "2026-11-29",
-   "url": "https://tht.ie/4855/mike-denver-with-guest-claudia-buckley",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173668536",
-   "category": "Music",
-   "id": "dc7521d62969",
-   "first_seen": "2026-09-27"
   },
   {
    "source": "leisureland",
@@ -386,7 +284,6 @@
    "date": "2026-12-04",
    "time": "7pm",
    "url": "https://roisindubh.net/listings/the-undertones-2026-12-04-190000-80553",
-   "sold_out": true,
    "category": "Music",
    "id": "cb1d3d06000a",
    "first_seen": "2026-10-04"
@@ -2197,6 +2094,19 @@
    "first_seen": "2026-10-18"
   },
   {
+   "source": "monroes",
+   "venue": "Monroe's Live",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Drag Brunch",
+   "date": "2027-01-30",
+   "time": "Doors 3pm",
+   "url": "https://monroes.ie/products/drag-brunch-22",
+   "category": "Music",
+   "id": "9c7f0907b4d6",
+   "first_seen": "2026-11-30"
+  },
+  {
    "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
@@ -2941,6 +2851,19 @@
    "category": "Music",
    "id": "16d0a765a4e5",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "monroes",
+   "venue": "Monroe's Live",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Lindisfarne",
+   "date": "2027-02-25",
+   "time": "Doors 8pm",
+   "url": "https://monroes.ie/products/lindisfarne",
+   "category": "Music",
+   "id": "28c3eeb54c66",
+   "first_seen": "2026-11-30"
   },
   {
    "source": "roisindubh",
@@ -3733,6 +3656,19 @@
    "category": "Comedy",
    "id": "93916bd48417",
    "first_seen": "2026-09-27"
+  },
+  {
+   "source": "monroes",
+   "venue": "Monroe's Live",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Noughties",
+   "date": "2027-04-03",
+   "time": "Doors 9pm",
+   "url": "https://monroes.ie/products/noughty-1",
+   "category": "Music",
+   "id": "19990b1efdf7",
+   "first_seen": "2026-11-30"
   },
   {
    "source": "roisindubh",
@@ -4800,6 +4736,7 @@
    "date": "2027-06-26",
    "time": "8pm",
    "url": "https://roisindubh.net/listings/wednesday-2027-06-26-200000-81899",
+   "sold_out": true,
    "category": "Music",
    "id": "ee6ffb30b020",
    "first_seen": "2026-11-18"
