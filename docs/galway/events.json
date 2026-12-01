@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T09:00Z",
+ "generated_at": "2026-12-01T16:40Z",
  "failed_sources": [
   "Galway City Museum"
  ],
@@ -14,7 +14,7 @@
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 45
+  "galway_city_museum": 46
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -25,50 +25,6 @@
   "https://tht.ie/4927/rituals-of-the-sidhe": "Circle of Life Garden, Salthill"
  },
  "events": [
-  {
-   "source": "gfs",
-   "venue": "Eye Cinema",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "All That's Left of You (Galway Film Society)",
-   "date": "2026-11-29",
-   "end_date": "2026-11-30",
-   "time": "Sunday 5pm and 8pm, Monday 6:30pm (Open Caption)",
-   "url": "https://www.tickettailor.com/events/galwayfilmsociety/2417450",
-   "category": "Film",
-   "id": "c0fb0f993e96",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "leisureland",
-   "venue": "Leisureland",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Aaron Rowe",
-   "date": "2026-11-30",
-   "time": "7pm",
-   "url": "https://www.leisureland.ie/calendar/aaron-rowe/",
-   "category": "Music",
-   "merged_from": [
-    "leisureland",
-    "roisindubh"
-   ],
-   "id": "b81457c00e77",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Outpost Comedy Club: Where'd You Get The Notions?",
-   "date": "2026-11-30",
-   "time": "Doors 8pm",
-   "url": "https://monroes.ie/products/outpost-comedy-club-27",
-   "category": "Comedy",
-   "id": "9ba28189e228",
-   "first_seen": "2026-10-18"
-  },
   {
    "source": "taibhdhearc",
    "venue": "An Taibhdhearc",
@@ -1072,19 +1028,6 @@
    "first_seen": "2026-10-04"
   },
   {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Kieran Corrigan: TRAUMA",
-   "date": "2026-12-17",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/kieran-corrigan-trauma-2026-12-17-200000-81928",
-   "category": "Comedy",
-   "id": "2ae607e4269c",
-   "first_seen": "2026-11-27"
-  },
-  {
    "source": "leisureland",
    "venue": "Leisureland",
    "town": "Galway City",
@@ -1336,6 +1279,19 @@
    "category": "Music",
    "id": "62aa9801f0fd",
    "first_seen": "2026-11-29"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "A Christmas KARL",
+   "date": "2026-12-22",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/a-christmas-karl-2026-12-22-200000-81938",
+   "category": "Comedy",
+   "id": "11b8678b77b1",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "roisindubh",
@@ -2082,6 +2038,19 @@
    "first_seen": "2026-10-04"
   },
   {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Máirtín Ó Connor Trio",
+   "date": "2027-01-29",
+   "url": "https://tht.ie/4971/mandaacuteirtandiacuten-andoacute-connor-trio",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670356",
+   "category": "Music",
+   "id": "a6357a6d38a8",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "taibhdhearc",
    "venue": "An Taibhdhearc",
    "town": "Galway City",
@@ -2315,6 +2284,19 @@
    "first_seen": "2026-09-27"
   },
   {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh (Top Bar)",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Kieran Corrigan: TRAUMA",
+   "date": "2027-02-05",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/kieran-corrigan-trauma-2027-02-05-193000-81928",
+   "category": "Comedy",
+   "id": "29e86825c191",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "tht",
    "venue": "Town Hall Theatre",
    "town": "Galway City",
@@ -2417,6 +2399,19 @@
    "category": "Music",
    "id": "32ec2f4f3a40",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Pilgrims",
+   "date": "2027-02-07",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/pilgrims-2027-02-07-200000-81943",
+   "category": "Music",
+   "id": "45036e03809a",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "tht",
@@ -2630,6 +2625,19 @@
    "category": "Music",
    "id": "d3ba5c513479",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Human Voice",
+   "date": "2027-02-15",
+   "url": "https://tht.ie/4972/the-human-voice",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670297",
+   "category": "Theatre",
+   "id": "31ea449ef428",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "roisindubh",
@@ -3076,7 +3084,7 @@
    "date": "2027-03-05",
    "url": "https://tht.ie/4960/the-full-irish",
    "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670280",
-   "category": "Musical",
+   "category": "Community",
    "id": "8f4ff387e9b6",
    "first_seen": "2026-11-29"
   },
@@ -3210,6 +3218,19 @@
    "category": "Theatre",
    "id": "b8abdd601048",
    "first_seen": "2026-11-26"
+  },
+  {
+   "source": "monroes",
+   "venue": "Monroe's Live",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Ryan Sheridan",
+   "date": "2027-03-12",
+   "time": "Doors 7pm",
+   "url": "https://monroes.ie/products/ryan-sheridan",
+   "category": "Music",
+   "id": "22258ef355b1",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "roisindubh",
@@ -3398,6 +3419,19 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
+   "title": "Groev",
+   "date": "2027-03-20",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/groev-2027-03-20-200000-81918",
+   "category": "Music",
+   "id": "4ee371a37994",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
    "title": "Last Orders",
    "date": "2027-03-20",
    "time": "11:30pm",
@@ -3556,6 +3590,19 @@
   },
   {
    "source": "roisindubh",
+   "venue": "Róisín Dubh (Top Bar)",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Sue Collins: In The Now",
+   "date": "2027-03-27",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/sue-collins-in-the-now-2027-03-27-193000-81937",
+   "category": "Comedy",
+   "id": "2a916a9b08c7",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
@@ -3591,6 +3638,19 @@
    "category": "Sport",
    "id": "3c4ca246ac77",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Maicín",
+   "date": "2027-04-01",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/maic%C3%ADn-2027-04-01-200000-81930",
+   "category": "Music",
+   "id": "c27e787b71b4",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "tht",
@@ -4736,7 +4796,6 @@
    "date": "2027-06-26",
    "time": "8pm",
    "url": "https://roisindubh.net/listings/wednesday-2027-06-26-200000-81899",
-   "sold_out": true,
    "category": "Music",
    "id": "ee6ffb30b020",
    "first_seen": "2026-11-18"
@@ -4847,6 +4906,19 @@
   },
   {
    "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Fat Freddy's Drop",
+   "date": "2027-07-16",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/fat-freddys-drop-2027-07-16-190000-81932",
+   "category": "Music",
+   "id": "c5c5bd21bc78",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
@@ -4880,9 +4952,23 @@
    "date": "2027-07-23",
    "time": "7pm",
    "url": "https://roisindubh.net/listings/block-rockin-beats-2027-07-23-190000-81909",
+   "sold_out": true,
    "category": "Music",
    "id": "bbc654914e04",
    "first_seen": "2026-11-17"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Saw Doctors",
+   "date": "2027-07-24",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/the-saw-doctors-2027-07-24-190000-81939",
+   "category": "Music",
+   "id": "9273f5fa0cb5",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "tht",
@@ -4963,6 +5049,19 @@
    "first_seen": "2026-10-21"
   },
   {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Declan O'Rourke - Oceanic",
+   "date": "2027-10-01",
+   "url": "https://tht.ie/4963/declan-orourke-oceanic",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670274",
+   "category": "Music",
+   "id": "a66fecfc14d3",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
@@ -5017,6 +5116,19 @@
   },
   {
    "source": "tht",
+   "venue": "Black Box Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Aimee Carty",
+   "date": "2027-10-30",
+   "url": "https://tht.ie/4958/aimee-carty",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670271",
+   "category": "Music",
+   "id": "d9db12a83aa9",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "tht",
    "venue": "Town Hall Theatre",
    "town": "Galway City",
    "county": "Galway",
@@ -5042,17 +5154,17 @@
    "first_seen": "2026-11-14"
   },
   {
-   "source": "leisureland",
-   "venue": "Leisureland",
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
-   "title": "Hothouse Flowers with Something Happens",
-   "date": "2027-11-18",
+   "title": "Bounce",
+   "date": "2027-11-08",
    "time": "8pm",
-   "url": "https://www.leisureland.ie/calendar/hothouse-flowers-with-something-happens/",
+   "url": "https://roisindubh.net/listings/bounce-2027-11-08-200000-81597",
    "category": "Music",
-   "id": "5b9f21d48cc3",
-   "first_seen": "2026-11-28"
+   "id": "772ce74f30ab",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "tht",
@@ -5066,6 +5178,19 @@
    "category": "Music",
    "id": "508d4af41527",
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "leisureland",
+   "venue": "Leisureland",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Hothouse Flowers with Something Happens",
+   "date": "2027-12-18",
+   "time": "8pm",
+   "url": "https://www.leisureland.ie/calendar/hothouse-flowers-with-something-happens/",
+   "category": "Music",
+   "id": "f01e3536430e",
+   "first_seen": "2026-12-01"
   }
  ]
 }
