@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:06Z",
+ "generated_at": "2026-12-01T15:58Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -25,12 +25,12 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 5,
+  "abbey": 6,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 27,
+  "hawkswell": 28,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 64,
+  "themodel": 65,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -616,7 +616,6 @@
    "time": "7:30pm",
    "url": "https://struleartscentre.co.uk/show/community-carol-service/",
    "category": "Music",
-   "sold_out": true,
    "id": "5250783a114e",
    "first_seen": "2026-10-10"
   },
@@ -1595,13 +1594,13 @@
    "venue": "Strule Arts Centre",
    "town": "Omagh",
    "county": "Tyrone",
-   "title": "The Youth Of Country Music",
+   "title": "Country Music Spectacular",
    "date": "2027-01-20",
    "time": "8:00pm",
    "url": "https://struleartscentre.co.uk/show/the-youth-of-country-music/",
    "category": "Music",
-   "id": "e81a7a89bb6f",
-   "first_seen": "2026-11-12"
+   "id": "a23565a8ef67",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "thedock",
@@ -1694,6 +1693,18 @@
    "category": null,
    "id": "452b65b30def",
    "first_seen": "2026-11-26"
+  },
+  {
+   "source": "st_columbs",
+   "venue": "St Columb's Hall",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Cool Discs Presents, Amble (Second Show) &#8220;Love and All Its Wares&#8221;",
+   "date": "2027-01-24",
+   "url": "https://www.saintcolumbshall.com/whatson/cool-discs-presents-amble-second-show-love-and-all-its-wares/",
+   "category": null,
+   "id": "db46cc2862f2",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "an_grianan",
@@ -3088,6 +3099,18 @@
    "first_seen": "2026-08-01"
   },
   {
+   "source": "ardhowen",
+   "venue": "Ardhowen Theatre",
+   "town": "Enniskillen",
+   "county": "Fermanagh",
+   "title": "Conal Gallen – Over and Out",
+   "date": "2027-05-08",
+   "url": "https://ardhowen.com/show/conal-gallen-over-and-out/",
+   "category": "Comedy",
+   "id": "1936ae145361",
+   "first_seen": "2026-12-01"
+  },
+  {
    "source": "balor",
    "venue": "Balor Arts Centre",
    "town": "Ballybofey",
@@ -3306,6 +3329,19 @@
    "category": "Music",
    "id": "91c565554d12",
    "first_seen": "2026-10-10"
+  },
+  {
+   "source": "ardhowen",
+   "venue": "Ardhowen Theatre",
+   "town": "Enniskillen",
+   "county": "Fermanagh",
+   "title": "The Illegals with Niamh Kavanagh",
+   "date": "2027-06-26",
+   "time": "8:00pm",
+   "url": "https://ardhowen.com/show/the-illegals-with-niamh-kavanagh/",
+   "category": "Music",
+   "id": "e49ef83289a2",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "an_grianan",
