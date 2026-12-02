@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:58Z",
+ "generated_at": "2026-12-02T21:28Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -18,19 +18,19 @@
   "craftmonth_tyrone": "2026-11-30T08:06Z",
   "craftmonth_fermanagh": "2026-11-30T08:06Z",
   "heritageweek": "2026-11-30T08:06Z",
-  "allingham": "2026-11-29T07:16Z",
+  "allingham": "2026-12-02T21:28Z",
   "fomhair": "2026-11-30T08:06Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 6,
+  "abbey": 7,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 28,
+  "hawkswell": 29,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 65,
+  "themodel": 66,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -383,45 +383,6 @@
    "category": "Panto",
    "id": "12670eb3048d",
    "first_seen": "2026-09-09"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Romeo & Juliet – Ballet Ireland",
-   "date": "2026-12-01",
-   "url": "https://angrianan.com/event/romeo-juliet-ballet-ireland/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873664991/events/128652639/seats?zone=Default",
-   "category": "Theatre",
-   "id": "fe4c1ba8ac36",
-   "first_seen": "2026-07-14"
-  },
-  {
-   "source": "balor",
-   "venue": "Balor Arts Centre",
-   "town": "Ballybofey",
-   "county": "Donegal",
-   "title": "Found Drowned - The Mysterious Death of Bella Brooks",
-   "date": "2026-12-01",
-   "time": "8:00 pm",
-   "url": "https://www.balorartscentre.com/?event=found-drowned-the-mysterious-death-of-bella-brooks-2",
-   "category": "Drama",
-   "id": "a036995db5c0",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Claudia Buckley’s Country Christmas",
-   "date": "2026-12-02",
-   "time": "8:00pm",
-   "url": "https://struleartscentre.co.uk/show/claudia-buckleys-country-christmas/",
-   "category": "Music",
-   "id": "06114ce59468",
-   "first_seen": "2026-09-29"
   },
   {
    "source": "an_grianan",
@@ -1875,6 +1836,18 @@
    "first_seen": "2026-09-30"
   },
   {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "The Trees – Conversations on Books",
+   "date": "2027-01-30",
+   "url": "https://www.thedock.ie/whats-on/the-trees",
+   "category": "Literature",
+   "id": "8d955936b12f",
+   "first_seen": "2026-12-02"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -2423,6 +2396,18 @@
    "category": "Musical",
    "id": "c0c3fdd1d7ad",
    "first_seen": "2026-10-21"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "TRAD – Classic Cinema",
+   "date": "2027-03-03",
+   "url": "https://www.thedock.ie/whats-on/trad",
+   "category": "Film",
+   "id": "19c44c7b4961",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "balor",
@@ -3059,6 +3044,19 @@
    "category": "Drama",
    "id": "5251a4737dc6",
    "first_seen": "2026-11-28"
+  },
+  {
+   "source": "balor",
+   "venue": "Balor Arts Centre",
+   "town": "Ballybofey",
+   "county": "Donegal",
+   "title": "John Colleary - Mighty Quack",
+   "date": "2027-04-30",
+   "time": "8:00 pm",
+   "url": "https://www.balorartscentre.com/?event=john-colleary-mighty-quack",
+   "category": "Comedy",
+   "id": "d217de448f76",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "strule",
