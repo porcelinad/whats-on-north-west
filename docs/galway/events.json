@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:40Z",
+ "generated_at": "2026-12-02T22:04Z",
  "failed_sources": [
   "Galway City Museum"
  ],
@@ -14,7 +14,7 @@
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 46
+  "galway_city_museum": 47
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -37,70 +37,6 @@
    "category": "Theatre, Irish Language",
    "id": "e4862b97b592",
    "first_seen": "2026-10-24"
-  },
-  {
-   "source": "tht",
-   "venue": "Black Box Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Scléip Gael Linn - Réamhbhabhta Chúige Chonnacht",
-   "date": "2026-12-01",
-   "url": "https://tht.ie/4875/scleip-gael-linn",
-   "category": "Community",
-   "id": "e58bbeee67fe",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Songwriters Open Mic",
-   "date": "2026-12-01",
-   "time": "Sign up from 7.30pm - 8pm",
-   "url": "https://monroes.ie/products/songwriters-open-mic-copy-15",
-   "category": "Music",
-   "id": "d0c73ed38d96",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Silent Disco On Tuesdays",
-   "date": "2026-12-01",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/silent-disco-on-tuesdays-2026-12-01-230000-81460",
-   "category": "Music",
-   "id": "248d78af493c",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Tuesday Comedy Showcase with Breda Larkin",
-   "date": "2026-12-01",
-   "time": "8:30pm",
-   "url": "https://roisindubh.net/listings/tuesday-comedy-showcase-with-breda-larkin-2026-12-01-203000-81878",
-   "category": "Comedy",
-   "id": "78fdd00c6164",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "source": "galway_city_museum",
-   "venue": "Westside Resource Centre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Westside Talk: Medieval Pilgrims from Galway to Santiago de Compostela with Dr Bernadette Cunningham",
-   "date": "2026-12-01",
-   "time": "10:45am",
-   "url": "https://galwaycitymuseum.ie/event/westside-talk-medieval-pilgrims-from-galway-to-santiago-de-compostela-with-dr-bernadette-cunningham/",
-   "category": "Westside Talk",
-   "id": "eb7cf9044637",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "roisindubh",
@@ -1285,13 +1221,13 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
-   "title": "A Christmas KARL",
+   "title": "A Christmas KARL feat. David McSavage & Karl Spain",
    "date": "2026-12-22",
    "time": "8pm",
-   "url": "https://roisindubh.net/listings/a-christmas-karl-2026-12-22-200000-81938",
+   "url": "https://roisindubh.net/listings/a-christmas-karl-feat.-david-mcsavage-and-karl-spain-2026-12-22-200000-81938",
    "category": "Comedy",
-   "id": "11b8678b77b1",
-   "first_seen": "2026-12-01"
+   "id": "40dd13e61c5a",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "roisindubh",
@@ -1582,6 +1518,19 @@
   },
   {
    "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Torann : Gama Bomb & Slomatics",
+   "date": "2027-01-09",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/torann-gama-bomb-and-slomatics-2027-01-09-200000-81922",
+   "category": "Music",
+   "id": "1bd7cb9491df",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "roisindubh",
    "venue": "Róisín Dubh (Top Bar)",
    "town": "Galway City",
    "county": "Galway",
@@ -1765,6 +1714,19 @@
    "first_seen": "2026-10-04"
   },
   {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Catalpa",
+   "date": "2027-01-19",
+   "url": "https://tht.ie/4964/catalpa",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670337",
+   "category": "Theatre",
+   "id": "68a2cf62c4aa",
+   "first_seen": "2026-12-02"
+  },
+  {
    "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
@@ -1789,6 +1751,20 @@
    "category": "Comedy",
    "id": "52914b12ff27",
    "first_seen": "2026-09-27"
+  },
+  {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Catalpalyst",
+   "date": "2027-01-20",
+   "end_date": "2027-01-21",
+   "url": "https://tht.ie/4965/the-catalpalyst",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670343",
+   "category": "Theatre",
+   "id": "600a175e6ed4",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "roisindubh",
@@ -1828,6 +1804,19 @@
    "category": "Music",
    "id": "1f8798990200",
    "first_seen": "2026-09-27"
+  },
+  {
+   "source": "tht",
+   "venue": "Black Box Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Natural Ireland's Strongest Man and Woman 2027",
+   "date": "2027-01-23",
+   "url": "https://tht.ie/4974/natural-irelands-strongest-man-and-woman-2027",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670387",
+   "category": "Sport",
+   "id": "4347e5f0ab97",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "roisindubh",
@@ -2440,6 +2429,20 @@
    "first_seen": "2026-10-04"
   },
   {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Rapid Trax Present Dart & Kyle Starkey",
+   "date": "2027-02-10",
+   "time": "11pm",
+   "url": "https://roisindubh.net/listings/rapid-trax-present-dart-and-kyle-starkey-2027-02-10-230000-81946",
+   "booking_url": "https://www.skiddle.com/whats-on/Ireland/Roisin-Dubh/DART-B2B-KYLE-STARKEY--Galway/43249748/",
+   "category": "Music",
+   "id": "a14ec7f388cf",
+   "first_seen": "2026-12-02"
+  },
+  {
    "source": "tht",
    "venue": "Town Hall Theatre",
    "town": "Galway City",
@@ -3014,6 +3017,19 @@
    "venue": "Town Hall Theatre",
    "town": "Galway City",
    "county": "Galway",
+   "title": "Contact The Living",
+   "date": "2027-03-04",
+   "url": "https://tht.ie/4968/contact-the-living",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670380",
+   "category": "Music",
+   "id": "84cfd7d31830",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
    "title": "David O'Doherty: Highway to the David Zone",
    "date": "2027-03-04",
    "url": "https://tht.ie/4943/david-odoherty-highway-to-the-david-zone",
@@ -3178,6 +3194,19 @@
    "category": "Music",
    "id": "7fecc3058003",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Secret Elephant",
+   "date": "2027-03-07",
+   "url": "https://tht.ie/4979/the-secret-elephant",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670402",
+   "category": "Kids/Family",
+   "id": "fce5e7403e13",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "roisindubh",
@@ -3480,6 +3509,20 @@
    "first_seen": "2026-10-30"
   },
   {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Matilda and Fiddler on the Roof",
+   "date": "2027-03-22",
+   "end_date": "2027-03-25",
+   "url": "https://tht.ie/4953/matilda-and-fiddler-on-the-roof",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670379",
+   "category": "Musical",
+   "id": "cb1e130a75e0",
+   "first_seen": "2026-12-02"
+  },
+  {
    "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
@@ -3716,6 +3759,19 @@
    "category": "Comedy",
    "id": "93916bd48417",
    "first_seen": "2026-09-27"
+  },
+  {
+   "source": "tht",
+   "venue": "Black Box Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Mirror Stage",
+   "date": "2027-04-03",
+   "url": "https://tht.ie/4978/the-mirror-stage",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670404",
+   "category": "Theatre",
+   "id": "a354a1794b9c",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "monroes",
@@ -4485,6 +4541,19 @@
    "venue": "Town Hall Theatre",
    "town": "Galway City",
    "county": "Galway",
+   "title": "Dr Richard Shepherd - Unnatural Causes",
+   "date": "2027-05-25",
+   "url": "https://tht.ie/4977/dr-richard-shepherd-unnatural-causes",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670411",
+   "category": "Talk",
+   "id": "83b3f87bc724",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
    "title": "Tango Passion with Anton Jablokov & Friends",
    "date": "2027-05-26",
    "url": "https://tht.ie/4967/tango-passion-with-anton-jablokov-and-friends",
@@ -5073,6 +5142,19 @@
    "category": "Music",
    "id": "87f0316f69ae",
    "first_seen": "2026-11-01"
+  },
+  {
+   "source": "tht",
+   "venue": "Town Hall Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "T'Pau - Bridge of Spies 40th Anniversary Tour",
+   "date": "2027-10-07",
+   "url": "https://tht.ie/4969/tpau-bridge-of-spies-40th-anniversary-tour",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670348",
+   "category": "Music",
+   "id": "f400cafe64c4",
+   "first_seen": "2026-12-02"
   },
   {
    "source": "monroes",
