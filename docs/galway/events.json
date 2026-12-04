@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-02T22:04Z",
+ "generated_at": "2026-12-04T01:29Z",
  "failed_sources": [
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 0,
+  "tht": 1,
   "monroes": 0,
   "roisindubh": 0,
   "gfs": 0,
@@ -14,7 +14,7 @@
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 47
+  "galway_city_museum": 48
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -37,82 +37,6 @@
    "category": "Theatre, Irish Language",
    "id": "e4862b97b592",
    "first_seen": "2026-10-24"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Gareth - Halfway Home Tour",
-   "date": "2026-12-02",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/gareth-halfway-home-tour-2026-12-02-200000-80944",
-   "category": "Music",
-   "id": "594e269ea3f2",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "mick_lally",
-   "venue": "Mick Lally Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Reincarnation of Cornelius Agrippa",
-   "date": "2026-12-03",
-   "url": "https://www.druid.ie/about/the-mick-lally-theatre/whats-on/the-reincarnation-of-cornelius-agrippa",
-   "category": "Theatre",
-   "id": "79d4cee32d5d",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Susan O'Neill",
-   "date": "2026-12-03",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/susan-oneill-2026-12-03-200000-81571",
-   "category": "Music",
-   "id": "1ca4dbec72b7",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Those Empty Vessels",
-   "date": "2026-12-03",
-   "time": "11:59pm",
-   "url": "https://roisindubh.net/listings/those-empty-vessels-2026-12-03-235900-81929",
-   "category": "Music",
-   "id": "1b04e437cd6b",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Mary Coughlan",
-   "date": "2026-12-03",
-   "url": "https://tht.ie/4861/mary-coughlan",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173668755",
-   "category": "Music",
-   "id": "a4b7738b9422",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Paul Doran",
-   "date": "2026-12-03",
-   "url": "https://tht.ie/4868/paul-doran",
-   "category": "Music",
-   "id": "247b724658e0",
-   "first_seen": "2026-09-27"
   },
   {
    "source": "tht",
@@ -1188,6 +1112,19 @@
    "category": "Music",
    "id": "20388bc53cc7",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Mick Flannery (Solo)",
+   "date": "2026-12-20",
+   "time": "2pm",
+   "url": "https://roisindubh.net/listings/mick-flannery-%28solo%29-2026-12-20-140000-81951",
+   "category": "Music",
+   "id": "b713aa456b3b",
+   "first_seen": "2026-12-04"
   },
   {
    "source": "roisindubh",
@@ -2750,6 +2687,19 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
+   "title": "HotWax",
+   "date": "2027-02-19",
+   "time": "11:59pm",
+   "url": "https://roisindubh.net/listings/hotwax-2027-02-19-235900-81952",
+   "category": "Music",
+   "id": "16d4594fc730",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
    "title": "John Colleary: Mighty Quack",
    "date": "2027-02-19",
    "time": "8pm",
@@ -3643,6 +3593,19 @@
    "category": "Comedy",
    "id": "2a916a9b08c7",
    "first_seen": "2026-12-01"
+  },
+  {
+   "source": "monroes",
+   "venue": "Monroe's Live",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Robert Dawson",
+   "date": "2027-03-28",
+   "time": "Doors 7pm",
+   "url": "https://monroes.ie/products/robert-dawson",
+   "category": "Music",
+   "id": "af38e981ec35",
+   "first_seen": "2026-12-04"
   },
   {
    "source": "roisindubh",
@@ -5035,6 +4998,7 @@
    "date": "2027-07-24",
    "time": "7pm",
    "url": "https://roisindubh.net/listings/the-saw-doctors-2027-07-24-190000-81939",
+   "sold_out": true,
    "category": "Music",
    "id": "9273f5fa0cb5",
    "first_seen": "2026-12-01"
