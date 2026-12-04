@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:28Z",
+ "generated_at": "2026-12-04T01:00Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -10,27 +10,27 @@
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-11-29T07:16Z",
   "hawkswell": "2026-11-01T02:14Z",
-  "craftmonth_donegal": "2026-11-30T08:06Z",
-  "craftmonth_derry": "2026-11-30T08:06Z",
-  "craftmonth_derry_city": "2026-11-30T08:06Z",
-  "craftmonth_leitrim": "2026-11-30T08:06Z",
-  "craftmonth_sligo": "2026-11-30T08:06Z",
-  "craftmonth_tyrone": "2026-11-30T08:06Z",
-  "craftmonth_fermanagh": "2026-11-30T08:06Z",
-  "heritageweek": "2026-11-30T08:06Z",
+  "craftmonth_donegal": "2026-12-04T01:00Z",
+  "craftmonth_derry": "2026-12-04T01:00Z",
+  "craftmonth_derry_city": "2026-12-04T01:00Z",
+  "craftmonth_leitrim": "2026-12-04T01:00Z",
+  "craftmonth_sligo": "2026-12-04T01:00Z",
+  "craftmonth_tyrone": "2026-12-04T01:00Z",
+  "craftmonth_fermanagh": "2026-12-04T01:00Z",
+  "heritageweek": "2026-12-04T01:00Z",
   "allingham": "2026-12-02T21:28Z",
-  "fomhair": "2026-11-30T08:06Z"
+  "fomhair": "2026-12-04T01:00Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 7,
+  "abbey": 8,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 29,
+  "hawkswell": 30,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 66,
+  "themodel": 67,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -383,48 +383,6 @@
    "category": "Panto",
    "id": "12670eb3048d",
    "first_seen": "2026-09-09"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Andy Fairweather Low & the Low Riders",
-   "date": "2026-12-03",
-   "url": "https://angrianan.com/event/andy-fairweather-low-the-low-riders/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873659005/events/128624273/seats?zone=Default",
-   "category": "Music",
-   "id": "c3f856ca35b2",
-   "first_seen": "2026-07-14"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "RCC Cinema: Fatherland",
-   "date": "2026-12-03",
-   "time": "8:00 pm",
-   "url": "https://regionalculturalcentre.com/events/rcc-cinema-fatherland/",
-   "category": "Film",
-   "merged_from": [
-    "rcc"
-   ],
-   "id": "1d4230fe3bcb",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "EA Music Service Omagh Christmas Concert 2026",
-   "date": "2026-12-03",
-   "time": "6:00pm",
-   "url": "https://struleartscentre.co.uk/show/ea-music-service-omagh-christmas-concert-2026/",
-   "category": "Music",
-   "id": "7f52d5864318",
-   "first_seen": "2026-11-17"
   },
   {
    "source": "an_grianan",
@@ -1115,7 +1073,6 @@
    "date": "2026-12-19",
    "url": "https://struleartscentre.co.uk/show/sensitive-santa-a-relaxed-christmas-experience-2026/",
    "category": "Kids/Family",
-   "sold_out": true,
    "id": "5abad4ab109f",
    "first_seen": "2026-11-10"
   },
@@ -2787,6 +2744,18 @@
    "first_seen": "2026-11-20"
   },
   {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "TRY! – Classic Cinema",
+   "date": "2027-04-07",
+   "url": "https://www.thedock.ie/whats-on/try",
+   "category": "Film",
+   "id": "fd61de056d11",
+   "first_seen": "2026-12-04"
+  },
+  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -3983,6 +3952,19 @@
    "first_seen": "2026-11-15"
   },
   {
+   "source": "nervecentre",
+   "venue": "Nerve Centre",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Terry Pratchett Saved My Life | A stand-up celebration from Marc Burrows",
+   "date": "2027-11-09",
+   "time": "7:00PM",
+   "url": "https://nervecentre.org/whats-on/terry-pratchett-saved-my-life-a-stand-up-celebration-from-marc-burrows",
+   "category": "Music/Comedy",
+   "id": "70aecdee9131",
+   "first_seen": "2026-12-04"
+  },
+  {
    "source": "eventbrite_donegal",
    "venue": "An Gailearaí",
    "town": "Gweedore",
@@ -4188,6 +4170,32 @@
    "category": null,
    "id": "34aa16d10c61",
    "first_seen": "2026-11-29"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Flowerfield Arts Centre",
+   "town": "Coleraine",
+   "county": "Derry",
+   "title": "Exhibition on Screen | Michelangelo | Love and Death",
+   "date": "2027-11-26",
+   "time": "19:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/exhibition-on-screen-michelangelo-love-and-death/",
+   "category": null,
+   "id": "5e71e97677e8",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Cinema: The Good, the Bad and the Ugly",
+   "date": "2027-11-26",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/the-good-the-bad-and-the-ugly/",
+   "category": "Film",
+   "id": "2d8eb5f78c1e",
+   "first_seen": "2026-12-04"
   }
  ]
 }
