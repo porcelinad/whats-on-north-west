@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:00Z",
+ "generated_at": "2026-12-05T07:36Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -18,19 +18,19 @@
   "craftmonth_tyrone": "2026-12-04T01:00Z",
   "craftmonth_fermanagh": "2026-12-04T01:00Z",
   "heritageweek": "2026-12-04T01:00Z",
-  "allingham": "2026-12-02T21:28Z",
+  "allingham": "2026-12-05T07:36Z",
   "fomhair": "2026-12-04T01:00Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 8,
+  "abbey": 9,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 30,
+  "hawkswell": 31,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 67,
+  "themodel": 68,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -397,44 +397,6 @@
    "category": "Theatre",
    "id": "5b0fd0b9585e",
    "first_seen": "2026-08-07"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Radisson Blu Hotel & Spa, Sligo",
-   "town": "Sligo",
-   "county": "Sligo",
-   "title": "Onoir Live - Radisson Blu ,Sligo December 4th 2026",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/onoir-live-radisson-blu-sligo-december-4th-2026/",
-   "category": null,
-   "id": "debd5240704e",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "SPR!NGSTEEN!",
-   "date": "2026-12-04",
-   "time": "8:00pm",
-   "url": "https://struleartscentre.co.uk/show/springsteen/",
-   "category": "Music",
-   "id": "3dd76a0e24d5",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "Ireland's Involvement in UN Peacekeeping in Cyprus – Shared Histories, Shared Futures",
-   "date": "2026-12-04",
-   "url": "https://www.thedock.ie/whats-on/un-peacekeeping",
-   "category": "Spoken Word",
-   "id": "590da6080f1c",
-   "first_seen": "2026-11-13"
   },
   {
    "source": "an_grianan",
@@ -3054,6 +3016,18 @@
    "first_seen": "2026-10-06"
   },
   {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Tommy Tiernan: Stand up TOMMEDY",
+   "date": "2027-05-06",
+   "url": "https://angrianan.com/event/tommy-tiernan-2027/",
+   "category": "Comedy",
+   "id": "d0dbe52d785d",
+   "first_seen": "2026-12-05"
+  },
+  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -3309,19 +3283,6 @@
    "category": "Music",
    "id": "e49ef83289a2",
    "first_seen": "2026-12-01"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "John Colleary: Mighty Quack",
-   "date": "2027-07-03",
-   "url": "https://angrianan.com/event/john-colleary-the-quack/",
-   "booking_url": "https://angrianan.ticketsolve.com/shows/873662636/events",
-   "category": "Comedy",
-   "id": "87a7c8c0da6a",
-   "first_seen": "2026-11-21"
   },
   {
    "source": "eaf",
