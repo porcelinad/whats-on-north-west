@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:36Z",
+ "generated_at": "2026-12-06T07:23Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -8,7 +8,7 @@
  "source_last_run": {
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
-  "eaf": "2026-11-29T07:16Z",
+  "eaf": "2026-12-06T07:23Z",
   "hawkswell": "2026-11-01T02:14Z",
   "craftmonth_donegal": "2026-12-04T01:00Z",
   "craftmonth_derry": "2026-12-04T01:00Z",
@@ -25,12 +25,12 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 9,
+  "abbey": 10,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 31,
+  "hawkswell": 32,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 68,
+  "themodel": 69,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -399,45 +399,6 @@
    "first_seen": "2026-08-07"
   },
   {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Make Your Light: Lantern Making Workshop",
-   "date": "2026-12-05",
-   "end_date": "2026-12-05",
-   "url": "https://angrianan.com/event/make-your-light-lantern-making-workshop/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669191",
-   "category": "Workshop",
-   "id": "92de037d88a8",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Dicey Riley's",
-   "town": "Strabane",
-   "county": "Tyrone",
-   "title": "MAMMOTH HEAD / DARREN DOHERTY & THE HEATHEN CHOIR / MUTED TWEED",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/mammoth-head-darren-doherty-the-heathen-choir-muted-tweed/",
-   "category": null,
-   "id": "9de744c2e8ec",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "mcgrorys",
-   "venue": "McGrory's Hotel",
-   "town": "Culdaff",
-   "county": "Donegal",
-   "title": "CHRISTMAS PARTY CELEBRATION - WITH THE YETIS",
-   "date": "2026-12-05",
-   "url": "https://www.mcgrorys.ie/entertainment/78-191/",
-   "category": "Music",
-   "id": "69d3f4826776",
-   "first_seen": "2026-09-25"
-  },
-  {
    "source": "st_columbs",
    "venue": "St Columb's Hall",
    "town": "Derry",
@@ -497,6 +458,7 @@
    "time": "7:30pm",
    "url": "https://struleartscentre.co.uk/show/community-carol-service/",
    "category": "Music",
+   "sold_out": true,
    "id": "5250783a114e",
    "first_seen": "2026-10-10"
   },
@@ -4157,6 +4119,35 @@
    "category": "Film",
    "id": "2d8eb5f78c1e",
    "first_seen": "2026-12-04"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Glenshane Forest",
+   "town": "Limavady",
+   "county": "Derry",
+   "title": "The Antrim Rambler Guided Walks: The Glenshane Circuit in County Derry",
+   "date": "2027-11-28",
+   "time": "10:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/the-antrim-rambler-guided-walks-the-glenshane-circuit-in-county-derry/",
+   "category": null,
+   "id": "cb40d1f6eca4",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Palestinian Culture Night",
+   "date": "2027-11-28",
+   "time": "6:30 pm",
+   "url": "https://regionalculturalcentre.com/events/palestinian-culture-night/",
+   "category": "Music",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "02e6b56bbb4a",
+   "first_seen": "2026-12-06"
   }
  ]
 }
