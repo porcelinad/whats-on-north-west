@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-05T08:28Z",
+ "generated_at": "2026-12-06T08:13Z",
  "failed_sources": [
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 2,
+  "tht": 3,
   "monroes": 0,
   "roisindubh": 0,
   "gfs": 0,
   "gac": 0,
-  "mick_lally": 0,
+  "mick_lally": 1,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 49
+  "galway_city_museum": 50
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -39,20 +39,6 @@
    "first_seen": "2026-10-24"
   },
   {
-   "source": "tht",
-   "venue": "Black Box Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Bish Bash - The School Talent Show",
-   "date": "2026-12-04",
-   "end_date": "2026-12-05",
-   "url": "https://tht.ie/4888/bish-bash-the-school-talent-show",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173669433",
-   "category": "Community",
-   "id": "0c626c4130f8",
-   "first_seen": "2026-09-27"
-  },
-  {
    "source": "gac",
    "venue": "Galway Arts Centre",
    "town": "Galway City",
@@ -64,136 +50,6 @@
    "category": "Exhibition",
    "id": "f5817655fc8e",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Drag Queens Christmas Party",
-   "date": "2026-12-05",
-   "time": "Doors 8pm",
-   "url": "https://monroes.ie/products/drag-queens-christmas-party",
-   "category": "Music",
-   "id": "accda3a309c7",
-   "first_seen": "2026-10-19"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Monroe's Late Night Venue: DJ Corey Herself",
-   "date": "2026-12-05",
-   "time": "Doors 11pm",
-   "url": "https://monroes.ie/products/monroes-late-night-venue-dj-corey-herself-6",
-   "category": "Music",
-   "id": "30462b3c1661",
-   "first_seen": "2026-11-14"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Ride The Cyclone",
-   "date": "2026-12-05",
-   "time": "Doors 2.30pm",
-   "url": "https://monroes.ie/products/ride-the-cyclone-dec5",
-   "category": "Music",
-   "id": "dfb5775d1043",
-   "first_seen": "2026-11-14"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "BoolaBoom",
-   "date": "2026-12-05",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/boolaboom-2026-12-05-200000-81265",
-   "category": "Music",
-   "id": "ee6b7f281ebd",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Last Orders",
-   "date": "2026-12-05",
-   "time": "11:30pm",
-   "url": "https://roisindubh.net/listings/last-orders-2026-12-05-233000-81348",
-   "category": "Music",
-   "id": "e5a39610b444",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Folk-ing Girl Power",
-   "date": "2026-12-05",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/folk-ing-girl-power-2026-12-05-200000-81868",
-   "category": "Music",
-   "id": "e9526ac38538",
-   "first_seen": "2026-10-30"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Powerhaus",
-   "date": "2026-12-05",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/powerhuas-2026-12-05-230000-81116",
-   "category": "Music",
-   "id": "c09e2c600fd6",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Eve Darcy - Married Without Children",
-   "date": "2026-12-05",
-   "url": "https://tht.ie/4740/eve-darcy-married-without-children",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173665647",
-   "category": "Theatre, Kids/Family",
-   "id": "66272e444927",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Seán Keane & Big Band",
-   "date": "2026-12-05",
-   "url": "https://tht.ie/4885/sean-keane",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173668912",
-   "category": "Music",
-   "id": "3a8449a3d1ca",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "WhistleBlast's Night Before Christmas",
-   "date": "2026-12-05",
-   "url": "https://tht.ie/4863/whistleblasts-night-before-christmas",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173668876",
-   "category": "Music",
-   "id": "b185f7a78970",
-   "first_seen": "2026-09-27"
   },
   {
    "source": "gfs",
@@ -375,6 +231,7 @@
    "time": "7pm",
    "url": "https://www.leisureland.ie/calendar/tommy-tiernan-world-tour-of-galway/",
    "category": "Comedy",
+   "sold_out": true,
    "merged_from": [
     "leisureland",
     "roisindubh"
