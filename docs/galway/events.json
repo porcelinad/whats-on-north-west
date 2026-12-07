@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-06T08:13Z",
+ "generated_at": "2026-12-07T08:58Z",
  "failed_sources": [
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 3,
+  "tht": 4,
   "monroes": 0,
   "roisindubh": 0,
   "gfs": 0,
-  "gac": 0,
-  "mick_lally": 1,
+  "gac": 1,
+  "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 50
+  "galway_city_museum": 51
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -63,69 +63,6 @@
    "url": "https://www.tickettailor.com/events/galwayfilmsociety/2417451",
    "category": "Film",
    "id": "b5f2634f1087",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Ride The Cyclone",
-   "date": "2026-12-06",
-   "time": "Doors 12pm & Doors 2.30pm",
-   "url": "https://monroes.ie/products/ride-the-cyclone-dec6-12pm",
-   "category": "Music",
-   "sessions": [
-    {
-     "time": "Doors 12pm",
-     "url": "https://monroes.ie/products/ride-the-cyclone-dec6-12pm"
-    },
-    {
-     "time": "Doors 2.30pm",
-     "url": "https://monroes.ie/products/ride-the-cyclone-dec6-2-30pm"
-    }
-   ],
-   "id": "80857b5df205",
-   "first_seen": "2026-11-14"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "John Conneely Inc.",
-   "date": "2026-12-06",
-   "time": "11:59pm",
-   "url": "https://roisindubh.net/listings/john-conneely-inc.-2026-12-06-235900-80903",
-   "category": "Music",
-   "id": "ffbf3b48e0a3",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Open Mic Night",
-   "date": "2026-12-06",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/open-mic-night-2026-12-06-200000-81031",
-   "category": "Music",
-   "id": "3aeba3d18efa",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "musicforgalway",
-   "venue": "St. Nicholas' Collegiate Church",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Galway Messiah",
-   "date": "2026-12-06",
-   "time": "7:30pm",
-   "sold_out": true,
-   "url": "https://musicforgalway.ie/event/galway-messiah-26/",
-   "category": "Music, Classical",
-   "id": "ab942d2b6a1a",
    "first_seen": "2026-10-04"
   },
   {
