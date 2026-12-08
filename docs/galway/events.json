@@ -1,20 +1,21 @@
 {
- "generated_at": "2026-12-07T08:58Z",
+ "generated_at": "2026-12-08T11:17Z",
  "failed_sources": [
+  "Town Hall Theatre",
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 4,
+  "tht": 5,
   "monroes": 0,
   "roisindubh": 0,
-  "gfs": 0,
-  "gac": 1,
+  "gfs": 1,
+  "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 51
+  "galway_city_museum": 52
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -50,33 +51,6 @@
    "category": "Exhibition",
    "id": "f5817655fc8e",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "gfs",
-   "venue": "Eye Cinema",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Amélie (Galway Film Society)",
-   "date": "2026-12-06",
-   "end_date": "2026-12-07",
-   "time": "Sunday 5pm and 8pm, Monday 6:30pm (Open Caption)",
-   "url": "https://www.tickettailor.com/events/galwayfilmsociety/2417451",
-   "category": "Film",
-   "id": "b5f2634f1087",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Bounce",
-   "date": "2026-12-07",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/bounce-2026-12-07-200000-81588",
-   "category": "Music",
-   "id": "e9318fad9334",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "tht",
@@ -540,6 +514,19 @@
    "first_seen": "2026-10-04"
   },
   {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Róisín Dubh Indie Club with Echo Chamber",
+   "date": "2026-12-16",
+   "time": "9pm",
+   "url": "https://roisindubh.net/listings/r%C3%B3is%C3%ADn-dubh-indie-club-with-echo-chamber-2026-12-16-210000-81954",
+   "category": "Music",
+   "id": "9f9217781ca1",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "tht",
    "venue": "Town Hall Theatre",
    "town": "Galway City",
@@ -642,6 +629,19 @@
    "category": "Music",
    "id": "ab0a8664d165",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Technoparty! w/ OK WILLIAMS B2B SHAMPAIN",
+   "date": "2026-12-18",
+   "time": "11pm",
+   "url": "https://roisindubh.net/listings/technoparty%21-w%2F-ok-williams-b2b-shampain-2026-12-18-230000-81963",
+   "category": "Music",
+   "id": "449389e245af",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "roisindubh",
@@ -1718,6 +1718,19 @@
    "first_seen": "2026-11-30"
   },
   {
+   "source": "monroes",
+   "venue": "Monroe's Live",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Tim Wheeler",
+   "date": "2027-01-30",
+   "time": "Doors 7.30pm",
+   "url": "https://monroes.ie/products/tim-wheeler",
+   "category": "Music",
+   "id": "ab31060cf3b9",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
@@ -2495,6 +2508,19 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
+   "title": "High Fade",
+   "date": "2027-02-21",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/high-fade-2027-02-21-190000-81955",
+   "category": "Music",
+   "id": "b24084a024ed",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
    "title": "Open Mic Night",
    "date": "2027-02-21",
    "time": "8pm",
@@ -2991,6 +3017,19 @@
    "category": "Music",
    "id": "0507e4f8ff46",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "MELT IT! The Film Of The Iceman",
+   "date": "2027-03-14",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/melt-it%21-the-film-of-the-iceman-2027-03-14-190000-81956",
+   "category": "Comedy",
+   "id": "7a7eb539bd71",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "musicforgalway",
@@ -4683,6 +4722,19 @@
    "venue": "Heineken Big Top",
    "town": "Galway City",
    "county": "Galway",
+   "title": "Florence Road",
+   "date": "2027-07-15",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/florence-road-2027-07-15-190000-81947",
+   "category": "Music",
+   "id": "474688bc1b71",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
    "title": "Fat Freddy's Drop",
    "date": "2027-07-16",
    "time": "7pm",
@@ -4690,6 +4742,19 @@
    "category": "Music",
    "id": "c5c5bd21bc78",
    "first_seen": "2026-12-01"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Mary Wallopers",
+   "date": "2027-07-17",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/the-mary-wallopers-2027-07-17-190000-81953",
+   "category": "Music",
+   "id": "14241cc7468a",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "roisindubh",
@@ -4744,6 +4809,45 @@
    "category": "Music",
    "id": "9273f5fa0cb5",
    "first_seen": "2026-12-01"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Stunning",
+   "date": "2027-07-25",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/the-stunning-2027-07-25-190000-81957",
+   "category": "Music",
+   "id": "9fa476617775",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Stunning (presale)",
+   "date": "2027-07-25",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/the-stunning-%28presale%29-2027-07-25-190000-81959",
+   "category": "Music",
+   "id": "ab3a74e7d35f",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "The Mary Wallopers",
+   "date": "2027-07-31",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/the-mary-wallopers-2027-07-31-190000",
+   "category": "Music",
+   "id": "7c5838c4ebe6",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "tht",
