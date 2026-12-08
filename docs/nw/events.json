@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:57Z",
+ "generated_at": "2026-12-08T10:52Z",
  "failed_sources": [
   "Hawk's Well Theatre",
   "The Model"
@@ -17,19 +17,19 @@
   "craftmonth_tyrone": "2026-12-07T07:57Z",
   "craftmonth_fermanagh": "2026-12-07T07:57Z",
   "heritageweek": "2026-12-07T07:57Z",
-  "allingham": "2026-12-05T07:36Z",
+  "allingham": "2026-12-08T10:52Z",
   "fomhair": "2026-12-07T07:57Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 0,
+  "abbey": 1,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 33,
+  "hawkswell": 34,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -42,7 +42,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 70,
+  "themodel": 71,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -384,18 +384,6 @@
    "first_seen": "2026-09-09"
   },
   {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Little Red Riding Hood’s Christmas Adventure",
-   "date": "2026-12-07",
-   "url": "https://struleartscentre.co.uk/show/little-red-riding-hoods-christmas-adventure/",
-   "category": "Kids/Family",
-   "id": "47f6da509584",
-   "first_seen": "2026-08-01"
-  },
-  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -431,7 +419,6 @@
    "time": "7:30pm",
    "url": "https://struleartscentre.co.uk/show/community-carol-service/",
    "category": "Music",
-   "sold_out": true,
    "id": "5250783a114e",
    "first_seen": "2026-10-10"
   },
@@ -537,6 +524,7 @@
    "date": "2026-12-12",
    "url": "https://ardhowen.com/show/disneys-frozen-the-west-end-musical/",
    "category": "Musical",
+   "sold_out": true,
    "id": "42440181b5c3",
    "first_seen": "2026-08-01"
   },
@@ -970,6 +958,7 @@
    "date": "2026-12-19",
    "url": "https://struleartscentre.co.uk/show/sensitive-santa-a-relaxed-christmas-experience-2026/",
    "category": "Kids/Family",
+   "sold_out": true,
    "id": "5abad4ab109f",
    "first_seen": "2026-11-10"
   },
@@ -1959,6 +1948,19 @@
    "first_seen": "2026-07-16"
   },
   {
+   "source": "nervecentre",
+   "venue": "New Gate Arts & Culture Centre",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "| 4:00PM",
+   "date": "2027-02-15",
+   "end_date": "2027-02-17",
+   "url": "https://nervecentre.org/whats-on/ni-science-festival-sound-space-and-games-after-school-workshops",
+   "category": "Workshop",
+   "id": "4ee014912923",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -1970,6 +1972,19 @@
    "category": "Schools",
    "id": "cd20ae3570a9",
    "first_seen": "2026-11-05"
+  },
+  {
+   "source": "nervecentre",
+   "venue": "Nerve Centre",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Inside the Manosphere: How Online Misogyny Harms Everyone | NI Science Festival",
+   "date": "2027-02-16",
+   "time": "10:15AM",
+   "url": "https://nervecentre.org/whats-on/inside-the-manosphere-how-online-misogyny-harms-everyone-ni-science-festival",
+   "category": "Workshop",
+   "id": "c4c9d72089af",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "abbey",
@@ -2038,6 +2053,19 @@
    "first_seen": "2026-08-01"
   },
   {
+   "source": "nervecentre",
+   "venue": "Foyle Arena",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Foyle Science Showcase (Schools Edition) | NI Science Festival",
+   "date": "2027-02-19",
+   "time": "10:00AM",
+   "url": "https://nervecentre.org/whats-on/foyle-science-showcase-schools-edition-ni-science-festival-3",
+   "category": "Workshop",
+   "id": "ea4b626502ab",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "strule",
    "venue": "Strule Arts Centre",
    "town": "Omagh",
@@ -2061,6 +2089,19 @@
    "category": "Music",
    "id": "d734f6e0c773",
    "first_seen": "2026-08-01"
+  },
+  {
+   "source": "nervecentre",
+   "venue": "Foyle Arena",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Foyle Science Showcase | NI Science Festival",
+   "date": "2027-02-20",
+   "time": "10:00AM",
+   "url": "https://nervecentre.org/whats-on/foyle-science-showcase-ni-science-festival",
+   "category": "Workshop",
+   "id": "ff194b87b2e9",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "strule",
@@ -2302,6 +2343,20 @@
    "first_seen": "2026-08-28"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Shane Hynan – Beneath | Beofhód (Gallery 1)",
+   "date": "2027-03-06",
+   "end_date": "2027-04-18",
+   "time": "4:00 pm",
+   "url": "https://regionalculturalcentre.com/exhibitions/shane-hynan-beneath-beofhod-gallery-1/",
+   "category": "Exhibition",
+   "id": "445b09d785ea",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -2448,6 +2503,19 @@
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
    "county": "Donegal",
+   "title": "The Carpenters Experience",
+   "date": "2027-03-18",
+   "url": "https://angrianan.com/event/the-carpenters-experience/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669932/events/128678985/seats?zone=Auditorium",
+   "category": "Music",
+   "id": "f2b76c4b4d10",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
    "title": "Chris Kent: That’s All I Need Now!",
    "date": "2027-03-19",
    "url": "https://angrianan.com/event/chris-kent-2027/",
@@ -2510,6 +2578,19 @@
    ],
    "id": "edbc622e9feb",
    "first_seen": "2026-11-25"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "The Buddy Holly Experience",
+   "date": "2027-03-26",
+   "url": "https://angrianan.com/event/the-buddy-holly-experience/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669933/events/128678986/seats?zone=Auditorium",
+   "category": "Music",
+   "id": "c9fef66697bb",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "balor",
@@ -2577,6 +2658,19 @@
    "first_seen": "2026-11-13"
   },
   {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "The Secret Elephant",
+   "date": "2027-04-01",
+   "url": "https://angrianan.com/event/the-secret-elephant/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669934",
+   "category": "Kids/Family",
+   "id": "23b76693924d",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -2614,6 +2708,20 @@
    "category": "Music",
    "id": "b70b60fdb5d1",
    "first_seen": "2026-08-07"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Fusion Donegal Dance Showcase 2027",
+   "date": "2027-04-03",
+   "end_date": "2027-04-03",
+   "url": "https://angrianan.com/event/fusion-donegal-dance-showcase-2027/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669956",
+   "category": "Kids/Family",
+   "id": "a529923b0dcf",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "nervecentre",
@@ -2742,6 +2850,22 @@
    "category": "Kids/Family",
    "id": "2ea17ad86db3",
    "first_seen": "2026-08-01"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Albert Lee and his Band",
+   "date": "2027-04-15",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/albert-lee-and-his-band/",
+   "category": "Music",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "b077e597d435",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "an_grianan",
@@ -3000,6 +3124,20 @@
    "first_seen": "2026-10-21"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Susan Hughes – ULTRAVIOLET (Gallery 1)",
+   "date": "2027-05-08",
+   "end_date": "2027-06-26",
+   "time": "4:00 pm",
+   "url": "https://regionalculturalcentre.com/exhibitions/susan-hughes-ultraviolet-gallery-1/",
+   "category": "Exhibition",
+   "id": "62e4d0f3c14b",
+   "first_seen": "2026-12-08"
+  },
+  {
    "source": "nervecentre",
    "venue": "Nerve Centre",
    "town": "Derry",
@@ -3218,6 +3356,20 @@
    "category": "Music",
    "id": "e49ef83289a2",
    "first_seen": "2026-12-01"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Isabel Nolan – Dreamshook (Gallery 1)",
+   "date": "2027-07-10",
+   "end_date": "2027-09-18",
+   "time": "6:00 pm",
+   "url": "https://regionalculturalcentre.com/exhibitions/isabel-nolan-dreamshook-gallery-1/",
+   "category": "Exhibition",
+   "id": "daad92c176a0",
+   "first_seen": "2026-12-08"
   },
   {
    "source": "eaf",
@@ -3852,7 +4004,7 @@
    "venue": "Nerve Centre",
    "town": "Derry",
    "county": "Derry",
-   "title": "Terry Pratchett Saved My Life | A stand-up celebration from Marc Burrows",
+   "title": "Terry Pratchett Saved My Life | A Stand-Up Celebration from Marc Burrows",
    "date": "2027-11-09",
    "time": "7:00PM",
    "url": "https://nervecentre.org/whats-on/terry-pratchett-saved-my-life-a-stand-up-celebration-from-marc-burrows",
@@ -4116,9 +4268,6 @@
    "time": "6:30 pm",
    "url": "https://regionalculturalcentre.com/events/palestinian-culture-night/",
    "category": "Music",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "02e6b56bbb4a",
    "first_seen": "2026-12-06"
   }
