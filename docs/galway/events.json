@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-08T11:17Z",
+ "generated_at": "2026-12-09T12:00Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 5,
+  "tht": 6,
   "monroes": 0,
   "roisindubh": 0,
-  "gfs": 1,
+  "gfs": 2,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 52
+  "galway_city_museum": 53
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -71,50 +71,10 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
-   "title": "Esmeralda Road",
-   "date": "2026-12-08",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/esmeralda-road-2026-12-08-200000-81604",
-   "category": "Music",
-   "id": "3f4a56b0f097",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Silent Disco On Tuesdays",
-   "date": "2026-12-08",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/silent-disco-on-tuesdays-2026-12-08-230000-81461",
-   "category": "Music",
-   "id": "cc222b0c8f81",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Tuesday Comedy Showcase with Taran O'Sullivan",
-   "date": "2026-12-08",
-   "time": "8:30pm",
-   "url": "https://roisindubh.net/listings/tuesday-comedy-showcase-with-taran-osullivan-2026-12-08-203000-81879",
-   "category": "Comedy",
-   "id": "0ece4cf64c77",
-   "first_seen": "2026-11-18"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
    "title": "Tommy Tiernan: World Tour Of Galway",
    "date": "2026-12-09",
    "time": "7pm",
    "url": "https://roisindubh.net/listings/tommy-tiernan-world-tour-of-galway-2026-12-09-190000-81502",
-   "sold_out": true,
    "category": "Comedy",
    "id": "c92c6a5e568a",
    "first_seen": "2026-10-04"
@@ -213,7 +173,6 @@
    "time": "7pm",
    "url": "https://www.leisureland.ie/calendar/tommy-tiernan-world-tour-of-galway-2/",
    "category": "Comedy",
-   "sold_out": true,
    "merged_from": [
     "leisureland",
     "roisindubh"
@@ -811,7 +770,6 @@
    "date": "2026-12-20",
    "time": "7pm",
    "url": "https://roisindubh.net/listings/mick-flannery-2026-12-20-190000-81527",
-   "sold_out": true,
    "category": "Music",
    "id": "20388bc53cc7",
    "first_seen": "2026-10-04"
@@ -1940,6 +1898,19 @@
   },
   {
    "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Devil's House: 'The Body' Club Night",
+   "date": "2027-02-05",
+   "time": "11pm",
+   "url": "https://roisindubh.net/listings/devils-house-the-body-club-night-2027-02-05-230000-81965",
+   "category": "Music",
+   "id": "00e72342640d",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "roisindubh",
    "venue": "Róisín Dubh (Top Bar)",
    "town": "Galway City",
    "county": "Galway",
@@ -2625,6 +2596,19 @@
    "category": "Music",
    "id": "6e4bafa4350a",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh (Top Bar)",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "CABL",
+   "date": "2027-02-27",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/cabl-2027-02-27-200000-81960",
+   "category": "Music",
+   "id": "6bc57ca25f84",
+   "first_seen": "2026-12-09"
   },
   {
    "source": "roisindubh",
@@ -4529,8 +4513,9 @@
    "county": "Galway",
    "title": "Flo & Joan: With Feeling",
    "date": "2027-06-17",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/flo-and-joan-with-feeling-2027-06-17-190000-81736",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/flo-and-joan-with-feeling-2027-06-17-193000-81968",
+   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173670414/events/428751217/seats?zone=Reserved",
    "category": "Comedy",
    "id": "0ca64cd137c3",
    "first_seen": "2026-10-23"
