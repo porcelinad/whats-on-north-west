@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:52Z",
+ "generated_at": "2026-12-09T11:10Z",
  "failed_sources": [
   "Hawk's Well Theatre",
   "The Model"
@@ -24,12 +24,12 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 1,
+  "abbey": 2,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 34,
+  "hawkswell": 35,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -42,7 +42,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 71,
+  "themodel": 72,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -388,19 +388,6 @@
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
    "county": "Donegal",
-   "title": "Light the Way Home for Sweeney the Giant",
-   "date": "2026-12-08",
-   "url": "https://angrianan.com/event/light-the-way/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669192",
-   "category": "Variety",
-   "id": "e49d739c6899",
-   "first_seen": "2026-11-13"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
    "title": "Cabaret na Comhairle / Christmas Cheer Concert 2026",
    "date": "2026-12-09",
    "url": "https://angrianan.com/event/cabaret-na-comhairle-christmas-cheer-concert-2026/",
@@ -445,9 +432,6 @@
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-cinema-primetime/",
    "category": "Film",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "51b0dee54e05",
    "first_seen": "2026-10-24"
   },
@@ -1654,6 +1638,22 @@
    "first_seen": "2026-09-17"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: NOTIFY supported by Jack Houston",
+   "date": "2027-01-30",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-notify-supported-by-jack-houston/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "f4134b6d1679",
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "st_columbs",
    "venue": "St Columb's Hall",
    "town": "Derry",
@@ -1702,6 +1702,22 @@
    "category": "Music",
    "id": "b0fed34fb901",
    "first_seen": "2026-11-25"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Concertina Masterclass with Áine Ní Fhearraigh",
+   "date": "2027-01-31",
+   "time": "12:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-concertina-masterclass-with-aine-ni-fhearraigh/",
+   "merged_from": [
+    "rcc"
+   ],
+   "category": null,
+   "id": "f9c72ea2b589",
+   "first_seen": "2026-12-09"
   },
   {
    "source": "an_grianan",
@@ -2293,6 +2309,19 @@
    "first_seen": "2026-10-21"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Féile na hÓmai 2027",
+   "date": "2027-03-03",
+   "time": "10:00am",
+   "url": "https://struleartscentre.co.uk/show/feile-na-homai-2027/",
+   "category": "Kids/Family",
+   "id": "419c207c5a13",
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "thedock",
    "venue": "The Dock",
    "town": "Carrick-on-Shannon",
@@ -2499,6 +2528,22 @@
    "first_seen": "2026-10-23"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Robocobra Quartet + Junior Brother",
+   "date": "2027-03-14",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/robocobra-quartet-junior-brother/",
+   "category": "Music, Kids/Family",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "4f68c452dd7d",
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -2578,6 +2623,19 @@
    ],
    "id": "edbc622e9feb",
    "first_seen": "2026-11-25"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "The Secret Elephant by Steven Lee",
+   "date": "2027-03-24",
+   "time": "6:00pm",
+   "url": "https://struleartscentre.co.uk/show/the-secret-elephant-by-steven-lee/",
+   "category": "Kids/Family",
+   "id": "fc91063af2f4",
+   "first_seen": "2026-12-09"
   },
   {
    "source": "an_grianan",
@@ -3358,6 +3416,20 @@
    "first_seen": "2026-12-01"
   },
   {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Sister Act – Grove Theatre Group",
+   "date": "2027-06-29",
+   "end_date": "2027-07-03",
+   "url": "https://angrianan.com/event/sister-act-grove-theatre-group/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669976",
+   "category": "Musical",
+   "id": "9b316855ea64",
+   "first_seen": "2026-12-09"
+  },
+  {
    "source": "rcc",
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
@@ -3423,6 +3495,19 @@
    "category": "Music",
    "id": "dea2027f0951",
    "first_seen": "2026-09-17"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Bridesmaids of Northern Ireland",
+   "date": "2027-09-16",
+   "url": "https://angrianan.com/event/bridesmaids-of-northern-ireland/",
+   "booking_url": "https://angrianan.ticketsolve.com/shows/873669960/events",
+   "category": "Drama",
+   "id": "0fd8b53188d6",
+   "first_seen": "2026-12-09"
   },
   {
    "source": "an_grianan",
@@ -4230,19 +4315,6 @@
    "url": "https://www.eventbrite.ie/d/ireland--donegal/exhibition-on-screen-michelangelo-love-and-death/",
    "category": null,
    "id": "5e71e97677e8",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "RCC Cinema: The Good, the Bad and the Ugly",
-   "date": "2027-11-26",
-   "time": "8:00 pm",
-   "url": "https://regionalculturalcentre.com/events/the-good-the-bad-and-the-ugly/",
-   "category": "Film",
-   "id": "2d8eb5f78c1e",
    "first_seen": "2026-12-04"
   },
   {
