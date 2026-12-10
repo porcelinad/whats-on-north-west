@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-09T12:00Z",
+ "generated_at": "2026-12-10T14:52Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 6,
+  "tht": 7,
   "monroes": 0,
   "roisindubh": 0,
-  "gfs": 2,
+  "gfs": 3,
   "gac": 0,
-  "mick_lally": 0,
+  "mick_lally": 1,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 53
+  "galway_city_museum": 54
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -51,33 +51,6 @@
    "category": "Exhibition",
    "id": "f5817655fc8e",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Celtic Nutcracker",
-   "date": "2026-12-07",
-   "end_date": "2026-12-09",
-   "url": "https://tht.ie/4878/the-celtic-nutcracker",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173669418",
-   "category": "Dance",
-   "id": "9143f3f72df3",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Tommy Tiernan: World Tour Of Galway",
-   "date": "2026-12-09",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/tommy-tiernan-world-tour-of-galway-2026-12-09-190000-81502",
-   "category": "Comedy",
-   "id": "c92c6a5e568a",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "gac",
@@ -173,6 +146,7 @@
    "time": "7pm",
    "url": "https://www.leisureland.ie/calendar/tommy-tiernan-world-tour-of-galway-2/",
    "category": "Comedy",
+   "sold_out": true,
    "merged_from": [
     "leisureland",
     "roisindubh"
@@ -1089,6 +1063,19 @@
    "first_seen": "2026-10-04"
   },
   {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Torann : Cruachan",
+   "date": "2027-01-08",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/torann-cruachan-2027-01-08-190000-81970",
+   "category": "Music",
+   "id": "a38a371c9078",
+   "first_seen": "2026-12-10"
+  },
+  {
    "source": "monroes",
    "venue": "Monroe's Live",
    "town": "Galway City",
@@ -1904,7 +1891,7 @@
    "title": "Devil's House: 'The Body' Club Night",
    "date": "2027-02-05",
    "time": "11pm",
-   "url": "https://roisindubh.net/listings/devils-house-the-body-club-night-2027-02-05-230000-81965",
+   "url": "https://roisindubh.net/listings/devils-house-the-body-club-night-2027-02-05-230000-81964",
    "category": "Music",
    "id": "00e72342640d",
    "first_seen": "2026-12-09"
@@ -4819,19 +4806,6 @@
    "url": "https://roisindubh.net/listings/the-stunning-%28presale%29-2027-07-25-190000-81959",
    "category": "Music",
    "id": "ab3a74e7d35f",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Heineken Big Top",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Mary Wallopers",
-   "date": "2027-07-31",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/the-mary-wallopers-2027-07-31-190000",
-   "category": "Music",
-   "id": "7c5838c4ebe6",
    "first_seen": "2026-12-08"
   },
   {
