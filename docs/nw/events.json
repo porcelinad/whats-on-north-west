@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:21Z",
+ "generated_at": "2026-12-11T14:56Z",
  "failed_sources": [
   "Hawk's Well Theatre",
   "The Model"
@@ -9,41 +9,41 @@
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-12-06T07:23Z",
   "hawkswell": "2026-11-01T02:14Z",
-  "craftmonth_donegal": "2026-12-07T07:57Z",
-  "craftmonth_derry": "2026-12-07T07:57Z",
-  "craftmonth_derry_city": "2026-12-07T07:57Z",
-  "craftmonth_leitrim": "2026-12-07T07:57Z",
-  "craftmonth_sligo": "2026-12-07T07:57Z",
-  "craftmonth_tyrone": "2026-12-07T07:57Z",
-  "craftmonth_fermanagh": "2026-12-07T07:57Z",
+  "craftmonth_donegal": "2026-12-11T14:56Z",
+  "craftmonth_derry": "2026-12-11T14:56Z",
+  "craftmonth_derry_city": "2026-12-11T14:56Z",
+  "craftmonth_leitrim": "2026-12-11T14:56Z",
+  "craftmonth_sligo": "2026-12-11T14:56Z",
+  "craftmonth_tyrone": "2026-12-11T14:56Z",
+  "craftmonth_fermanagh": "2026-12-11T14:56Z",
   "heritageweek": "2026-12-10T14:21Z",
-  "allingham": "2026-12-08T10:52Z",
+  "allingham": "2026-12-11T14:56Z",
   "fomhair": "2026-12-10T14:21Z"
  },
  "consecutive_failures": {
-  "an_grianan": 1,
-  "rcc": 1,
-  "balor": 1,
-  "abbey": 3,
+  "an_grianan": 0,
+  "rcc": 0,
+  "balor": 0,
+  "abbey": 4,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 36,
+  "hawkswell": 37,
   "eaf": 0,
-  "craftmonth_donegal": 1,
-  "craftmonth_derry": 1,
-  "craftmonth_derry_city": 1,
-  "craftmonth_leitrim": 1,
-  "craftmonth_sligo": 1,
-  "craftmonth_tyrone": 1,
-  "craftmonth_fermanagh": 1,
+  "craftmonth_donegal": 0,
+  "craftmonth_derry": 0,
+  "craftmonth_derry_city": 0,
+  "craftmonth_leitrim": 0,
+  "craftmonth_sligo": 0,
+  "craftmonth_tyrone": 0,
+  "craftmonth_fermanagh": 0,
   "heritageweek": 0,
-  "thedock": 1,
+  "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 73,
-  "playhouse": 1,
+  "themodel": 74,
+  "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
  },
@@ -357,19 +357,6 @@
  },
  "events": [
   {
-   "source": "playhouse",
-   "venue": "The Playhouse",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Operation Desperation: Whats Next? 16 Days of Activism against Gender-Based Violence",
-   "date": "2026-11-25",
-   "end_date": "2026-12-10",
-   "url": "https://www.derryplayhouse.co.uk/event/operation-desperation-whats-next-16-days-of-activism-against-gender-based-violence",
-   "category": null,
-   "id": "7bb6e5d77600",
-   "first_seen": "2026-11-07"
-  },
-  {
    "source": "balor",
    "venue": "Balor Arts Centre",
    "town": "Ballybofey",
@@ -382,45 +369,6 @@
    "category": "Panto",
    "id": "12670eb3048d",
    "first_seen": "2026-09-09"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Rat Pack – Swingin’ at the Sands",
-   "date": "2026-12-10",
-   "url": "https://angrianan.com/event/rat-pack-swingin-at-the-sands/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873663880/events/128649519/seats?zone=Default",
-   "category": "Music",
-   "id": "b6b613d0c290",
-   "first_seen": "2026-07-14"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "RCC Cinema: Primetime",
-   "date": "2026-12-10",
-   "time": "8:00 pm",
-   "url": "https://regionalculturalcentre.com/events/rcc-cinema-primetime/",
-   "category": "Film",
-   "id": "51b0dee54e05",
-   "first_seen": "2026-10-24"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Roe Valley Arts and Cultural Centre",
-   "town": "Limavady",
-   "county": "Derry",
-   "title": "Landscape Painting for 18+yrs",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/landscape-painting-for-18-yrs/",
-   "category": null,
-   "id": "e03938dc6421",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "an_grianan",
@@ -852,7 +800,7 @@
    "date": "2026-12-19",
    "time": "2:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-make-christmas-jumper-making-with-the-ary-fox/",
-   "category": null,
+   "category": "Literature",
    "sold_out": true,
    "id": "9a50fcb80b1d",
    "first_seen": "2026-09-26"
@@ -916,6 +864,7 @@
    "date": "2026-12-19",
    "url": "https://struleartscentre.co.uk/show/sensitive-santa-a-relaxed-christmas-experience-2026/",
    "category": "Kids/Family",
+   "sold_out": true,
    "id": "5abad4ab109f",
    "first_seen": "2026-11-10"
   },
@@ -1031,6 +980,7 @@
    "date": "2026-12-22",
    "url": "https://struleartscentre.co.uk/show/beauty-the-beast-jrs-presented-by-hazel-wand-theater-school/",
    "category": "Musical",
+   "sold_out": true,
    "id": "13ddc173e3cd",
    "first_seen": "2026-11-04"
   },
@@ -1162,9 +1112,6 @@
    "time": "7:00 pm",
    "url": "https://regionalculturalcentre.com/events/portrait-painting-with-daniel-nelis/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "8b7b6323bcdb",
    "first_seen": "2026-11-25"
   },
@@ -1219,6 +1166,19 @@
    "category": "Music",
    "id": "6040db4e0270",
    "first_seen": "2026-09-29"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Saving For A Helicopter",
+   "date": "2027-01-10",
+   "url": "https://angrianan.com/event/saving-for-a-helicopter-2/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669939",
+   "category": "Drama",
+   "id": "30fb47b507bf",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "an_grianan",
@@ -1424,9 +1384,6 @@
    "time": "2:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-make-geli-printmaking-with-michelle-doherty/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "169fd8e2b7aa",
    "first_seen": "2026-11-25"
   },
@@ -1520,6 +1477,22 @@
    "first_seen": "2026-10-30"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Cinema: Trad (Trad Week)",
+   "date": "2027-01-28",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-cinema-trad-trad-week/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "cf7cc5682e0c",
+   "first_seen": "2026-12-11"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -1557,6 +1530,22 @@
    "category": "Music/Comedy",
    "id": "2d4c518da088",
    "first_seen": "2026-08-18"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Poor Creature",
+   "date": "2027-01-29",
+   "time": "7:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-poor-creature/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "98aee758e8d3",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "strule",
@@ -1681,6 +1670,22 @@
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
    "county": "Donegal",
+   "title": "Trad Week: Ceol ek Saath (Music Together)",
+   "date": "2027-01-31",
+   "time": "2:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-ceol-ek-saath-music-together/",
+   "category": "Workshop",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "51c0d6f49c9a",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
    "title": "Trad Week: Concertina Masterclass with Áine Ní Fhearraigh",
    "date": "2027-01-31",
    "time": "12:00 pm",
@@ -1691,6 +1696,38 @@
    "category": null,
    "id": "f9c72ea2b589",
    "first_seen": "2026-12-09"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Cristina Vane",
+   "date": "2027-01-31",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-cristina-vane/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "c98547436e27",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Niall de Búrca: Family Storytelling",
+   "date": "2027-01-31",
+   "time": "12:30 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-niall-de-burca-family-storytelling/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "3906c7035ad7",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "an_grianan",
@@ -1717,6 +1754,18 @@
    "category": "Music",
    "id": "e55479fd3f4a",
    "first_seen": "2026-08-12"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Guys & Dolls Jr – presented by Omagh High School",
+   "date": "2027-02-04",
+   "url": "https://struleartscentre.co.uk/show/guys-dolls-jr-presented-by-omagh-high-school/",
+   "category": "Musical",
+   "id": "75f8b1891a7f",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "playhouse",
@@ -2924,6 +2973,18 @@
    "first_seen": "2026-10-31"
   },
   {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Bystanders – Splódar Theatre",
+   "date": "2027-04-17",
+   "url": "https://www.thedock.ie/whats-on/bystanders",
+   "category": "Theatre",
+   "id": "1ea2f8b08511",
+   "first_seen": "2026-12-11"
+  },
+  {
    "source": "rcc",
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
@@ -2937,6 +2998,19 @@
    "first_seen": "2026-07-18"
   },
   {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "The Road to Buxton – St Eunan’s College",
+   "date": "2027-04-22",
+   "url": "https://angrianan.com/event/the-road-to-buxton-st-eunans-college/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873670011/events/128679928/seats?zone=Auditorium",
+   "category": "Theatre",
+   "id": "3af7f69f60cf",
+   "first_seen": "2026-12-11"
+  },
+  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -2948,6 +3022,31 @@
    "category": null,
    "id": "3ac8ac84eed5",
    "first_seen": "2026-10-10"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Gavin James – Solo Acoustic",
+   "date": "2027-04-22",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/gavin-james-solo-acoustic/",
+   "category": "Music",
+   "id": "34f1e3982464",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Kikuyu Land – World Cinema",
+   "date": "2027-04-22",
+   "url": "https://www.thedock.ie/whats-on/kikuyu-land",
+   "category": "Film",
+   "id": "0b946bf7e3ad",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "an_grianan",
@@ -2975,6 +3074,18 @@
    "category": "Music",
    "id": "1381a0bb3445",
    "first_seen": "2026-10-03"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Niamh Kavanagh – Songs & Stories",
+   "date": "2027-04-23",
+   "url": "https://www.thedock.ie/whats-on/niamh-kavanagh",
+   "category": "Music",
+   "id": "396ded4ae324",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "ardhowen",
@@ -3169,6 +3280,18 @@
    "first_seen": "2026-12-08"
   },
   {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Murder for Two",
+   "date": "2027-05-08",
+   "url": "https://www.derryplayhouse.co.uk/event/murder-for-two",
+   "category": null,
+   "id": "6b1f1bae8107",
+   "first_seen": "2026-12-11"
+  },
+  {
    "source": "nervecentre",
    "venue": "Nerve Centre",
    "town": "Derry",
@@ -3180,18 +3303,6 @@
    "category": "Music/Comedy",
    "id": "f48d5d63aad8",
    "first_seen": "2026-11-24"
-  },
-  {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "The Séamus Egan Project – Music Network",
-   "date": "2027-05-13",
-   "url": "https://www.thedock.ie/whats-on/the-séamus-egan-project",
-   "category": "Music",
-   "id": "e858dca001e2",
-   "first_seen": "2026-11-26"
   },
   {
    "source": "balor",
@@ -3218,6 +3329,20 @@
    "category": "Music",
    "id": "eb32689358f6",
    "first_seen": "2026-08-07"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Fair Deal – Abbey Theatre",
+   "date": "2027-05-20",
+   "end_date": "2027-05-21",
+   "url": "https://angrianan.com/event/fair-deal-abbey-theatre/",
+   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669894",
+   "category": "Theatre",
+   "id": "fffde3806e1e",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "ardhowen",
@@ -3474,6 +3599,19 @@
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
    "county": "Donegal",
+   "title": "Gavin James",
+   "date": "2027-09-11",
+   "url": "https://angrianan.com/event/gavin-james/",
+   "booking_url": "https://angrianan.ticketsolve.com/shows/873669973/events",
+   "category": "Music",
+   "id": "f41ad0e6805f",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
    "title": "Bridesmaids of Northern Ireland",
    "date": "2027-09-16",
    "url": "https://angrianan.com/event/bridesmaids-of-northern-ireland/",
@@ -3507,6 +3645,19 @@
    "category": "Music",
    "id": "9ce4478ac623",
    "first_seen": "2026-10-24"
+  },
+  {
+   "source": "ardhowen",
+   "venue": "Ardhowen Theatre",
+   "town": "Enniskillen",
+   "county": "Fermanagh",
+   "title": "Thank You For The Musicals 2",
+   "date": "2027-10-01",
+   "time": "8:00pm",
+   "url": "https://ardhowen.com/show/thank-you-for-the-musicals-2/",
+   "category": "Music",
+   "id": "78c7e0fc8c2e",
+   "first_seen": "2026-12-11"
   },
   {
    "source": "playhouse",
@@ -4006,19 +4157,6 @@
    "first_seen": "2026-11-08"
   },
   {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "RCC Cinema: The Portuguese House",
-   "date": "2027-11-05",
-   "time": "8:00 pm",
-   "url": "https://regionalculturalcentre.com/events/rcc-cinema-the-portuguese-house/",
-   "category": "Film",
-   "id": "b083bde1de96",
-   "first_seen": "2026-11-13"
-  },
-  {
    "source": "eventbrite_donegal",
    "venue": "3H5W+84",
    "town": "",
@@ -4108,19 +4246,6 @@
    "category": null,
    "id": "704e036e6f6e",
    "first_seen": "2026-11-19"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "RCC Cinema: The Incomer",
-   "date": "2027-11-12",
-   "time": "8:00 pm",
-   "url": "https://regionalculturalcentre.com/events/rcc-cinema-the-incomer/",
-   "category": "Film",
-   "id": "c47fdf27a494",
-   "first_seen": "2026-11-21"
   },
   {
    "source": "eventbrite_donegal",
@@ -4301,19 +4426,6 @@
    "url": "https://www.eventbrite.ie/d/ireland--donegal/the-antrim-rambler-guided-walks-the-glenshane-circuit-in-county-derry/",
    "category": null,
    "id": "cb40d1f6eca4",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Palestinian Culture Night",
-   "date": "2027-11-28",
-   "time": "6:30 pm",
-   "url": "https://regionalculturalcentre.com/events/palestinian-culture-night/",
-   "category": "Music",
-   "id": "02e6b56bbb4a",
    "first_seen": "2026-12-06"
   }
  ]
