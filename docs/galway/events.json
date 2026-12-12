@@ -1,21 +1,22 @@
 {
- "generated_at": "2026-12-11T15:49Z",
+ "generated_at": "2026-12-12T15:06Z",
  "failed_sources": [
   "Town Hall Theatre",
+  "Eye Cinema",
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 8,
+  "tht": 9,
   "monroes": 0,
   "roisindubh": 0,
-  "gfs": 4,
+  "gfs": 5,
   "gac": 0,
-  "mick_lally": 2,
+  "mick_lally": 3,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 55
+  "galway_city_museum": 56
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -53,24 +54,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "source": "leisureland",
-   "venue": "Leisureland",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Tommy Tiernan: World Tour Of Galway",
-   "date": "2026-12-11",
-   "time": "7pm",
-   "url": "https://www.leisureland.ie/calendar/tommy-tiernan-world-tour-of-galway-2/",
-   "category": "Comedy",
-   "sold_out": true,
-   "merged_from": [
-    "leisureland",
-    "roisindubh"
-   ],
-   "id": "12e23471b737",
-   "first_seen": "2026-10-04"
-  },
-  {
    "source": "mick_lally",
    "venue": "Mick Lally Theatre",
    "town": "Galway City",
@@ -82,46 +65,6 @@
    "category": "Theatre",
    "id": "ce562e55eb98",
    "first_seen": "2026-11-26"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Essential Collection - A Tribute to George Michael",
-   "date": "2026-12-11",
-   "time": "Doors 8pm",
-   "url": "https://monroes.ie/products/the-essential-collection",
-   "category": "Music",
-   "id": "52356427fa75",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Club GASS",
-   "date": "2026-12-11",
-   "time": "10pm",
-   "url": "https://roisindubh.net/listings/club-gass-2026-12-11-220000-81921",
-   "category": "Music",
-   "id": "464602890fad",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Florence Road",
-   "date": "2026-12-11",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/florence-road-2026-12-11-190000-81316",
-   "sold_out": true,
-   "category": "Music",
-   "id": "7d493d4f72c5",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "tht",
@@ -208,8 +151,8 @@
    "county": "Galway",
    "title": "The Riptide Movement",
    "date": "2026-12-12",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/the-riptide-movement-2026-12-12-200000-81266",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/the-riptide-movement-2026-12-12-193000-81266",
    "category": "Music",
    "id": "85156de58a9d",
    "first_seen": "2026-10-04"
@@ -273,28 +216,28 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
-   "title": "The Script: Irish Pub Sessions (6pm)",
+   "title": "The Script: Irish Pub Sessions (7pm)",
    "date": "2026-12-14",
-   "time": "6pm",
-   "url": "https://roisindubh.net/listings/the-script-irish-pub-sessions-%286pm%29-2026-12-14-180000-81548",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/the-script-irish-pub-sessions-%287pm%29-2026-12-14-190000-81548",
    "booking_url": "https://spindizzyrecords.com/products/the-script-outstore-roisin-dubh-galway-december-14th",
    "category": "Music",
-   "id": "a1a8bb6baece",
-   "first_seen": "2026-10-04"
+   "id": "57679962ed83",
+   "first_seen": "2026-12-12"
   },
   {
    "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
-   "title": "The Script: Irish Pub Sessions (9pm)",
+   "title": "The Script: Irish Pub Sessions (9:15pm)",
    "date": "2026-12-14",
-   "time": "9pm",
-   "url": "https://roisindubh.net/listings/the-script-irish-pub-sessions-%289pm%29-2026-12-14-210000-81549",
+   "time": "9:15pm",
+   "url": "https://roisindubh.net/listings/the-script-irish-pub-sessions-%28915pm%29-2026-12-14-211500-81549",
    "booking_url": "https://spindizzyrecords.com/products/the-script-outstore-roisin-dubh-galway-december-14th-show-2",
    "category": "Music",
-   "id": "5298fb50e027",
-   "first_seen": "2026-10-04"
+   "id": "3e91b5670fa2",
+   "first_seen": "2026-12-12"
   },
   {
    "source": "tht",
@@ -625,6 +568,19 @@
    "category": "Music",
    "id": "a5ebe4302c03",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh (Top Bar)",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Slow Attack of The Mumbling Folk",
+   "date": "2026-12-19",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/slow-attack-of-the-mumbling-folk-2026-12-19-200000-81974",
+   "category": "Music",
+   "id": "add5da3394c6",
+   "first_seen": "2026-12-12"
   },
   {
    "source": "roisindubh",
@@ -998,19 +954,6 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
-   "title": "Last Orders",
-   "date": "2027-01-09",
-   "time": "11:30pm",
-   "url": "https://roisindubh.net/listings/last-orders-2027-01-09-233000-81353",
-   "category": "Music",
-   "id": "ce1f6f244fd5",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
    "title": "Torann : Gama Bomb & Slomatics",
    "date": "2027-01-09",
    "time": "8pm",
@@ -1018,45 +961,6 @@
    "category": "Music",
    "id": "1bd7cb9491df",
    "first_seen": "2026-12-02"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Powerhaus",
-   "date": "2027-01-09",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/powerhuas-2027-01-09-230000-81121",
-   "category": "Music",
-   "id": "fafd819f7285",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "John Conneely Inc.",
-   "date": "2027-01-10",
-   "time": "11:59pm",
-   "url": "https://roisindubh.net/listings/john-conneely-inc.-2027-01-10-235900-80908",
-   "category": "Music",
-   "id": "6cf5f75fc74d",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Open Mic Night",
-   "date": "2027-01-10",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/open-mic-night-2027-01-10-200000-81036",
-   "category": "Music",
-   "id": "238f3d1ed075",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "roisindubh",
