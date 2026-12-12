@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-12-11T14:56Z",
+ "generated_at": "2026-12-12T14:43Z",
  "failed_sources": [
+  "Abbey Arts Centre",
   "Hawk's Well Theatre",
   "The Model"
  ],
@@ -24,12 +25,12 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 4,
+  "abbey": 5,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 37,
+  "hawkswell": 38,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -42,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 74,
+  "themodel": 75,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -385,49 +386,13 @@
    "first_seen": "2026-08-01"
   },
   {
-   "source": "nervecentre",
-   "venue": "Nerve Centre",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Bell X1 | Good Bones Tour 2026",
-   "date": "2026-12-11",
-   "url": "https://nervecentre.org/whats-on/bell-x1-good-bones-tour-2026",
-   "category": "Music/Comedy",
-   "id": "71e89faf20c3",
-   "first_seen": "2026-09-10"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-11",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-11/",
-   "category": null,
-   "id": "ffbb601cf413",
-   "first_seen": "2026-09-19"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Brass and Choral Christmas Spectacular",
-   "date": "2026-12-11",
-   "time": "8:00pm",
-   "url": "https://struleartscentre.co.uk/show/brass-and-choral-christmas-spectacular-2026/",
-   "category": "Music",
-   "id": "6bce51183c4b",
-   "first_seen": "2026-10-10"
-  },
-  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
    "county": "Fermanagh",
    "title": "Disney’s Frozen – The West End Musical",
    "date": "2026-12-12",
+   "time": "8:00pm",
    "url": "https://ardhowen.com/show/disneys-frozen-the-west-end-musical/",
    "category": "Musical",
    "sold_out": true,
@@ -497,19 +462,6 @@
    "category": "Music",
    "id": "96fcb8e07176",
    "first_seen": "2026-08-01"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Tom Sweeney’s Family Christmas Cracker",
-   "date": "2026-12-12",
-   "time": "2:00pm",
-   "url": "https://struleartscentre.co.uk/show/tom-sweeneys-family-christmas-cracker-2026/",
-   "category": "Kids/Family",
-   "id": "30e12b72857f",
-   "first_seen": "2026-10-10"
   },
   {
    "source": "playhouse",
@@ -978,9 +930,8 @@
    "county": "Tyrone",
    "title": "Beauty & The Beast Jrs presented by Hazel Wand Theatre School",
    "date": "2026-12-22",
-   "url": "https://struleartscentre.co.uk/show/beauty-the-beast-jrs-presented-by-hazel-wand-theater-school/",
+   "url": "https://struleartscentre.co.uk/show/beauty-the-beast-jrs-presented-by-hazel-wand-theatre-school/",
    "category": "Musical",
-   "sold_out": true,
    "id": "13ddc173e3cd",
    "first_seen": "2026-11-04"
   },
@@ -1070,6 +1021,7 @@
    "time": "8:00PM",
    "url": "https://nervecentre.org/whats-on/chasing-abbey",
    "category": "Music/Comedy",
+   "sold_out": true,
    "id": "7cb9e8d9582a",
    "first_seen": "2026-09-09"
   },
@@ -1604,16 +1556,61 @@
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
    "county": "Donegal",
+   "title": "Trad Week: Afternoon Trad Session: Music and Dance",
+   "date": "2027-01-30",
+   "time": "1:30 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-afternoon-trad-session-music-and-dance/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "0a465bbbc33d",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Fiddlers in East Donegal by Martin McGinley",
+   "date": "2027-01-30",
+   "time": "12:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-fiddlers-in-east-donegal-by-martin-mcginley/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "2c11cfdeaf72",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
    "title": "Trad Week: NOTIFY supported by Jack Houston",
    "date": "2027-01-30",
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-notify-supported-by-jack-houston/",
    "category": "Trad Week",
+   "id": "f4134b6d1679",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Sean-Nós Choir – Glórthaí Uladh",
+   "date": "2027-01-30",
+   "time": "3:30 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-sean-nos-choir-glorthai-uladh/",
+   "category": "Trad Week",
    "merged_from": [
     "rcc"
    ],
-   "id": "f4134b6d1679",
-   "first_seen": "2026-12-09"
+   "id": "58794962c8ba",
+   "first_seen": "2026-12-12"
   },
   {
    "source": "st_columbs",
@@ -1690,9 +1687,6 @@
    "date": "2027-01-31",
    "time": "12:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-concertina-masterclass-with-aine-ni-fhearraigh/",
-   "merged_from": [
-    "rcc"
-   ],
    "category": null,
    "id": "f9c72ea2b589",
    "first_seen": "2026-12-09"
@@ -1728,6 +1722,70 @@
    ],
    "id": "3906c7035ad7",
    "first_seen": "2026-12-11"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "St. Brigid’s Day Cross-Making with Cathal McGinley",
+   "date": "2027-02-01",
+   "time": "1:00 pm",
+   "url": "https://regionalculturalcentre.com/events/st-brigids-day-cross-making-with-cathal-mcginley/",
+   "category": "Workshop",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "18fc9c3b00dc",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Pop-Up Gaeltacht",
+   "date": "2027-02-01",
+   "time": "1:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-pop-up-gaeltacht/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "c04dda6e0ca4",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Try an Instrument with Ceol na Coille",
+   "date": "2027-02-01",
+   "time": "2:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-try-an-instrument-with-ceol-na-coille/",
+   "category": "Workshop",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "d8f3e3beb74b",
+   "first_seen": "2026-12-12"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Tura Artura: Family Sean-nós Dancing",
+   "date": "2027-02-01",
+   "time": "1:30 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-tura-artura-family-sean-nos-dancing/",
+   "category": "Workshop",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "edd4adf622d5",
+   "first_seen": "2026-12-12"
   },
   {
    "source": "an_grianan",
@@ -2091,6 +2149,18 @@
    "first_seen": "2026-08-01"
   },
   {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "NAZA – World Cinema",
+   "date": "2027-02-18",
+   "url": "https://www.thedock.ie/whats-on/naza",
+   "category": "Film",
+   "id": "2b81e8cab694",
+   "first_seen": "2026-12-12"
+  },
+  {
    "source": "nervecentre",
    "venue": "Foyle Arena",
    "town": "Derry",
@@ -2190,9 +2260,6 @@
    "time": "7:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-make-learn-to-dj-with-dj-dano/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "81d0f8aa6c98",
    "first_seen": "2026-11-25"
   },
@@ -2284,9 +2351,6 @@
    "time": "11:00 am",
    "url": "https://regionalculturalcentre.com/events/rcc-make-statement-earring-masterclass-with-lisa-mccormack/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "be4ebd7ab3dd",
    "first_seen": "2026-11-25"
   },
@@ -2559,9 +2623,6 @@
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/robocobra-quartet-junior-brother/",
    "category": "Music, Kids/Family",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "4f68c452dd7d",
    "first_seen": "2026-12-09"
   },
@@ -2640,9 +2701,6 @@
    "time": "2:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-make-upcycling-papercraft-workshop-with-moira-mchugh/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "edbc622e9feb",
    "first_seen": "2026-11-25"
   },
@@ -2941,9 +2999,6 @@
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/albert-lee-and-his-band/",
    "category": "Music",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "b077e597d435",
    "first_seen": "2026-12-08"
   },
@@ -3074,18 +3129,6 @@
    "category": "Music",
    "id": "1381a0bb3445",
    "first_seen": "2026-10-03"
-  },
-  {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "Niamh Kavanagh – Songs & Stories",
-   "date": "2027-04-23",
-   "url": "https://www.thedock.ie/whats-on/niamh-kavanagh",
-   "category": "Music",
-   "id": "396ded4ae324",
-   "first_seen": "2026-12-11"
   },
   {
    "source": "ardhowen",
@@ -4427,6 +4470,19 @@
    "category": null,
    "id": "cb40d1f6eca4",
    "first_seen": "2026-12-06"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Radisson Blu Hotel & Spa, Sligo",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Onoir Live - Radisson Blu ,Sligo December 4th 2026",
+   "date": "2027-12-04",
+   "time": "20:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/onoir-live-radisson-blu-sligo-december-4th-2026/",
+   "category": null,
+   "id": "b0f668c553c3",
+   "first_seen": "2026-12-12"
   }
  ]
 }
