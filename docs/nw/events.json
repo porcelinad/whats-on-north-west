@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:43Z",
+ "generated_at": "2026-12-13T13:17Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -8,7 +8,7 @@
  "source_last_run": {
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
-  "eaf": "2026-12-06T07:23Z",
+  "eaf": "2026-12-13T13:17Z",
   "hawkswell": "2026-11-01T02:14Z",
   "craftmonth_donegal": "2026-12-11T14:56Z",
   "craftmonth_derry": "2026-12-11T14:56Z",
@@ -17,20 +17,20 @@
   "craftmonth_sligo": "2026-12-11T14:56Z",
   "craftmonth_tyrone": "2026-12-11T14:56Z",
   "craftmonth_fermanagh": "2026-12-11T14:56Z",
-  "heritageweek": "2026-12-10T14:21Z",
+  "heritageweek": "2026-12-13T13:17Z",
   "allingham": "2026-12-11T14:56Z",
-  "fomhair": "2026-12-10T14:21Z"
+  "fomhair": "2026-12-13T13:17Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 5,
+  "abbey": 6,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 38,
+  "hawkswell": 39,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 75,
+  "themodel": 76,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -358,73 +358,6 @@
  },
  "events": [
   {
-   "source": "balor",
-   "venue": "Balor Arts Centre",
-   "town": "Ballybofey",
-   "county": "Donegal",
-   "title": "Cinderella 2 - The Sisters Revenge!",
-   "date": "2026-11-27",
-   "end_date": "2026-12-12",
-   "time": "4:00 pm - 8:00 pm",
-   "url": "https://www.balorartscentre.com/?event=cinderella-2-the-sisters-revenge",
-   "category": "Panto",
-   "id": "12670eb3048d",
-   "first_seen": "2026-09-09"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "The Nutcracker",
-   "date": "2026-12-11",
-   "end_date": "2026-12-12",
-   "url": "https://angrianan.com/event/the-nutcracker/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873666699",
-   "category": "Kids/Family",
-   "id": "383706431058",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "ardhowen",
-   "venue": "Ardhowen Theatre",
-   "town": "Enniskillen",
-   "county": "Fermanagh",
-   "title": "Disney’s Frozen – The West End Musical",
-   "date": "2026-12-12",
-   "time": "8:00pm",
-   "url": "https://ardhowen.com/show/disneys-frozen-the-west-end-musical/",
-   "category": "Musical",
-   "sold_out": true,
-   "id": "42440181b5c3",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "mcgrorys",
-   "venue": "McGrory's Hotel",
-   "town": "Culdaff",
-   "county": "Donegal",
-   "title": "Seán Keane",
-   "date": "2026-12-12",
-   "url": "https://www.mcgrorys.ie/entertainment/78-178/",
-   "category": "Music",
-   "id": "7e3254d77917",
-   "first_seen": "2026-07-20"
-  },
-  {
-   "source": "nervecentre",
-   "venue": "Nerve Centre",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "The Shop Around the Corner (Cinematic Breakfasts) | Nerve Winter Cinema",
-   "date": "2026-12-12",
-   "time": "11:00AM",
-   "url": "https://nervecentre.org/whats-on/the-shop-around-the-corner-cinematic-breakfasts-nerve-winter-cinema",
-   "category": "Film",
-   "id": "60586208c039",
-   "first_seen": "2026-10-29"
-  },
-  {
    "source": "rcc",
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
@@ -437,31 +370,6 @@
    "category": "Exhibition",
    "id": "53bf26139c9d",
    "first_seen": "2026-11-04"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-12",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-12/",
-   "category": null,
-   "id": "00267c690633",
-   "first_seen": "2026-09-19"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Nashville Live",
-   "date": "2026-12-12",
-   "time": "7:30pm",
-   "url": "https://struleartscentre.co.uk/show/nashville-live/",
-   "category": "Music",
-   "id": "96fcb8e07176",
-   "first_seen": "2026-08-01"
   },
   {
    "source": "playhouse",
@@ -4483,6 +4391,19 @@
    "category": null,
    "id": "b0f668c553c3",
    "first_seen": "2026-12-12"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Dicey Riley's",
+   "town": "Strabane",
+   "county": "Tyrone",
+   "title": "MAMMOTH HEAD / DARREN DOHERTY & THE HEATHEN CHOIR / MUTED TWEED",
+   "date": "2027-12-05",
+   "time": "20:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/mammoth-head-darren-doherty-the-heathen-choir-muted-tweed/",
+   "category": null,
+   "id": "3ad368352672",
+   "first_seen": "2026-12-13"
   }
  ]
 }
