@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:06Z",
+ "generated_at": "2026-12-13T13:54Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Eye Cinema",
@@ -7,16 +7,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 9,
+  "tht": 10,
   "monroes": 0,
   "roisindubh": 0,
-  "gfs": 5,
+  "gfs": 6,
   "gac": 0,
-  "mick_lally": 3,
+  "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 56
+  "galway_city_museum": 57
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -52,124 +52,6 @@
    "category": "Exhibition",
    "id": "f5817655fc8e",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "mick_lally",
-   "venue": "Mick Lally Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Druid Debuts 2026",
-   "date": "2026-12-11",
-   "end_date": "2026-12-12",
-   "url": "https://www.druid.ie/productions/druid-debuts-2026",
-   "category": "Theatre",
-   "id": "ce562e55eb98",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "tht",
-   "venue": "Black Box Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Bingo Loco: Christmas Edition",
-   "date": "2026-12-12",
-   "url": "https://tht.ie/4951/bingo-loco-christmas-edition",
-   "booking_url": "https://eu.bingoloco.com/galway",
-   "category": "Variety",
-   "id": "34bd1b357520",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "leisureland",
-   "venue": "Leisureland",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Madra Salach",
-   "date": "2026-12-12",
-   "time": "7pm",
-   "url": "https://www.leisureland.ie/calendar/madra-salach/",
-   "category": "Music",
-   "id": "67f8eab8118a",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Alabama 3",
-   "date": "2026-12-12",
-   "time": "Doors 7pm",
-   "url": "https://monroes.ie/products/alabama-4",
-   "category": "Music",
-   "id": "af9a80e5e087",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Monroe's Late Night Venue: DJ Will Softly",
-   "date": "2026-12-12",
-   "time": "Doors 11pm",
-   "url": "https://monroes.ie/products/monroes-late-night-venue-dj-will-softly",
-   "category": "Music",
-   "id": "82c98b4897e6",
-   "first_seen": "2026-11-14"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "No Scrubs: 90s & 00s R&B Xmas Party",
-   "date": "2026-12-12",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/no-scrubs-90s-and-00s-r-and-b-xmas-party-2026-12-12-230000-81727",
-   "category": "Music",
-   "id": "f1645c13e706",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "No Scrubs: 90s & 00s R&B Xmas Party: Student Ticket",
-   "date": "2026-12-12",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/no-scrubs-90s-and-00s-r-and-b-xmas-party-student-ticket-2026-12-12-230000-81728",
-   "category": "Music",
-   "id": "5b3251623622",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Riptide Movement",
-   "date": "2026-12-12",
-   "time": "7:30pm",
-   "url": "https://roisindubh.net/listings/the-riptide-movement-2026-12-12-193000-81266",
-   "category": "Music",
-   "id": "85156de58a9d",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Un-Holy Night! A Sing Along Social Christmas Special",
-   "date": "2026-12-12",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/un-holy-night%21-a-sing-along-social-christmas-special-2026-12-12-200000-81705",
-   "sold_out": true,
-   "category": "Music",
-   "id": "aa9f0f3ba974",
-   "first_seen": "2026-11-06"
   },
   {
    "source": "tht",
@@ -4289,6 +4171,18 @@
    "category": "Music",
    "id": "08dc8e0e8a03",
    "first_seen": "2026-10-26"
+  },
+  {
+   "source": "monroes",
+   "venue": "Monroe's Live",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Galway Folk Festival 2027 - Weekend Pass Early Bird Phase Three",
+   "date": "2027-06-11",
+   "url": "https://monroes.ie/products/galway-folk-festival-2027-weekend-pass-early-bird-phase-three",
+   "category": "Music",
+   "id": "101423857e2e",
+   "first_seen": "2026-12-13"
   },
   {
    "source": "monroes",
