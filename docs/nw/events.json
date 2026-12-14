@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:17Z",
+ "generated_at": "2026-12-14T13:56Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -10,27 +10,27 @@
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-12-13T13:17Z",
   "hawkswell": "2026-11-01T02:14Z",
-  "craftmonth_donegal": "2026-12-11T14:56Z",
-  "craftmonth_derry": "2026-12-11T14:56Z",
-  "craftmonth_derry_city": "2026-12-11T14:56Z",
-  "craftmonth_leitrim": "2026-12-11T14:56Z",
-  "craftmonth_sligo": "2026-12-11T14:56Z",
-  "craftmonth_tyrone": "2026-12-11T14:56Z",
-  "craftmonth_fermanagh": "2026-12-11T14:56Z",
+  "craftmonth_donegal": "2026-12-14T13:56Z",
+  "craftmonth_derry": "2026-12-14T13:56Z",
+  "craftmonth_derry_city": "2026-12-14T13:56Z",
+  "craftmonth_leitrim": "2026-12-14T13:56Z",
+  "craftmonth_sligo": "2026-12-14T13:56Z",
+  "craftmonth_tyrone": "2026-12-14T13:56Z",
+  "craftmonth_fermanagh": "2026-12-14T13:56Z",
   "heritageweek": "2026-12-13T13:17Z",
-  "allingham": "2026-12-11T14:56Z",
+  "allingham": "2026-12-14T13:56Z",
   "fomhair": "2026-12-13T13:17Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 6,
+  "abbey": 7,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 39,
+  "hawkswell": 40,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 76,
+  "themodel": 77,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -383,57 +383,6 @@
    "category": null,
    "id": "6e1c1895f07f",
    "first_seen": "2026-11-03"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "DMEP Christmas Concert 2026",
-   "date": "2026-12-13",
-   "url": "https://angrianan.com/event/dmep-christmas-concert-2026/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873667100/events/128663466/seats?zone=Auditorium",
-   "category": "Music",
-   "id": "4b9227da86ce",
-   "first_seen": "2026-08-22"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Clanree Hotel, Conference & Leisure Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "ONOIR IN CONCERT",
-   "date": "2026-12-13",
-   "time": "19:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/onoir-in-concert/",
-   "category": null,
-   "id": "f44beabfe02f",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "nervecentre",
-   "venue": "Nerve Centre",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Meet Me in St Louis (Cinematic Breakfasts) | Nerve Winter Cinema",
-   "date": "2026-12-13",
-   "time": "11:00AM",
-   "url": "https://nervecentre.org/whats-on/meet-me-in-st-louis-cinematic-breakfasts-nerve-winter-cinema",
-   "category": "Film",
-   "id": "aef57e35f9e6",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-13",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-13/",
-   "category": null,
-   "id": "eeae846e50ae",
-   "first_seen": "2026-09-19"
   },
   {
    "source": "an_grianan",
@@ -2341,6 +2290,22 @@
    "first_seen": "2026-08-07"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Spring Sounds 2027",
+   "date": "2027-03-04",
+   "time": "2:00pm",
+   "url": "https://struleartscentre.co.uk/show/spring-sounds-2027/",
+   "category": "Music",
+   "merged_from": [
+    "strule"
+   ],
+   "id": "ae01e8513bfa",
+   "first_seen": "2026-12-14"
+  },
+  {
    "source": "thedock",
    "venue": "The Dock",
    "town": "Carrick-on-Shannon",
@@ -3479,6 +3444,19 @@
    "first_seen": "2026-12-09"
   },
   {
+   "source": "ardhowen",
+   "venue": "Ardhowen Theatre",
+   "town": "Enniskillen",
+   "county": "Fermanagh",
+   "title": "Onoir live in Concert",
+   "date": "2027-07-01",
+   "time": "8:00pm",
+   "url": "https://ardhowen.com/show/onoir-live-in-concert-2/",
+   "category": "Music",
+   "id": "f247c4be6340",
+   "first_seen": "2026-12-14"
+  },
+  {
    "source": "rcc",
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
@@ -3544,6 +3522,19 @@
    "category": "Music",
    "id": "dea2027f0951",
    "first_seen": "2026-09-17"
+  },
+  {
+   "source": "ardhowen",
+   "venue": "Ardhowen Theatre",
+   "town": "Enniskillen",
+   "county": "Fermanagh",
+   "title": "Gavin James",
+   "date": "2027-09-03",
+   "time": "8:00pm",
+   "url": "https://ardhowen.com/show/gavin-james/",
+   "category": "Music",
+   "id": "d51dd046aae4",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "an_grianan",
