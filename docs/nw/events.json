@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:56Z",
+ "generated_at": "2026-12-15T19:29Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -25,12 +25,12 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 7,
+  "abbey": 8,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 40,
+  "hawkswell": 41,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 77,
+  "themodel": 78,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -354,7 +354,8 @@
   "https://www.balorartscentre.com/?event=the-ghostlight-sessions-august-2026": "The Turfmen | Tanya McCole | Lorc D",
   "https://www.balorartscentre.com/?event=the-ghostlight-sessions-september-2026": "Lazember | DK | Stitch",
   "https://www.balorartscentre.com/?event=the-ghostlight-sessions-october-2026": "GL OCt TSolve – 1",
-  "https://www.balorartscentre.com/?event=the-ghostlight-sessions-november-2026": "Now in it’s 9th year The Ghostlight Sessions is one of the country’s longest running established original emerging music nights. Each night features 3 30 minute sets performed by some of Ireland’s best new musical talent. November’s Ghostlight is the final one of 2026. We’re excited to introduce Heron Red and Porter Boys Social Club while our resident MC Dean Maywood also takes the spotlight."
+  "https://www.balorartscentre.com/?event=the-ghostlight-sessions-november-2026": "Now in it’s 9th year The Ghostlight Sessions is one of the country’s longest running established original emerging music nights. Each night features 3 30 minute sets performed by some of Ireland’s best new musical talent. November’s Ghostlight is the final one of 2026. We’re excited to introduce Heron Red and Porter Boys Social Club while our resident MC Dean Maywood also takes the spotlight.",
+  "https://www.balorartscentre.com/?event=the-ghostlight-sessions-february-2027": "DiG! | Noble | Melted Welly"
  },
  "events": [
   {
@@ -398,18 +399,6 @@
    "first_seen": "2026-07-14"
   },
   {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-15",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-15/",
-   "category": null,
-   "id": "0df145f9aa90",
-   "first_seen": "2026-09-19"
-  },
-  {
    "source": "thedock",
    "venue": "The Dock",
    "town": "Carrick-on-Shannon",
@@ -428,6 +417,7 @@
    "county": "Fermanagh",
    "title": "Little Red Riding Hood’s Christmas Adventure:",
    "date": "2026-12-16",
+   "time": "11:00am",
    "url": "https://ardhowen.com/show/little-red-riding-hoods-christmas-adventure/",
    "category": "Kids/Family",
    "id": "9b08e38266c4",
@@ -1016,6 +1006,18 @@
    "first_seen": "2026-11-13"
   },
   {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "A Quiet Love – Classic Cinema",
+   "date": "2027-01-13",
+   "url": "https://www.thedock.ie/whats-on/a-quiet-love",
+   "category": "Film",
+   "id": "0f3afca9d9f3",
+   "first_seen": "2026-12-15"
+  },
+  {
    "source": "strule",
    "venue": "Strule Arts Centre",
    "town": "Omagh",
@@ -1137,12 +1139,12 @@
    "venue": "The Dock",
    "town": "Carrick-on-Shannon",
    "county": "Leitrim",
-   "title": "The Toni Cade Bambara School of Organizing – Film Screening",
+   "title": "The Toni Cade Bambara School of Organizing – World Cinema",
    "date": "2027-01-21",
    "url": "https://www.thedock.ie/whats-on/the-toni-cade-bambara-school-of-organizing",
    "category": "Film",
-   "id": "4cb43ddddb13",
-   "first_seen": "2026-11-21"
+   "id": "dde229592c26",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "ardhowen",
@@ -1800,6 +1802,19 @@
    "first_seen": "2026-10-13"
   },
   {
+   "source": "balor",
+   "venue": "Balor Arts Centre",
+   "town": "Ballybofey",
+   "county": "Donegal",
+   "title": "The Ghostlight Sessions February 2027 — DiG! | Noble | Melted Welly",
+   "date": "2027-02-11",
+   "time": "8:00 pm",
+   "url": "https://www.balorartscentre.com/?event=the-ghostlight-sessions-february-2027",
+   "category": "Music",
+   "id": "0085e5fe7b9b",
+   "first_seen": "2026-12-15"
+  },
+  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -2006,6 +2021,20 @@
    "first_seen": "2026-08-01"
   },
   {
+   "source": "balor",
+   "venue": "Balor Arts Centre",
+   "town": "Ballybofey",
+   "county": "Donegal",
+   "title": "Bookworms",
+   "date": "2027-02-18",
+   "end_date": "2027-02-20",
+   "time": "8:00 pm",
+   "url": "https://www.balorartscentre.com/?event=bookworms",
+   "category": "Drama",
+   "id": "68c6ea098c93",
+   "first_seen": "2026-12-15"
+  },
+  {
    "source": "thedock",
    "venue": "The Dock",
    "town": "Carrick-on-Shannon",
@@ -2197,6 +2226,19 @@
    "category": "Drama",
    "id": "ca2ea27da2a6",
    "first_seen": "2026-11-20"
+  },
+  {
+   "source": "balor",
+   "venue": "Balor Arts Centre",
+   "town": "Ballybofey",
+   "county": "Donegal",
+   "title": "Bystanders",
+   "date": "2027-02-27",
+   "time": "8:00 pm",
+   "url": "https://www.balorartscentre.com/?event=bystanders",
+   "category": "Drama",
+   "id": "c11d385206e6",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "rcc",
@@ -2785,6 +2827,20 @@
    "first_seen": "2026-08-01"
   },
   {
+   "source": "balor",
+   "venue": "Balor Arts Centre",
+   "town": "Ballybofey",
+   "county": "Donegal",
+   "title": "Girls Weekend 3 - Vegas Wedding",
+   "date": "2027-04-08",
+   "end_date": "2027-04-10",
+   "time": "8:00 pm",
+   "url": "https://www.balorartscentre.com/?event=girls-weekend-3-vegas-wedding",
+   "category": "Comedy",
+   "id": "16634ee8072e",
+   "first_seen": "2026-12-15"
+  },
+  {
    "source": "strule",
    "venue": "Strule Arts Centre",
    "town": "Omagh",
@@ -2965,18 +3021,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "Kikuyu Land – World Cinema",
-   "date": "2027-04-22",
-   "url": "https://www.thedock.ie/whats-on/kikuyu-land",
-   "category": "Film",
-   "id": "0b946bf7e3ad",
-   "first_seen": "2026-12-11"
-  },
-  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -3131,6 +3175,19 @@
    "category": "Drama",
    "id": "5facaae70205",
    "first_seen": "2026-10-06"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Bruiser Theatre Company presents Murder For Two",
+   "date": "2027-05-05",
+   "time": "7:30pm",
+   "url": "https://struleartscentre.co.uk/show/bruiser-theatre-company-presents-murder-for-two/",
+   "category": "Musical",
+   "id": "7e76fcb29a17",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "an_grianan",
@@ -3537,6 +3594,19 @@
    "first_seen": "2026-12-14"
   },
   {
+   "source": "balor",
+   "venue": "Balor Arts Centre",
+   "town": "Ballybofey",
+   "county": "Donegal",
+   "title": "BeeGees Gold UK – A Tribute to the BeeGees",
+   "date": "2027-09-08",
+   "time": "8:00 pm",
+   "url": "https://www.balorartscentre.com/?event=beegees-gold-uk-a-tribute-to-the-beegees",
+   "category": "Music",
+   "id": "7e133b57d24b",
+   "first_seen": "2026-12-15"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -3548,6 +3618,19 @@
    "category": "Music",
    "id": "f41ad0e6805f",
    "first_seen": "2026-12-11"
+  },
+  {
+   "source": "balor",
+   "venue": "Balor Arts Centre",
+   "town": "Ballybofey",
+   "county": "Donegal",
+   "title": "Anne Gildea - You're Welcome",
+   "date": "2027-09-11",
+   "time": "8:00 pm",
+   "url": "https://www.balorartscentre.com/?event=anne-gildea-youre-welcome",
+   "category": "Comedy",
+   "id": "106cee3b60ab",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "an_grianan",
@@ -3677,6 +3760,19 @@
    "category": null,
    "id": "1f858c0443df",
    "first_seen": "2026-10-24"
+  },
+  {
+   "source": "an_grianan",
+   "venue": "An Grianán Theatre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Science Magic",
+   "date": "2027-10-17",
+   "url": "https://angrianan.com/event/science-magic/",
+   "booking_url": "https://angrianan.ticketsolve.com/shows/873670179/events",
+   "category": "Kids/Family",
+   "id": "12ea9e415c69",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "eventbrite_donegal",
@@ -3849,6 +3945,19 @@
    "category": "Kids/Family",
    "id": "8c42851b33ea",
    "first_seen": "2026-10-27"
+  },
+  {
+   "source": "ardhowen",
+   "venue": "Ardhowen Theatre",
+   "town": "Enniskillen",
+   "county": "Fermanagh",
+   "title": "Paddy Treacy",
+   "date": "2027-10-20",
+   "time": "8:00pm",
+   "url": "https://ardhowen.com/show/paddy-treacy/",
+   "category": "Music",
+   "id": "05bdfde438ae",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "eventbrite_donegal",
