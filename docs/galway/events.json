@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:55Z",
+ "generated_at": "2026-12-15T19:52Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Eye Cinema",
@@ -7,16 +7,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 11,
-  "monroes": 1,
+  "tht": 12,
+  "monroes": 2,
   "roisindubh": 0,
-  "gfs": 7,
-  "gac": 0,
-  "mick_lally": 1,
+  "gfs": 8,
+  "gac": 1,
+  "mick_lally": 2,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 58
+  "galway_city_museum": 59
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -54,34 +54,6 @@
    "first_seen": "2026-11-20"
   },
   {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Script: Irish Pub Sessions (7pm)",
-   "date": "2026-12-14",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/the-script-irish-pub-sessions-%287pm%29-2026-12-14-190000-81548",
-   "booking_url": "https://spindizzyrecords.com/products/the-script-outstore-roisin-dubh-galway-december-14th",
-   "category": "Music",
-   "id": "57679962ed83",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Script: Irish Pub Sessions (9:15pm)",
-   "date": "2026-12-14",
-   "time": "9:15pm",
-   "url": "https://roisindubh.net/listings/the-script-irish-pub-sessions-%28915pm%29-2026-12-14-211500-81549",
-   "booking_url": "https://spindizzyrecords.com/products/the-script-outstore-roisin-dubh-galway-december-14th-show-2",
-   "category": "Music",
-   "id": "3e91b5670fa2",
-   "first_seen": "2026-12-12"
-  },
-  {
    "source": "tht",
    "venue": "Black Box Theatre",
    "town": "Galway City",
@@ -107,19 +79,6 @@
    "category": "Music",
    "id": "52abf192e41e",
    "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Tuesday Comedy Showcase with Shawn Uyosa",
-   "date": "2026-12-15",
-   "time": "8:30pm",
-   "url": "https://roisindubh.net/listings/tuesday-comedy-showcase-with-shawn-uyosa-2026-12-15-203000-81880",
-   "category": "Comedy",
-   "id": "89422ab1d9d3",
-   "first_seen": "2026-11-11"
   },
   {
    "source": "tht",
@@ -274,6 +233,7 @@
    "date": "2026-12-18",
    "time": "11pm",
    "url": "https://roisindubh.net/listings/technoparty%21-w%2F-ok-williams-b2b-shampain-2026-12-18-230000-81963",
+   "sold_out": true,
    "category": "Music",
    "id": "449389e245af",
    "first_seen": "2026-12-08"
@@ -545,29 +505,29 @@
   },
   {
    "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Last Orders",
-   "date": "2026-12-26",
-   "time": "11:30pm",
-   "url": "https://roisindubh.net/listings/last-orders-2026-12-26-233000-81351",
-   "category": "Music",
-   "id": "d51eb5249525",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
    "venue": "Róisín Dubh (Top Bar)",
    "town": "Galway City",
    "county": "Galway",
    "title": "Powerhaus",
-   "date": "2026-12-26",
+   "date": "2026-12-23",
    "time": "11pm",
-   "url": "https://roisindubh.net/listings/powerhuas-2026-12-26-230000-81119",
+   "url": "https://roisindubh.net/listings/powerhaus-2026-12-23-230000-81119",
    "category": "Music",
-   "id": "fc6b85956cce",
-   "first_seen": "2026-10-04"
+   "id": "fed6aadc0879",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Double Uke Bill: Dogz Bol Ukes & The Galway Ukers",
+   "date": "2026-12-27",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/double-uke-bill-dogz-bol-ukes-and-the-galway-ukers-2026-12-27-200000-81981",
+   "category": "Music",
+   "id": "dde7f0815f76",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "roisindubh",
@@ -673,6 +633,19 @@
    "category": "Music",
    "id": "71abbc4c0511",
    "first_seen": "2026-10-18"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "CLUB GASS – THE ULTIMATE NEW YEAR’S EVE PARTY!",
+   "date": "2026-12-31",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/club-gass-%E2%80%93-the-ultimate-new-year%E2%80%99s-eve-party%21-2026-12-31-193000-81979",
+   "category": "Music",
+   "id": "bd955b960a7d",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "roisindubh",
@@ -803,6 +776,19 @@
    "category": "Music",
    "id": "1bd7cb9491df",
    "first_seen": "2026-12-02"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "TORANN : All Day All Ages All Welcome",
+   "date": "2027-01-10",
+   "time": "12pm",
+   "url": "https://roisindubh.net/listings/torann-all-day-all-ages-all-welcome-2027-01-10-120000-81982",
+   "category": "Music",
+   "id": "72c783944841",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "roisindubh",
@@ -1027,6 +1013,19 @@
    "category": "Music",
    "id": "d4b72a1cdf26",
    "first_seen": "2026-11-20"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Scottish Fish",
+   "date": "2027-01-21",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/scottish-fish-2027-01-21-200000-81983",
+   "category": "Music",
+   "id": "f4078bbef86c",
+   "first_seen": "2026-12-15"
   },
   {
    "source": "monroes",
@@ -2740,6 +2739,7 @@
    "date": "2027-03-18",
    "time": "8pm",
    "url": "https://roisindubh.net/listings/bernard-oshea-pick-up-drop-off-2027-03-18-200000-81387",
+   "sold_out": true,
    "category": "Music",
    "id": "856e9446e61d",
    "first_seen": "2026-10-04"
@@ -4432,6 +4432,19 @@
   },
   {
    "source": "roisindubh",
+   "venue": "Heineken Big Top",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "alt-j",
+   "date": "2027-07-20",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/alt-j-2027-07-20-190000-81975",
+   "category": "Music",
+   "id": "a0d9899e5adc",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "source": "roisindubh",
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
@@ -4495,20 +4508,6 @@
    "url": "https://roisindubh.net/listings/the-stunning-2027-07-25-190000-81957",
    "category": "Music",
    "id": "9fa476617775",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Heineken Big Top",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Stunning (presale)",
-   "date": "2027-07-25",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/the-stunning-%28presale%29-2027-07-25-190000-81959",
-   "sold_out": true,
-   "category": "Music",
-   "id": "ab3a74e7d35f",
    "first_seen": "2026-12-08"
   },
   {
