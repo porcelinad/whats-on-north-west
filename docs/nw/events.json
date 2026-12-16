@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:29Z",
+ "generated_at": "2026-12-16T11:42Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -17,20 +17,20 @@
   "craftmonth_sligo": "2026-12-14T13:56Z",
   "craftmonth_tyrone": "2026-12-14T13:56Z",
   "craftmonth_fermanagh": "2026-12-14T13:56Z",
-  "heritageweek": "2026-12-13T13:17Z",
+  "heritageweek": "2026-12-16T11:42Z",
   "allingham": "2026-12-14T13:56Z",
-  "fomhair": "2026-12-13T13:17Z"
+  "fomhair": "2026-12-16T11:42Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 8,
+  "abbey": 9,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 41,
+  "hawkswell": 42,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 78,
+  "themodel": 79,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -386,44 +386,6 @@
    "first_seen": "2026-11-03"
   },
   {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "A Christmas Country with the Stars!",
-   "date": "2026-12-15",
-   "url": "https://angrianan.com/event/a-christmas-country-with-the-stars/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873662928/events/128647109/seats?zone=Default",
-   "category": "Music",
-   "id": "063b1a28ad8d",
-   "first_seen": "2026-07-14"
-  },
-  {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "Ocean with David Attenborough – Leitrim Environmental Network",
-   "date": "2026-12-15",
-   "url": "https://www.thedock.ie/whats-on/ocean-with-david-attenborough",
-   "category": "Film",
-   "id": "8158626aadf2",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "ardhowen",
-   "venue": "Ardhowen Theatre",
-   "town": "Enniskillen",
-   "county": "Fermanagh",
-   "title": "Little Red Riding Hood’s Christmas Adventure:",
-   "date": "2026-12-16",
-   "time": "11:00am",
-   "url": "https://ardhowen.com/show/little-red-riding-hoods-christmas-adventure/",
-   "category": "Kids/Family",
-   "id": "9b08e38266c4",
-   "first_seen": "2026-10-06"
-  },
-  {
    "source": "st_columbs",
    "venue": "St Columb's Hall",
    "town": "Derry",
@@ -480,6 +442,7 @@
    "county": "Tyrone",
    "title": "Little Women – Schools Performances – presented by Hazel Wand Theatre School",
    "date": "2026-12-17",
+   "time": "10:00am",
    "url": "https://struleartscentre.co.uk/show/little-women-schools-performances-presented-by-hazel-wand-theater-school/",
    "category": "Musical",
    "id": "6fed3df5a56b",
@@ -1546,7 +1509,7 @@
    "date": "2027-01-31",
    "time": "12:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-concertina-masterclass-with-aine-ni-fhearraigh/",
-   "category": null,
+   "category": "Workshop",
    "id": "f9c72ea2b589",
    "first_seen": "2026-12-09"
   },
@@ -3019,6 +2982,18 @@
    "category": "Music",
    "id": "34f1e3982464",
    "first_seen": "2026-12-11"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Kikuyu Land – World Cinema",
+   "date": "2027-04-22",
+   "url": "https://www.thedock.ie/whats-on/kikuyu-land",
+   "category": "Film",
+   "id": "0b946bf7e3ad",
+   "first_seen": "2026-12-16"
   },
   {
    "source": "an_grianan",
