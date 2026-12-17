@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:42Z",
+ "generated_at": "2026-12-17T05:43Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -10,27 +10,27 @@
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-12-13T13:17Z",
   "hawkswell": "2026-11-01T02:14Z",
-  "craftmonth_donegal": "2026-12-14T13:56Z",
-  "craftmonth_derry": "2026-12-14T13:56Z",
-  "craftmonth_derry_city": "2026-12-14T13:56Z",
-  "craftmonth_leitrim": "2026-12-14T13:56Z",
-  "craftmonth_sligo": "2026-12-14T13:56Z",
-  "craftmonth_tyrone": "2026-12-14T13:56Z",
-  "craftmonth_fermanagh": "2026-12-14T13:56Z",
+  "craftmonth_donegal": "2026-12-17T05:43Z",
+  "craftmonth_derry": "2026-12-17T05:43Z",
+  "craftmonth_derry_city": "2026-12-17T05:43Z",
+  "craftmonth_leitrim": "2026-12-17T05:43Z",
+  "craftmonth_sligo": "2026-12-17T05:43Z",
+  "craftmonth_tyrone": "2026-12-17T05:43Z",
+  "craftmonth_fermanagh": "2026-12-17T05:43Z",
   "heritageweek": "2026-12-16T11:42Z",
-  "allingham": "2026-12-14T13:56Z",
+  "allingham": "2026-12-17T05:43Z",
   "fomhair": "2026-12-16T11:42Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 9,
+  "abbey": 10,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 42,
+  "hawkswell": 43,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 79,
+  "themodel": 80,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -386,30 +386,6 @@
    "first_seen": "2026-11-03"
   },
   {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-16",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-16/",
-   "category": null,
-   "id": "e1b1d940d59a",
-   "first_seen": "2026-09-19"
-  },
-  {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "The Nightmare Before Christmas – Classic Cinema",
-   "date": "2026-12-16",
-   "url": "https://www.thedock.ie/whats-on/the-nightmare-before-christmas",
-   "category": "Film",
-   "id": "5b07fd918c43",
-   "first_seen": "2026-10-14"
-  },
-  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -443,7 +419,7 @@
    "title": "Little Women – Schools Performances – presented by Hazel Wand Theatre School",
    "date": "2026-12-17",
    "time": "10:00am",
-   "url": "https://struleartscentre.co.uk/show/little-women-schools-performances-presented-by-hazel-wand-theater-school/",
+   "url": "https://struleartscentre.co.uk/show/little-women-schools-performances-presented-by-hazel-wand-theatre-school/",
    "category": "Musical",
    "id": "6fed3df5a56b",
    "first_seen": "2026-10-14"
@@ -981,6 +957,22 @@
    "first_seen": "2026-12-15"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Cinema: La Bola Negra",
+   "date": "2027-01-14",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-cinema-la-bola-negra/",
+   "category": "Film",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "f7411f663649",
+   "first_seen": "2026-12-17"
+  },
+  {
    "source": "strule",
    "venue": "Strule Arts Centre",
    "town": "Omagh",
@@ -1096,6 +1088,22 @@
    "category": "Music",
    "id": "a23565a8ef67",
    "first_seen": "2026-12-01"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Cinema: I See Buildings Fall Like Lightning",
+   "date": "2027-01-21",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-cinema-i-see-buildings-fall-like-lightning/",
+   "category": "Film",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "4ca20631cd4a",
+   "first_seen": "2026-12-17"
   },
   {
    "source": "thedock",
@@ -1315,9 +1323,6 @@
    "time": "7:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-poor-creature/",
    "category": "Trad Week",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "98aee758e8d3",
    "first_seen": "2026-12-11"
   },
@@ -1494,9 +1499,6 @@
    "time": "2:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-ceol-ek-saath-music-together/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "51c0d6f49c9a",
    "first_seen": "2026-12-11"
   },
@@ -3021,6 +3023,18 @@
    "category": "Music",
    "id": "1381a0bb3445",
    "first_seen": "2026-10-03"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Niamh Kavanagh – Songs & Stories",
+   "date": "2027-04-23",
+   "url": "https://www.thedock.ie/whats-on/niamh-kavanagh",
+   "category": "Music",
+   "id": "396ded4ae324",
+   "first_seen": "2026-12-17"
   },
   {
    "source": "ardhowen",
