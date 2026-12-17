@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:57Z",
+ "generated_at": "2026-12-17T06:39Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Eye Cinema",
@@ -7,16 +7,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 13,
-  "monroes": 3,
+  "tht": 14,
+  "monroes": 4,
   "roisindubh": 0,
-  "gfs": 9,
+  "gfs": 10,
   "gac": 0,
-  "mick_lally": 3,
+  "mick_lally": 4,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 60
+  "galway_city_museum": 61
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -65,58 +65,6 @@
    "category": null,
    "id": "5b9487bfa56e",
    "first_seen": "2026-12-16"
-  },
-  {
-   "source": "tht",
-   "venue": "Black Box Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Picture This",
-   "date": "2026-12-15",
-   "end_date": "2026-12-16",
-   "url": "https://tht.ie/4785/picture-this",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173666368",
-   "category": "Music",
-   "id": "0354b39e1804",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Liam Ó Maonlaí & Rónán Ó Snodaigh",
-   "date": "2026-12-16",
-   "time": "Doors 8pm",
-   "url": "https://monroes.ie/products/liam-o-maonlai-ronan-o-snodaigh",
-   "category": "Music",
-   "id": "b2d112271e8f",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Róisín Dubh Indie Club with Echo Chamber",
-   "date": "2026-12-16",
-   "time": "9pm",
-   "url": "https://roisindubh.net/listings/r%C3%B3is%C3%ADn-dubh-indie-club-with-echo-chamber-2026-12-16-210000-81954",
-   "category": "Music",
-   "id": "9f9217781ca1",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Crooners at Christmas",
-   "date": "2026-12-16",
-   "url": "https://tht.ie/4890/the-crooners-at-christmas",
-   "category": "Music",
-   "id": "6f1908f433d0",
-   "first_seen": "2026-09-27"
   },
   {
    "source": "gac",
@@ -776,6 +724,19 @@
    "category": "Music",
    "id": "72c783944841",
    "first_seen": "2026-12-15"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Torann : Croíthe, Therapy Horse, Ria Rua",
+   "date": "2027-01-10",
+   "time": "7pm",
+   "url": "https://roisindubh.net/listings/torann-cro%C3%ADthe,-therapy-horse,-ria-rua-2027-01-10-190000-81972",
+   "category": "Music",
+   "id": "874a1775ccf4",
+   "first_seen": "2026-12-17"
   },
   {
    "source": "roisindubh",
@@ -2376,6 +2337,19 @@
    "category": "Music",
    "id": "df6e31a8f463",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Glee Night",
+   "date": "2027-03-05",
+   "time": "11pm",
+   "url": "https://roisindubh.net/listings/glee-night-2027-03-05-230000-81986",
+   "category": "Music",
+   "id": "68397b4e443f",
+   "first_seen": "2026-12-17"
   },
   {
    "source": "roisindubh",
