@@ -1,22 +1,23 @@
 {
- "generated_at": "2026-12-17T06:39Z",
+ "generated_at": "2026-12-18T05:56Z",
  "failed_sources": [
   "Town Hall Theatre",
+  "Monroe's Live",
   "Eye Cinema",
   "Galway City Museum"
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 14,
-  "monroes": 4,
+  "tht": 15,
+  "monroes": 5,
   "roisindubh": 0,
-  "gfs": 10,
+  "gfs": 11,
   "gac": 0,
-  "mick_lally": 4,
+  "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 61
+  "galway_city_museum": 62
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -65,45 +66,6 @@
    "category": null,
    "id": "5b9487bfa56e",
    "first_seen": "2026-12-16"
-  },
-  {
-   "source": "gac",
-   "venue": "Galway Arts Centre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Tour ⁄ Gallery Lates ⁄",
-   "date": "2026-12-17",
-   "time": "6pm",
-   "url": "https://www.galwayartscentre.ie/whats-on/curators-tour-with-fatoumata-gandega/",
-   "category": "Gallery Lates",
-   "id": "1f87f107706d",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Copernicus II",
-   "date": "2026-12-17",
-   "time": "11:59pm",
-   "url": "https://roisindubh.net/listings/copernicus-ii-2026-12-17-235900-81920",
-   "category": "Music",
-   "id": "ba634041d0a3",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Morgana",
-   "date": "2026-12-17",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/morgana-2026-12-17-200000-81305",
-   "category": "Music",
-   "id": "540ed2a1a519",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "leisureland",
@@ -661,6 +623,19 @@
    "first_seen": "2026-10-04"
   },
   {
+   "source": "gac",
+   "venue": "Galway Arts Centre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Gallery Lates ⁄",
+   "date": "2027-01-07",
+   "time": "5–9pm",
+   "url": "https://www.galwayartscentre.ie/whats-on/late-opening-warm-kisses-the-bond-that-anchors-my-soul/",
+   "category": "Gallery Lates",
+   "id": "76c88c69d032",
+   "first_seen": "2026-12-18"
+  },
+  {
    "source": "leisureland",
    "venue": "Leisureland",
    "town": "Galway City",
@@ -819,6 +794,19 @@
    "first_seen": "2026-09-27"
   },
   {
+   "source": "gac",
+   "venue": "Galway Arts Centre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Gallery Lates ⁄ Screening ⁄",
+   "date": "2027-01-14",
+   "time": "7pm-9pm",
+   "url": "https://www.galwayartscentre.ie/whats-on/the-yellow-room-by-spaces/",
+   "category": "Gallery Lates, Film",
+   "id": "c5c69feefcf5",
+   "first_seen": "2026-12-18"
+  },
+  {
    "source": "tht",
    "venue": "Town Hall Theatre",
    "town": "Galway City",
@@ -830,6 +818,18 @@
    "category": "Comedy",
    "id": "552847fada92",
    "first_seen": "2026-09-27"
+  },
+  {
+   "source": "mick_lally",
+   "venue": "Mick Lally Theatre",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "What's On",
+   "date": "2027-01-16",
+   "url": "https://www.druid.ie/about/the-mick-lally-theatre/whats-on",
+   "category": "Theatre",
+   "id": "af6d5eda1f49",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "roisindubh",
@@ -4182,6 +4182,19 @@
    "category": "Comedy",
    "id": "0ca64cd137c3",
    "first_seen": "2026-10-23"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh (Top Bar)",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Milo Edwards: Catamaran",
+   "date": "2027-06-18",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/milo-edwards-catamaran-2027-06-18-193000-81988",
+   "category": "Comedy",
+   "id": "3c26c8e0217b",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "roisindubh",
