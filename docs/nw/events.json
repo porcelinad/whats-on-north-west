@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:43Z",
+ "generated_at": "2026-12-18T05:11Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -22,15 +22,15 @@
   "fomhair": "2026-12-16T11:42Z"
  },
  "consecutive_failures": {
-  "an_grianan": 0,
-  "rcc": 0,
-  "balor": 0,
-  "abbey": 10,
+  "an_grianan": 1,
+  "rcc": 1,
+  "balor": 1,
+  "abbey": 11,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 43,
+  "hawkswell": 44,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -40,11 +40,11 @@
   "craftmonth_tyrone": 0,
   "craftmonth_fermanagh": 0,
   "heritageweek": 0,
-  "thedock": 0,
+  "thedock": 1,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 80,
-  "playhouse": 0,
+  "themodel": 81,
+  "playhouse": 1,
   "allingham": 0,
   "fomhair": 0
  },
@@ -400,44 +400,6 @@
    "first_seen": "2026-08-12"
   },
   {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-17",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-17/",
-   "category": null,
-   "id": "2d9b12c9683c",
-   "first_seen": "2026-09-19"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Little Women – Schools Performances – presented by Hazel Wand Theatre School",
-   "date": "2026-12-17",
-   "time": "10:00am",
-   "url": "https://struleartscentre.co.uk/show/little-women-schools-performances-presented-by-hazel-wand-theatre-school/",
-   "category": "Musical",
-   "id": "6fed3df5a56b",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Villa Rose Hotel",
-   "town": "Stranorlar",
-   "county": "Donegal",
-   "title": "Christmas Candlelight Variety Spectacular",
-   "date": "2026-12-17",
-   "time": "19:30",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/christmas-candlelight-variety-spectacular/",
-   "category": null,
-   "id": "0b30f007cdb2",
-   "first_seen": "2026-08-02"
-  },
-  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -602,7 +564,6 @@
    "date": "2026-12-19",
    "url": "https://struleartscentre.co.uk/show/sensitive-santa-a-relaxed-christmas-experience-2026/",
    "category": "Kids/Family",
-   "sold_out": true,
    "id": "5abad4ab109f",
    "first_seen": "2026-11-10"
   },
@@ -1726,19 +1687,6 @@
    "category": "Music",
    "id": "01a5f038a728",
    "first_seen": "2026-08-01"
-  },
-  {
-   "source": "nervecentre",
-   "venue": "Nerve Centre",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Introductory Filmmaking Course | BFI Film Academy Northern Ireland | Nerve Centre, Derry",
-   "date": "2027-02-08",
-   "end_date": "2027-02-12",
-   "url": "https://nervecentre.org/whats-on/introductory-filmmaking-course-bfi-film-academy-northern-ireland-nerve-centre-derry",
-   "category": "Workshop",
-   "id": "00390d3904c7",
-   "first_seen": "2026-08-25"
   },
   {
    "source": "ardhowen",
@@ -3570,6 +3518,19 @@
    "first_seen": "2026-09-17"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Icons of the 70s Show 2027",
+   "date": "2027-08-28",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/icons-of-the-70s-show-2027/",
+   "category": "Music",
+   "id": "6934ea0ad6c9",
+   "first_seen": "2026-12-18"
+  },
+  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -4493,6 +4454,19 @@
    "category": null,
    "id": "3ad368352672",
    "first_seen": "2026-12-13"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Roe Valley Arts and Cultural Centre",
+   "town": "Limavady",
+   "county": "Derry",
+   "title": "Landscape Painting for 18+yrs",
+   "date": "2027-12-10",
+   "time": "19:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/landscape-painting-for-18-yrs/",
+   "category": null,
+   "id": "3a3a9620c77b",
+   "first_seen": "2026-12-18"
   }
  ]
 }
