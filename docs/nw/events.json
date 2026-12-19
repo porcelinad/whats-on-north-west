@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:11Z",
+ "generated_at": "2026-12-19T05:00Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -17,20 +17,20 @@
   "craftmonth_sligo": "2026-12-17T05:43Z",
   "craftmonth_tyrone": "2026-12-17T05:43Z",
   "craftmonth_fermanagh": "2026-12-17T05:43Z",
-  "heritageweek": "2026-12-16T11:42Z",
+  "heritageweek": "2026-12-19T05:00Z",
   "allingham": "2026-12-17T05:43Z",
-  "fomhair": "2026-12-16T11:42Z"
+  "fomhair": "2026-12-19T05:00Z"
  },
  "consecutive_failures": {
-  "an_grianan": 1,
-  "rcc": 1,
-  "balor": 1,
-  "abbey": 11,
+  "an_grianan": 0,
+  "rcc": 0,
+  "balor": 0,
+  "abbey": 12,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 44,
+  "hawkswell": 45,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -40,11 +40,11 @@
   "craftmonth_tyrone": 0,
   "craftmonth_fermanagh": 0,
   "heritageweek": 0,
-  "thedock": 1,
+  "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 81,
-  "playhouse": 1,
+  "themodel": 82,
+  "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
  },
@@ -386,74 +386,6 @@
    "first_seen": "2026-11-03"
   },
   {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Santa Baby",
-   "date": "2026-12-17",
-   "end_date": "2026-12-18",
-   "url": "https://angrianan.com/event/santa-baby/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873666907",
-   "category": "Theatre",
-   "id": "98fa9b5bd827",
-   "first_seen": "2026-08-12"
-  },
-  {
-   "source": "ardhowen",
-   "venue": "Ardhowen Theatre",
-   "town": "Enniskillen",
-   "county": "Fermanagh",
-   "title": "Declan Nerney in concert with special guest John McNicholl",
-   "date": "2026-12-18",
-   "time": "8:00pm",
-   "url": "https://ardhowen.com/show/declan-nerney-in-concert-with-special-guest-john-mcnicholl/",
-   "category": "Music",
-   "id": "ddbe8ee1a69e",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "balor",
-   "venue": "Balor Arts Centre",
-   "town": "Ballybofey",
-   "county": "Donegal",
-   "title": "Legends of the '60's",
-   "date": "2026-12-18",
-   "time": "8:00 pm",
-   "url": "https://www.balorartscentre.com/?event=legends-of-the-60s",
-   "category": "Music",
-   "id": "a700507121f2",
-   "first_seen": "2026-07-21"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-18",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-18/1/",
-   "merged_from": [
-    "st_columbs"
-   ],
-   "category": null,
-   "id": "1f21347f7ea0",
-   "first_seen": "2026-09-19"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Home Alone – Dementia Friendly",
-   "date": "2026-12-18",
-   "time": "11:00am",
-   "url": "https://struleartscentre.co.uk/show/home-alone-dementia-friendly/",
-   "category": "Film",
-   "id": "a9631797439e",
-   "first_seen": "2026-09-03"
-  },
-  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -550,6 +482,7 @@
    "county": "Tyrone",
    "title": "Little Women presented by Hazel Wand Theatre School",
    "date": "2026-12-19",
+   "time": "7:30pm",
    "url": "https://struleartscentre.co.uk/show/little-women-presented-by-hazel-wand-theater-school/",
    "category": "Musical",
    "id": "fb36adab5067",
@@ -832,13 +765,13 @@
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
    "county": "Donegal",
-   "title": "The Andrew Lloyd Webber Experience",
+   "title": "Andrew Lloyd Webber & Beyond",
    "date": "2027-01-09",
    "url": "https://angrianan.com/event/the-andrew-lloyd-webber-experience/",
    "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873663830/events/128649376/seats?zone=Default",
    "category": "Musical",
-   "id": "1c438ef81fdb",
-   "first_seen": "2026-07-14"
+   "id": "476d2471a29e",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "eaf",
@@ -1105,6 +1038,18 @@
    "first_seen": "2026-09-02"
   },
   {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Many Young Men of Twenty – Eslin Drama Group",
+   "date": "2027-01-22",
+   "url": "https://www.thedock.ie/whats-on/many-young-men-of-twenty",
+   "category": "Theatre",
+   "id": "dac77ea57cce",
+   "first_seen": "2026-12-19"
+  },
+  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -1229,9 +1174,6 @@
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-cinema-trad-trad-week/",
    "category": "Trad Week",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "cf7cc5682e0c",
    "first_seen": "2026-12-11"
   },
@@ -1299,6 +1241,18 @@
    "category": "Music",
    "id": "6b71661401c8",
    "first_seen": "2026-10-30"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Rún – Sol Invictus",
+   "date": "2027-01-29",
+   "url": "https://www.thedock.ie/whats-on/sol-invictus",
+   "category": "Music",
+   "id": "3a113aef4d00",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "an_grianan",
@@ -1394,9 +1348,6 @@
    "time": "3:30 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-sean-nos-choir-glorthai-uladh/",
    "category": "Trad Week",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "58794962c8ba",
    "first_seen": "2026-12-12"
   },
@@ -1486,9 +1437,6 @@
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-cristina-vane/",
    "category": "Trad Week",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "c98547436e27",
    "first_seen": "2026-12-11"
   },
@@ -1502,11 +1450,20 @@
    "time": "12:30 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-niall-de-burca-family-storytelling/",
    "category": "Trad Week",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "3906c7035ad7",
    "first_seen": "2026-12-11"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Bird Songs in Sean Nós",
+   "date": "2027-01-31",
+   "url": "https://www.derryplayhouse.co.uk/event/bird-songs-in-sean-nos",
+   "category": null,
+   "id": "39cb0e45ceb3",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "rcc",
@@ -1586,6 +1543,18 @@
    "first_seen": "2026-11-19"
   },
   {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "The Lost Children of Tuam – Classic Cinema",
+   "date": "2027-02-03",
+   "url": "https://www.thedock.ie/whats-on/the-lost-children-of-tuam",
+   "category": "Film, Kids/Family",
+   "id": "a99989a7a8f5",
+   "first_seen": "2026-12-19"
+  },
+  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -1597,6 +1566,22 @@
    "category": "Music",
    "id": "e55479fd3f4a",
    "first_seen": "2026-08-12"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Cinema: Josephine",
+   "date": "2027-02-04",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-cinema-josephine/",
+   "category": "Film",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "8f0de79b8c8d",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "strule",
@@ -1726,6 +1711,22 @@
    "category": "Music",
    "id": "0085e5fe7b9b",
    "first_seen": "2026-12-15"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Cinema: The History of Concrete",
+   "date": "2027-02-11",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-cinema-the-history-of-concrete/",
+   "category": "Film",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "873c80690d7d",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "playhouse",
@@ -1946,6 +1947,22 @@
    "category": "Drama",
    "id": "68c6ea098c93",
    "first_seen": "2026-12-15"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Cinema: Minotaur",
+   "date": "2027-02-18",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-cinema-minotaur/",
+   "category": "Film",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "5925de547eb3",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "thedock",
@@ -2191,6 +2208,18 @@
    "category": null,
    "id": "cf05f3343ec9",
    "first_seen": "2026-07-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "The Littlest Yak",
+   "date": "2027-02-28",
+   "url": "https://www.derryplayhouse.co.uk/event/the-littlest-yak",
+   "category": null,
+   "id": "2de2de3cdf36",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "an_grianan",
@@ -2684,7 +2713,7 @@
    "date": "2027-04-03",
    "end_date": "2027-04-03",
    "url": "https://angrianan.com/event/fusion-donegal-dance-showcase-2027/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873669956",
+   "booking_url": "https://angrianan.ticketsolve.com/shows/873669956/events",
    "category": "Kids/Family",
    "id": "a529923b0dcf",
    "first_seen": "2026-12-08"
@@ -2870,18 +2899,6 @@
    "first_seen": "2026-10-31"
   },
   {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "Bystanders – Splódar Theatre",
-   "date": "2027-04-17",
-   "url": "https://www.thedock.ie/whats-on/bystanders",
-   "category": "Theatre",
-   "id": "1ea2f8b08511",
-   "first_seen": "2026-12-11"
-  },
-  {
    "source": "rcc",
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
@@ -2934,18 +2951,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "Kikuyu Land – World Cinema",
-   "date": "2027-04-22",
-   "url": "https://www.thedock.ie/whats-on/kikuyu-land",
-   "category": "Film",
-   "id": "0b946bf7e3ad",
-   "first_seen": "2026-12-16"
-  },
-  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -2971,18 +2976,6 @@
    "category": "Music",
    "id": "1381a0bb3445",
    "first_seen": "2026-10-03"
-  },
-  {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "Niamh Kavanagh – Songs & Stories",
-   "date": "2027-04-23",
-   "url": "https://www.thedock.ie/whats-on/niamh-kavanagh",
-   "category": "Music",
-   "id": "396ded4ae324",
-   "first_seen": "2026-12-17"
   },
   {
    "source": "ardhowen",
@@ -3422,6 +3415,22 @@
    "category": "Music",
    "id": "e49ef83289a2",
    "first_seen": "2026-12-01"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Music: Jasper Høiby’s 3Elements (Music Network)",
+   "date": "2027-06-26",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-music-jasper-hoibys-3elements-music-network/",
+   "category": "Music",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "39003629114c",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "an_grianan",
