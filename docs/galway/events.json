@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:56Z",
+ "generated_at": "2026-12-19T05:45Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 15,
-  "monroes": 5,
+  "tht": 16,
+  "monroes": 6,
   "roisindubh": 0,
-  "gfs": 11,
-  "gac": 0,
-  "mick_lally": 0,
+  "gfs": 12,
+  "gac": 1,
+  "mick_lally": 1,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 62
+  "galway_city_museum": 63
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -66,87 +66,6 @@
    "category": null,
    "id": "5b9487bfa56e",
    "first_seen": "2026-12-16"
-  },
-  {
-   "source": "leisureland",
-   "venue": "Leisureland",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Jamie McIntyre",
-   "date": "2026-12-18",
-   "time": "7pm",
-   "url": "https://www.leisureland.ie/calendar/jamie-mcintyre/",
-   "sold_out": true,
-   "category": "Music",
-   "id": "50db18b9fdd9",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Amazing Apples",
-   "date": "2026-12-18",
-   "time": "Doors 9pm",
-   "url": "https://monroes.ie/products/amazing-apples-18",
-   "category": "Music",
-   "id": "59f95532b88a",
-   "first_seen": "2026-11-10"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Opacas",
-   "date": "2026-12-18",
-   "time": "Doors 7pm",
-   "url": "https://monroes.ie/products/the-opacas-4",
-   "category": "Music",
-   "id": "b0e1d0e42740",
-   "first_seen": "2026-11-11"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Mack Fleetwood",
-   "date": "2026-12-18",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/mack-fleetwood-2026-12-18-200000-80928",
-   "sold_out": true,
-   "category": "Music",
-   "id": "ab0a8664d165",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Technoparty! w/ OK WILLIAMS B2B SHAMPAIN",
-   "date": "2026-12-18",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/technoparty%21-w%2F-ok-williams-b2b-shampain-2026-12-18-230000-81963",
-   "sold_out": true,
-   "category": "Music",
-   "id": "449389e245af",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Meet The Fawkers",
-   "date": "2026-12-18",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/meet-the-fawkers-2026-12-18-190000-81731",
-   "category": "Music",
-   "id": "9fed437fc455",
-   "first_seen": "2026-10-20"
   },
   {
    "source": "tht",
@@ -464,6 +383,19 @@
    "category": "Music",
    "id": "aaf713b02583",
    "first_seen": "2026-11-11"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Róisín Dubh Indie Club with Echo Chamber",
+   "date": "2026-12-28",
+   "time": "9pm",
+   "url": "https://roisindubh.net/listings/r%C3%B3is%C3%ADn-dubh-indie-club-with-echo-chamber-2026-12-28-210000-81954",
+   "category": "Music",
+   "id": "2b75e41f9da9",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "roisindubh",
@@ -1234,6 +1166,20 @@
    "category": "Music",
    "id": "d4afdb934b1a",
    "first_seen": "2026-10-04"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh (Top Bar)",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Rafters",
+   "date": "2027-01-29",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/rafters-2027-01-29-200000-81989",
+   "booking_url": "https://www.eventbrite.co.uk/e/rafters-roisin-dubh-galway-2027-tour-tickets-2006669432290?aff=oddtdtcreator",
+   "category": "Music",
+   "id": "8f065d5db3db",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "tht",
@@ -3894,6 +3840,19 @@
    "venue": "Róisín Dubh",
    "town": "Galway City",
    "county": "Galway",
+   "title": "Still In Love With Lizzy",
+   "date": "2027-05-22",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/still-in-love-with-lizzy-2027-05-22-200000-81990",
+   "category": "Music",
+   "id": "ff275d1ef360",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
    "title": "Silent Disco On Tuesdays",
    "date": "2027-05-25",
    "time": "11pm",
@@ -4736,6 +4695,19 @@
    "category": "Music",
    "id": "508d4af41527",
    "first_seen": "2026-11-27"
+  },
+  {
+   "source": "leisureland",
+   "venue": "Leisureland",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Paul Brady",
+   "date": "2027-12-04",
+   "time": "8pm",
+   "url": "https://www.leisureland.ie/calendar/paul-brady-2/",
+   "category": "Music",
+   "id": "a0d93bfd2836",
+   "first_seen": "2026-12-19"
   },
   {
    "source": "leisureland",
