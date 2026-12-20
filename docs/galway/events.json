@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:45Z",
+ "generated_at": "2026-12-20T05:40Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 16,
-  "monroes": 6,
+  "tht": 17,
+  "monroes": 7,
   "roisindubh": 0,
-  "gfs": 12,
-  "gac": 1,
-  "mick_lally": 1,
+  "gfs": 13,
+  "gac": 0,
+  "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 63
+  "galway_city_museum": 64
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -28,19 +28,6 @@
   "https://tht.ie/4927/rituals-of-the-sidhe": "Circle of Life Garden, Salthill"
  },
  "events": [
-  {
-   "source": "taibhdhearc",
-   "venue": "An Taibhdhearc",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Christmas Show: The Happy Prince",
-   "date": "2026-12-01",
-   "end_date": "2026-12-19",
-   "url": "https://www.antaibhdhearc.com/an-prionsa-sona",
-   "category": "Theatre, Irish Language",
-   "id": "e4862b97b592",
-   "first_seen": "2026-10-24"
-  },
   {
    "source": "gac",
    "venue": "Galway Arts Centre",
@@ -94,111 +81,6 @@
    "category": "Dance",
    "id": "41eac973a21e",
    "first_seen": "2026-09-27"
-  },
-  {
-   "source": "tht",
-   "venue": "Black Box Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Bingo Loco: Christmas Edition",
-   "date": "2026-12-19",
-   "url": "https://tht.ie/4952/bingo-loco-christmas-edition",
-   "booking_url": "https://eu.bingoloco.com/galway",
-   "category": "Variety",
-   "id": "0db478917903",
-   "first_seen": "2026-11-26"
-  },
-  {
-   "source": "leisureland",
-   "venue": "Leisureland",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Jamie McIntyre",
-   "date": "2026-12-19",
-   "time": "7pm",
-   "url": "https://www.leisureland.ie/calendar/jamie-mcintyre-2/",
-   "sold_out": true,
-   "category": "Music",
-   "id": "9c5c8f76dd50",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Club 30+ - An Over 30s Evening Club!",
-   "date": "2026-12-19",
-   "time": "Doors 6pm",
-   "url": "https://monroes.ie/products/club-30-dec26",
-   "category": "Music",
-   "id": "5271fbf24652",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Monroe's Late Night Venue: DJ Flako",
-   "date": "2026-12-19",
-   "time": "Doors 11pm",
-   "url": "https://monroes.ie/products/monroes-late-night-venue-dj-flako-5",
-   "category": "Music",
-   "id": "f24df5f333bb",
-   "first_seen": "2026-11-14"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Last Orders",
-   "date": "2026-12-19",
-   "time": "11:30pm",
-   "url": "https://roisindubh.net/listings/last-orders-2026-12-19-233000-81350",
-   "category": "Music",
-   "id": "6e5dfe17e761",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Clockworks",
-   "date": "2026-12-19",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/the-clockworks-2026-12-19-200000-81197",
-   "category": "Music",
-   "id": "055ce9e2ae46",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Powerhaus",
-   "date": "2026-12-19",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/powerhuas-2026-12-19-230000-81118",
-   "category": "Music",
-   "id": "a5ebe4302c03",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Slow Attack of The Mumbling Folk",
-   "date": "2026-12-19",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/slow-attack-of-the-mumbling-folk-2026-12-19-200000-81974",
-   "category": "Music",
-   "id": "add5da3394c6",
-   "first_seen": "2026-12-12"
   },
   {
    "source": "roisindubh",
@@ -737,6 +619,19 @@
    "category": "Gallery Lates, Film",
    "id": "c5c69feefcf5",
    "first_seen": "2026-12-18"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Pist N' Broke, An Slua",
+   "date": "2027-01-14",
+   "time": "8:30pm",
+   "url": "https://roisindubh.net/listings/pist-n-broke,-an-slua-2027-01-14-203000-81991",
+   "category": "Music",
+   "id": "ebdc85ad00e4",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "tht",
