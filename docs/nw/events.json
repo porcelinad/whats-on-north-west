@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:00Z",
+ "generated_at": "2026-12-20T04:51Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -8,29 +8,29 @@
  "source_last_run": {
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
-  "eaf": "2026-12-13T13:17Z",
+  "eaf": "2026-12-20T04:51Z",
   "hawkswell": "2026-11-01T02:14Z",
-  "craftmonth_donegal": "2026-12-17T05:43Z",
-  "craftmonth_derry": "2026-12-17T05:43Z",
-  "craftmonth_derry_city": "2026-12-17T05:43Z",
-  "craftmonth_leitrim": "2026-12-17T05:43Z",
-  "craftmonth_sligo": "2026-12-17T05:43Z",
-  "craftmonth_tyrone": "2026-12-17T05:43Z",
-  "craftmonth_fermanagh": "2026-12-17T05:43Z",
+  "craftmonth_donegal": "2026-12-20T04:51Z",
+  "craftmonth_derry": "2026-12-20T04:51Z",
+  "craftmonth_derry_city": "2026-12-20T04:51Z",
+  "craftmonth_leitrim": "2026-12-20T04:51Z",
+  "craftmonth_sligo": "2026-12-20T04:51Z",
+  "craftmonth_tyrone": "2026-12-20T04:51Z",
+  "craftmonth_fermanagh": "2026-12-20T04:51Z",
   "heritageweek": "2026-12-19T05:00Z",
-  "allingham": "2026-12-17T05:43Z",
+  "allingham": "2026-12-20T04:51Z",
   "fomhair": "2026-12-19T05:00Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 12,
+  "abbey": 13,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 45,
+  "hawkswell": 46,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 82,
+  "themodel": 83,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -359,20 +359,6 @@
  },
  "events": [
   {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "FICHE – Celebrating 20 years of the RCC",
-   "date": "2026-12-12",
-   "end_date": "2027-02-20",
-   "time": "3:00 pm",
-   "url": "https://regionalculturalcentre.com/exhibitions/fiche-celebrating-20-years-at-the-rcc/",
-   "category": "Exhibition",
-   "id": "53bf26139c9d",
-   "first_seen": "2026-11-04"
-  },
-  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -384,147 +370,6 @@
    "category": null,
    "id": "6e1c1895f07f",
    "first_seen": "2026-11-03"
-  },
-  {
-   "source": "ardhowen",
-   "venue": "Ardhowen Theatre",
-   "town": "Enniskillen",
-   "county": "Fermanagh",
-   "title": "The Greatest 80’s Show",
-   "date": "2026-12-19",
-   "time": "8:00pm",
-   "url": "https://ardhowen.com/show/the-greatest-80s-show-3/",
-   "category": "Music",
-   "id": "0d4bfbf3db55",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "mcgrorys",
-   "venue": "McGrory's Hotel",
-   "town": "Culdaff",
-   "county": "Donegal",
-   "title": "CRAMPSIE & CO",
-   "date": "2026-12-19",
-   "url": "https://www.mcgrorys.ie/entertainment/78-179/",
-   "category": "Music",
-   "id": "da601db20c3a",
-   "first_seen": "2026-07-20"
-  },
-  {
-   "source": "nervecentre",
-   "venue": "Nerve Centre",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "It’s a Wonderful Life (Cinematic Breakfasts) | Nerve Winter Cinema",
-   "date": "2026-12-19",
-   "time": "11:00AM",
-   "url": "https://nervecentre.org/whats-on/its-a-wonderful-life-cinematic-breakfasts-nerve-winter-cinema",
-   "category": "Film",
-   "id": "4560057eb914",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "RCC Make! Christmas Jumper Making with The Arty Fox",
-   "date": "2026-12-19",
-   "time": "2:00 pm",
-   "url": "https://regionalculturalcentre.com/events/rcc-make-christmas-jumper-making-with-the-ary-fox/",
-   "category": "Literature",
-   "sold_out": true,
-   "id": "9a50fcb80b1d",
-   "first_seen": "2026-09-26"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Roe Valley Arts and Cultural Centre",
-   "town": "Limavady",
-   "county": "Derry",
-   "title": "Fused Glass Christmas Decorations for 7-11yrs",
-   "date": "2026-12-19",
-   "time": "11:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/fused-glass-christmas-decorations-for-7-11yrs/",
-   "category": "Kids/Family",
-   "id": "b75f5d869ab3",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Roe Valley Arts and Cultural Centre",
-   "town": "Limavady",
-   "county": "Derry",
-   "title": "The Polar Express",
-   "date": "2026-12-19",
-   "time": "13:30",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/the-polar-express/",
-   "category": null,
-   "id": "ecaa90c5da40",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-19",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-19/",
-   "category": null,
-   "id": "8b16d826b8c5",
-   "first_seen": "2026-09-19"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Little Women presented by Hazel Wand Theatre School",
-   "date": "2026-12-19",
-   "time": "7:30pm",
-   "url": "https://struleartscentre.co.uk/show/little-women-presented-by-hazel-wand-theater-school/",
-   "category": "Musical",
-   "id": "fb36adab5067",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Sensitive Santa – A Relaxed Christmas Experience 2026",
-   "date": "2026-12-19",
-   "url": "https://struleartscentre.co.uk/show/sensitive-santa-a-relaxed-christmas-experience-2026/",
-   "category": "Kids/Family",
-   "id": "5abad4ab109f",
-   "first_seen": "2026-11-10"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "The Great Northern Hotel",
-   "town": "Bundoran",
-   "county": "Donegal",
-   "title": "Onoir Live - Great Northern Hotel, Bundoran",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/onoir-live-great-northern-hotel-bundoran/",
-   "category": null,
-   "id": "004f9584b525",
-   "first_seen": "2026-07-18"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "The Social",
-   "town": "Gweedore",
-   "county": "Donegal",
-   "title": "Mamma Mia - The Live Experience. The Social, Gweedore Donegal",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/mamma-mia-the-live-experience-the-social-gweedore-donegal/",
-   "category": null,
-   "id": "3b4a8cf06f5e",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "an_grianan",
@@ -730,7 +575,6 @@
    "time": "Various",
    "url": "https://eaf.ie/events/a-winter-home-with-the-henry-girls-january-2027/",
    "category": "Workshop",
-   "sold_out": true,
    "id": "05659faf78c7",
    "first_seen": "2026-10-18"
   },
@@ -1389,6 +1233,57 @@
    "first_seen": "2026-12-02"
   },
   {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Scéalta Síolta/Seed Stories: For Seed Savers",
+   "date": "2027-01-30",
+   "url": "https://www.derryplayhouse.co.uk/event/scealta-sioltaseed-stories-for-seed-savers",
+   "merged_from": [
+    "playhouse"
+   ],
+   "category": null,
+   "id": "127a2757b572",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Stories of the Things We Mend",
+   "date": "2027-01-30",
+   "url": "https://www.derryplayhouse.co.uk/event/stories-of-the-things-we-mend",
+   "category": null,
+   "id": "e8cfb73ba8f8",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "The Literary Library of Things",
+   "date": "2027-01-30",
+   "url": "https://www.derryplayhouse.co.uk/event/the-literary-library-of-things",
+   "category": null,
+   "id": "0533828442ef",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "The Names of Things: Finding Our Lost Nature Words",
+   "date": "2027-01-30",
+   "url": "https://www.derryplayhouse.co.uk/event/the-names-of-things-finding-our-lost-nature-words",
+   "category": null,
+   "id": "597a757b1d90",
+   "first_seen": "2026-12-20"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -1458,12 +1353,48 @@
    "venue": "The Playhouse",
    "town": "Derry",
    "county": "Derry",
-   "title": "Bird Songs in Sean Nós",
+   "title": "Artitude Storytelling Circle: Festival Edition",
+   "date": "2027-01-31",
+   "url": "https://www.derryplayhouse.co.uk/event/artitude-storytelling-circle-festival-edition",
+   "category": null,
+   "id": "698a7225b9bc",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Bird Songs in Sean-nós",
    "date": "2027-01-31",
    "url": "https://www.derryplayhouse.co.uk/event/bird-songs-in-sean-nos",
    "category": null,
-   "id": "39cb0e45ceb3",
-   "first_seen": "2026-12-19"
+   "id": "86c4ca0c97b0",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Composting Stories: Growing Mushrooms out of Books.",
+   "date": "2027-01-31",
+   "url": "https://www.derryplayhouse.co.uk/event/composting-stories-growing-mushrooms-out-of-books",
+   "category": null,
+   "id": "99f04ff22a70",
+   "first_seen": "2026-12-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "Stories of The Land: A Morning of Reflection and Remembrance for Nature",
+   "date": "2027-01-31",
+   "url": "https://www.derryplayhouse.co.uk/event/stories-of-the-land-a-morning-of-reflection-and-remembrance-for-nature",
+   "category": null,
+   "id": "94596d8e1d80",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "rcc",
@@ -2052,6 +1983,19 @@
    "category": "Comedy",
    "id": "f220de3b9b5c",
    "first_seen": "2026-09-24"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Back To The Future – Dementia Friendly",
+   "date": "2027-02-24",
+   "time": "11:00am",
+   "url": "https://struleartscentre.co.uk/show/back-to-the-future-dementia-friendly/",
+   "category": "Film",
+   "id": "fa913ec02d2c",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "an_grianan",
@@ -2651,6 +2595,19 @@
    "category": "Music/Comedy",
    "id": "35ee863d6e2c",
    "first_seen": "2026-11-13"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Mamma Mia – Dementia Friendly",
+   "date": "2027-03-31",
+   "time": "11:00am",
+   "url": "https://struleartscentre.co.uk/show/mamma-mia-dementia-friendly/",
+   "category": "Film",
+   "id": "a17cd65e5b8f",
+   "first_seen": "2026-12-20"
   },
   {
    "source": "an_grianan",
@@ -3566,6 +3523,19 @@
    "first_seen": "2026-12-15"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Onoir 2027",
+   "date": "2027-09-09",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/onoir-2027/",
+   "category": "Music",
+   "id": "52f5562e32f0",
+   "first_seen": "2026-12-20"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -4476,6 +4446,20 @@
    "category": null,
    "id": "3a3a9620c77b",
    "first_seen": "2026-12-18"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "FICHE – Celebrating 20 years of the RCC",
+   "date": "2027-12-12",
+   "end_date": "2027-02-20",
+   "time": "3:00 pm",
+   "url": "https://regionalculturalcentre.com/exhibitions/fiche-celebrating-20-years-at-the-rcc/",
+   "category": "Exhibition",
+   "id": "d1e5224a8650",
+   "first_seen": "2026-12-20"
   }
  ]
 }
