@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:40Z",
+ "generated_at": "2026-12-21T06:21Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 17,
-  "monroes": 7,
+  "tht": 18,
+  "monroes": 8,
   "roisindubh": 0,
-  "gfs": 13,
+  "gfs": 14,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 64
+  "galway_city_museum": 65
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -53,87 +53,6 @@
    "category": null,
    "id": "5b9487bfa56e",
    "first_seen": "2026-12-16"
-  },
-  {
-   "source": "tht",
-   "venue": "The Mick Lally Theatre, Druid Lane",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Fairy Tree",
-   "date": "2026-12-18",
-   "end_date": "2026-12-20",
-   "url": "https://tht.ie/4907/fairy-tree",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173668914",
-   "category": "Theatre",
-   "id": "946170980399",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "tht",
-   "venue": "Town Hall Theatre",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Over the Rainbow",
-   "date": "2026-12-18",
-   "end_date": "2026-12-20",
-   "url": "https://tht.ie/4887/over-the-rainbow",
-   "booking_url": "https://tht.ticketsolve.com/ticketbooth/shows/1173668866",
-   "category": "Dance",
-   "id": "41eac973a21e",
-   "first_seen": "2026-09-27"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "John Conneely Inc.",
-   "date": "2026-12-20",
-   "time": "11:59pm",
-   "url": "https://roisindubh.net/listings/john-conneely-inc.-2026-12-20-235900-80905",
-   "category": "Music",
-   "id": "955dc5934805",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Mick Flannery",
-   "date": "2026-12-20",
-   "time": "7pm",
-   "url": "https://roisindubh.net/listings/mick-flannery-2026-12-20-190000-81527",
-   "sold_out": true,
-   "category": "Music",
-   "id": "20388bc53cc7",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Mick Flannery (Solo)",
-   "date": "2026-12-20",
-   "time": "2pm",
-   "url": "https://roisindubh.net/listings/mick-flannery-%28solo%29-2026-12-20-140000-81951",
-   "category": "Music",
-   "id": "b713aa456b3b",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Open Mic Night",
-   "date": "2026-12-20",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/open-mic-night-2026-12-20-200000-81033",
-   "category": "Music",
-   "id": "4e5d88699aa6",
-   "first_seen": "2026-10-04"
   },
   {
    "source": "roisindubh",
