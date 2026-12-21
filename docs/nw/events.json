@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:51Z",
+ "generated_at": "2026-12-21T05:26Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -25,12 +25,12 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 13,
+  "abbey": 14,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 46,
+  "hawkswell": 47,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 83,
+  "themodel": 84,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -370,44 +370,6 @@
    "category": null,
    "id": "6e1c1895f07f",
    "first_seen": "2026-11-03"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "The Seeger Sessions Revival",
-   "date": "2026-12-20",
-   "url": "https://angrianan.com/event/the-seeger-sessions-revival-2026/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873663204/events/128647752/seats?zone=Default",
-   "category": "Music",
-   "id": "e3dcef91e3b0",
-   "first_seen": "2026-07-14"
-  },
-  {
-   "source": "nervecentre",
-   "venue": "Nerve Centre",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "The Apartment (Cinematic Breakfasts) | Nerve Winter Cinema",
-   "date": "2026-12-20",
-   "time": "11:00AM",
-   "url": "https://nervecentre.org/whats-on/the-apartment-cinematic-breakfasts-nerve-winter-cinema",
-   "category": "Film",
-   "id": "6ff5a68dd6a1",
-   "first_seen": "2026-10-29"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Aladdin &#8211; the Christmas Pantomime",
-   "date": "2026-12-20",
-   "url": "https://www.saintcolumbshall.com/whatson/aladdin-the-christmas-pantomime/2026-12-20/",
-   "category": null,
-   "id": "a09c49d53a16",
-   "first_seen": "2026-09-19"
   },
   {
    "source": "ardhowen",
@@ -4460,6 +4422,19 @@
    "category": "Exhibition",
    "id": "d1e5224a8650",
    "first_seen": "2026-12-20"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Clanree Hotel, Conference & Leisure Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "ONOIR IN CONCERT",
+   "date": "2027-12-13",
+   "time": "19:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/onoir-in-concert/",
+   "category": null,
+   "id": "050825be44be",
+   "first_seen": "2026-12-21"
   }
  ]
 }
