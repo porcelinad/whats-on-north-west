@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T05:26Z",
+ "generated_at": "2026-12-22T06:37Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -17,20 +17,20 @@
   "craftmonth_sligo": "2026-12-20T04:51Z",
   "craftmonth_tyrone": "2026-12-20T04:51Z",
   "craftmonth_fermanagh": "2026-12-20T04:51Z",
-  "heritageweek": "2026-12-19T05:00Z",
+  "heritageweek": "2026-12-22T06:37Z",
   "allingham": "2026-12-20T04:51Z",
-  "fomhair": "2026-12-19T05:00Z"
+  "fomhair": "2026-12-22T06:37Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 14,
+  "abbey": 15,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 47,
+  "hawkswell": 48,
   "eaf": 0,
   "craftmonth_donegal": 0,
   "craftmonth_derry": 0,
@@ -43,7 +43,7 @@
   "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 84,
+  "themodel": 85,
   "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
@@ -372,32 +372,6 @@
    "first_seen": "2026-11-03"
   },
   {
-   "source": "ardhowen",
-   "venue": "Ardhowen Theatre",
-   "town": "Enniskillen",
-   "county": "Fermanagh",
-   "title": "Caritas Choir Christmas Concert",
-   "date": "2026-12-21",
-   "time": "8:00pm",
-   "url": "https://ardhowen.com/show/caritas-choir-christmas-concert/",
-   "category": "Music",
-   "id": "25afe21f9e82",
-   "first_seen": "2026-08-01"
-  },
-  {
-   "source": "eventbrite_donegal",
-   "venue": "Roe Valley Arts and Cultural Centre",
-   "town": "Limavady",
-   "county": "Derry",
-   "title": "Northern Skies Studio | A Winter Art Adventure for 7-11yrs",
-   "date": "2026-12-21",
-   "time": "11:00",
-   "url": "https://www.eventbrite.ie/d/ireland--donegal/northern-skies-studio-a-winter-art-adventure-for-7-11yrs/",
-   "category": "Kids/Family",
-   "id": "5736b22871ef",
-   "first_seen": "2026-10-04"
-  },
-  {
    "source": "rcc",
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
@@ -419,6 +393,7 @@
    "date": "2026-12-22",
    "url": "https://struleartscentre.co.uk/show/beauty-the-beast-jrs-presented-by-hazel-wand-theatre-school/",
    "category": "Musical",
+   "sold_out": true,
    "id": "13ddc173e3cd",
    "first_seen": "2026-11-04"
   },
@@ -682,6 +657,7 @@
    "time": "8:00pm",
    "url": "https://struleartscentre.co.uk/show/conal-gallen-over-out/",
    "category": "Comedy",
+   "sold_out": true,
    "id": "ef9f08e03e3c",
    "first_seen": "2026-11-13"
   },
@@ -748,6 +724,18 @@
    "category": "Music",
    "id": "2bac3496d71c",
    "first_seen": "2026-11-20"
+  },
+  {
+   "source": "playhouse",
+   "venue": "The Playhouse",
+   "town": "Derry",
+   "county": "Derry",
+   "title": "MANIFEST",
+   "date": "2027-01-16",
+   "url": "https://www.derryplayhouse.co.uk/event/manifest",
+   "category": null,
+   "id": "49cbf7ffc303",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "eventbrite_donegal",
@@ -943,6 +931,19 @@
    "category": "Variety",
    "id": "7bef84f781cf",
    "first_seen": "2026-11-06"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Florence Foster Jenkins – Dementia Firendly Screening",
+   "date": "2027-01-27",
+   "time": "11:00am",
+   "url": "https://struleartscentre.co.uk/show/florence-foster-jenkins-dementia-firendly-screening/",
+   "category": "Film",
+   "id": "80ae1a3330a2",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "an_grianan",
@@ -2235,6 +2236,19 @@
    "first_seen": "2026-12-08"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Ken Haddock",
+   "date": "2027-03-06",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/ken-haddock/",
+   "category": "Music",
+   "id": "1c506a78ecdf",
+   "first_seen": "2026-12-22"
+  },
+  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -2466,6 +2480,19 @@
    "category": "Workshop",
    "id": "edbc622e9feb",
    "first_seen": "2026-11-25"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Swing Thru St Patrick’s Weekend",
+   "date": "2027-03-20",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/swing-thru-st-patricks-weekend/",
+   "category": "Music",
+   "id": "7e2b72ae44c9",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "strule",
@@ -2934,6 +2961,19 @@
    "category": "Spoken Word",
    "id": "e510d63660c3",
    "first_seen": "2026-10-16"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Sister Act – Dementia Friendly",
+   "date": "2027-04-28",
+   "time": "11:00am",
+   "url": "https://struleartscentre.co.uk/show/sister-act-dementia-friendly/",
+   "category": "Film",
+   "id": "7fc3d535adfa",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "an_grianan",
@@ -3599,6 +3639,19 @@
    "category": "Music",
    "id": "d9b3d0645f71",
    "first_seen": "2026-10-23"
+  },
+  {
+   "source": "ardhowen",
+   "venue": "Ardhowen Theatre",
+   "town": "Enniskillen",
+   "county": "Fermanagh",
+   "title": "Michael English",
+   "date": "2027-10-07",
+   "time": "8:00pm",
+   "url": "https://ardhowen.com/show/michael-english/",
+   "category": "Music",
+   "id": "cd1be7b9cb6c",
+   "first_seen": "2026-12-22"
   },
   {
    "source": "strule",
