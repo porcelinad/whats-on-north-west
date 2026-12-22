@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:21Z",
+ "generated_at": "2026-12-22T07:03Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 18,
-  "monroes": 8,
+  "tht": 19,
+  "monroes": 9,
   "roisindubh": 0,
-  "gfs": 14,
+  "gfs": 15,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 65
+  "galway_city_museum": 66
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -40,33 +40,6 @@
    "category": "Exhibition",
    "id": "f5817655fc8e",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "gac",
-   "venue": "Off-site (see event page)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "14 Dec 2026 – 21 Dec 2026 |",
-   "date": "2026-12-14",
-   "end_date": "2026-12-21",
-   "url": "https://www.galwayartscentre.ie/whats-on/help-shape-the-future-of-galway-arts-centre/",
-   "category": null,
-   "id": "5b9487bfa56e",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Sunflower Sessions Presents The Winter Solstice Ball",
-   "date": "2026-12-21",
-   "time": "7:30pm",
-   "url": "https://roisindubh.net/listings/sunflower-sessions-presents-the-winter-solstice-ball-2026-12-21-193000-81936",
-   "booking_url": "https://www.eventbrite.ie/e/sunflower-sessions-winter-solstice-ball-tickets-2005366368792",
-   "category": "Music",
-   "id": "62aa9801f0fd",
-   "first_seen": "2026-11-29"
   },
   {
    "source": "roisindubh",
