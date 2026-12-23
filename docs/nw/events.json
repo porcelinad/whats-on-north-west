@@ -1,50 +1,48 @@
 {
- "generated_at": "2026-12-23T05:52Z",
+ "generated_at": "2026-12-23T15:42Z",
  "failed_sources": [
-  "Abbey Arts Centre",
-  "Hawk's Well Theatre",
-  "The Model"
+  "Abbey Arts Centre"
  ],
  "source_last_run": {
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-12-20T04:51Z",
-  "hawkswell": "2026-11-01T02:14Z",
-  "craftmonth_donegal": "2026-12-20T04:51Z",
-  "craftmonth_derry": "2026-12-20T04:51Z",
-  "craftmonth_derry_city": "2026-12-20T04:51Z",
-  "craftmonth_leitrim": "2026-12-20T04:51Z",
-  "craftmonth_sligo": "2026-12-20T04:51Z",
-  "craftmonth_tyrone": "2026-12-20T04:51Z",
-  "craftmonth_fermanagh": "2026-12-20T04:51Z",
+  "hawkswell": "2026-12-23T15:42Z",
+  "craftmonth_donegal": "2026-12-23T15:42Z",
+  "craftmonth_derry": "2026-12-23T15:42Z",
+  "craftmonth_derry_city": "2026-12-23T15:42Z",
+  "craftmonth_leitrim": "2026-12-23T15:42Z",
+  "craftmonth_sligo": "2026-12-23T15:42Z",
+  "craftmonth_tyrone": "2026-12-23T15:42Z",
+  "craftmonth_fermanagh": "2026-12-23T15:42Z",
   "heritageweek": "2026-12-22T06:37Z",
   "allingham": "2026-12-23T05:52Z",
   "fomhair": "2026-12-22T06:37Z"
  },
  "consecutive_failures": {
-  "an_grianan": 1,
-  "rcc": 1,
-  "balor": 1,
-  "abbey": 16,
+  "an_grianan": 0,
+  "rcc": 0,
+  "balor": 0,
+  "abbey": 17,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 49,
+  "hawkswell": 0,
   "eaf": 0,
-  "craftmonth_donegal": 1,
-  "craftmonth_derry": 1,
-  "craftmonth_derry_city": 1,
-  "craftmonth_leitrim": 1,
-  "craftmonth_sligo": 1,
-  "craftmonth_tyrone": 1,
-  "craftmonth_fermanagh": 1,
+  "craftmonth_donegal": 0,
+  "craftmonth_derry": 0,
+  "craftmonth_derry_city": 0,
+  "craftmonth_leitrim": 0,
+  "craftmonth_sligo": 0,
+  "craftmonth_tyrone": 0,
+  "craftmonth_fermanagh": 0,
   "heritageweek": 0,
-  "thedock": 1,
+  "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 86,
-  "playhouse": 1,
+  "themodel": 0,
+  "playhouse": 0,
   "allingham": 0,
   "fomhair": 0
  },
@@ -359,6 +357,20 @@
  },
  "events": [
   {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Drawing & Sketching with Andy Parsons",
+   "date": "2026-11-26",
+   "end_date": "2027-01-14",
+   "time": "5:30 pm",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-23",
+   "category": null,
+   "id": "a82a6df66f05",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -462,6 +474,19 @@
    "first_seen": "2026-09-09"
   },
   {
+   "source": "hawkswell",
+   "venue": "Hawk's Well Theatre",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "[ – Musicals – ] – [ – ]",
+   "date": "2027-01-05",
+   "end_date": "2027-01-10",
+   "url": "/events?type=musicals",
+   "category": "]",
+   "id": "8ededecfcb76",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -503,6 +528,19 @@
    "first_seen": "2026-11-25"
   },
   {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Illuminations – Open Mic Poetry",
+   "date": "2027-01-07",
+   "time": "8:00 pm",
+   "url": "https://www.themodel.ie/?event=illuminations&event_date=2027-01-07",
+   "category": null,
+   "id": "b5e64994a09f",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "strule",
    "venue": "Strule Arts Centre",
    "town": "Omagh",
@@ -540,6 +578,19 @@
    "category": "Music",
    "id": "0b937edb08a4",
    "first_seen": "2026-10-18"
+  },
+  {
+   "source": "hawkswell",
+   "venue": "Hawk's Well Theatre",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "[ – Cinema – ] – [ – ]",
+   "date": "2027-01-09",
+   "end_date": "2027-01-10",
+   "url": "/events?type=cinema",
+   "category": "]",
+   "id": "fb3630d558a3",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "strule",
@@ -581,6 +632,19 @@
    "first_seen": "2026-10-06"
   },
   {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Informal Music Afternoon in January",
+   "date": "2027-01-10",
+   "time": "1:00 pm",
+   "url": "https://www.themodel.ie/?event=ima-jan27&event_date=2027-01-10",
+   "category": null,
+   "id": "edb1e21efde3",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -620,6 +684,33 @@
    ],
    "id": "f7411f663649",
    "first_seen": "2026-12-17"
+  },
+  {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "School Film Screening: The Dinner – ES Senior",
+   "date": "2027-01-14",
+   "time": "11:00 am",
+   "url": "https://www.themodel.ie/?event=secondary-school-film-programme-2026-27&event_date=2027-01-14",
+   "category": null,
+   "id": "77730484a993",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Secondary School Film Programme 2026/27",
+   "date": "2027-01-14",
+   "end_date": "2027-03-11",
+   "time": "11:00 am",
+   "url": "https://www.themodel.ie/?event=secondary-school-film-programme-2026-27&event_date=2027-01-14",
+   "category": null,
+   "id": "fd00d7249b08",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "strule",
@@ -712,6 +803,19 @@
    "first_seen": "2026-12-22"
   },
   {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Con Brio presents: Sharon Carty, Finghin Collins & Robin Michael",
+   "date": "2027-01-17",
+   "time": "3:00 pm",
+   "url": "/?event=con-brio-26-27&event_date=2027-01-17",
+   "category": null,
+   "id": "2b4df3facb81",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "eventbrite_donegal",
    "venue": "Atlantic Apartotel",
    "town": "Bundoran",
@@ -778,6 +882,19 @@
    "category": "Film",
    "id": "dde229592c26",
    "first_seen": "2026-12-15"
+  },
+  {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "School Film Screening: Circusboy – DE Junior",
+   "date": "2027-01-21",
+   "time": "11:00 am",
+   "url": "https://www.themodel.ie/?event=secondary-school-film-programme-2026-27&event_date=2027-01-21",
+   "category": "Kids/Family",
+   "id": "87766c0402d3",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "ardhowen",
@@ -894,6 +1011,22 @@
    "first_seen": "2026-11-06"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Lunchtime Show with Méabh McKenna",
+   "date": "2027-01-26",
+   "time": "1:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-lunchtime-show-with-meabh-mckenna/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "fe71b4700c46",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -959,6 +1092,22 @@
    "first_seen": "2026-12-11"
   },
   {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: In Tune with Tradition with Tara Connaghan",
+   "date": "2027-01-28",
+   "time": "1:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-in-tune-with-tradition-with-tara-connaghan/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "fb825f33532a",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "strule",
    "venue": "Strule Arts Centre",
    "town": "Omagh",
@@ -1009,6 +1158,22 @@
    "category": "Music/Comedy",
    "id": "2d4c518da088",
    "first_seen": "2026-08-18"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Clann Mhic Ruairí + Branwen",
+   "date": "2027-01-29",
+   "time": "9:00 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-clann-mhic-ruairi-branwen/",
+   "category": "Trad Week",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "8953d247927a",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "rcc",
@@ -1113,9 +1278,6 @@
    "time": "12:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-fiddlers-in-east-donegal-by-martin-mcginley/",
    "category": "Trad Week",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "2c11cfdeaf72",
    "first_seen": "2026-12-12"
   },
@@ -1169,6 +1331,18 @@
    "category": "Music",
    "id": "ca8ec25df875",
    "first_seen": "2026-09-30"
+  },
+  {
+   "source": "thedock",
+   "venue": "The Dock",
+   "town": "Carrick-on-Shannon",
+   "county": "Leitrim",
+   "title": "Leitrim Holy Wells – with Alva Mac Gowan and Lauren Heron",
+   "date": "2027-01-30",
+   "url": "https://www.thedock.ie/whats-on/leitrim-community-holy-wells-project",
+   "category": "Spoken Word",
+   "id": "a158b0c26322",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "thedock",
@@ -1372,9 +1546,6 @@
    "time": "1:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-pop-up-gaeltacht/",
    "category": "Trad Week",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "c04dda6e0ca4",
    "first_seen": "2026-12-12"
   },
@@ -1388,9 +1559,6 @@
    "time": "2:00 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-try-an-instrument-with-ceol-na-coille/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "d8f3e3beb74b",
    "first_seen": "2026-12-12"
   },
@@ -1404,9 +1572,6 @@
    "time": "1:30 pm",
    "url": "https://regionalculturalcentre.com/events/trad-week-tura-artura-family-sean-nos-dancing/",
    "category": "Workshop",
-   "merged_from": [
-    "rcc"
-   ],
    "id": "edd4adf622d5",
    "first_seen": "2026-12-12"
   },
@@ -1527,6 +1692,32 @@
    "category": "Music",
    "id": "c06abc7a6b23",
    "first_seen": "2026-08-20"
+  },
+  {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Bump & Baby",
+   "date": "2027-02-05",
+   "time": "10:00 am",
+   "url": "https://www.themodel.ie/?event=baby-and-bump&event_date=2027-02-05",
+   "category": null,
+   "id": "72f5c2c85bc6",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Con Brio presents: Cahal Masterson",
+   "date": "2027-02-05",
+   "time": "7:30 pm",
+   "url": "/?event=con-brio-26-27&event_date=2027-02-05",
+   "category": null,
+   "id": "5d7a80ca92dc",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "an_grianan",
@@ -1684,6 +1875,19 @@
    "category": "Music",
    "id": "fda02f16ad04",
    "first_seen": "2026-11-21"
+  },
+  {
+   "source": "themodel",
+   "venue": "The Model",
+   "town": "Sligo",
+   "county": "Sligo",
+   "title": "Exhibition Opening | Jack B. Yeats; A Western Imaginary",
+   "date": "2027-02-12",
+   "time": "Open all day",
+   "url": "https://www.themodel.ie/?exhibition=jack-b-yeats-a-western-imaginary&event_date=2027-02-12",
+   "category": null,
+   "id": "ac7fb6caef3f",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "an_grianan",
@@ -2456,6 +2660,19 @@
    "first_seen": "2026-12-08"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Conal Gallan : OVER & OUT",
+   "date": "2027-03-18",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/conal-gallan-over-out/",
+   "category": "Comedy",
+   "id": "c7d2279e692a",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -2660,6 +2877,7 @@
    "time": "8:00pm",
    "url": "https://ardhowen.com/show/give-my-head-peace-live/",
    "category": "Comedy",
+   "sold_out": true,
    "id": "b8fe9b428ca9",
    "first_seen": "2026-09-04"
   },
@@ -2727,18 +2945,6 @@
    "category": "Musical",
    "id": "c346dcdbdca1",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "thedock",
-   "venue": "The Dock",
-   "town": "Carrick-on-Shannon",
-   "county": "Leitrim",
-   "title": "TRY! – Classic Cinema",
-   "date": "2027-04-07",
-   "url": "https://www.thedock.ie/whats-on/try",
-   "category": "Film",
-   "id": "fd61de056d11",
-   "first_seen": "2026-12-04"
   },
   {
    "source": "ardhowen",
@@ -3458,7 +3664,7 @@
    "venue": "Regional Cultural Centre",
    "town": "Letterkenny",
    "county": "Donegal",
-   "title": "RCC Music: Jasper Høiby’s 3Elements (Music Network)",
+   "title": "RCC Music: Jasper Høiby’s 3Elements",
    "date": "2027-06-26",
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-music-jasper-hoibys-3elements-music-network/",
@@ -3466,8 +3672,8 @@
    "merged_from": [
     "rcc"
    ],
-   "id": "39003629114c",
-   "first_seen": "2026-12-19"
+   "id": "684ff01c3737",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "an_grianan",
@@ -4409,6 +4615,22 @@
    "category": null,
    "id": "f682c107fd63",
    "first_seen": "2026-11-23"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "RCC Music: Carter Johnson",
+   "date": "2027-11-18",
+   "time": "8:00 pm",
+   "url": "https://regionalculturalcentre.com/events/rcc-music-carter-johnson-music-network/",
+   "category": "Music",
+   "merged_from": [
+    "rcc"
+   ],
+   "id": "28cececde2d6",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "eventbrite_donegal",
