@@ -1121,7 +1121,13 @@ def parse_hawkswell_listing(soup, source):
                 text_parts.append(line)
         if not date_line or not text_parts:
             return
-        start, end, time_text = parse_hawkswell_date_line(date_line)
+        try:
+            start, end, time_text = parse_hawkswell_date_line(date_line)
+        except Exception as exc:
+            # one odd date line must not lose the whole programme
+            print(f"  Hawk's Well: skipped a line I couldn't read "
+                  f"({date_line!r}): {exc}")
+            return
         if not start:
             return
         title = " – ".join(text_parts)
@@ -1465,9 +1471,16 @@ def parse_strule(soup, source):
     return events
 
 
-THEMODEL_DATE_RE = re.compile(
+# The site has used two date styles: "Nov 26, 2026 - Jan 14, 2027" and
+# (since late 2026) "Thu. 26 Nov. 2026 - Thu. 14 Jan. 2027". Both are
+# normalised to (month word, day, year) groups.
+THEMODEL_DATE_RE_OLD = re.compile(
     r"([A-Za-z]{3,9})\s+(\d{1,2}),\s+(\d{4})"
     r"(?:\s*[-–—]\s*([A-Za-z]{3,9})\s+(\d{1,2}),\s+(\d{4}))?")
+THEMODEL_DATE_RE_NEW = re.compile(
+    r"(\d{1,2})\s+([A-Za-z]{3,9})\.?\s+(\d{4})"
+    r"(?:\s*[-–—]\s*(?:[A-Za-z]{3,9}\.?,?\s+)?"
+    r"(\d{1,2})\s+([A-Za-z]{3,9})\s*\.?\s*(\d{4}))?")
 THEMODEL_TIME_RE = re.compile(r"\d{1,2}:\d{2}\s*[ap]m", re.I)
 THEMODEL_MAX_SPAN_DAYS = 90
 
@@ -1478,10 +1491,14 @@ def parse_themodel_date(text):
     if not time_text and re.search(r"open all day", text, re.I):
         time_text = "Open all day"
 
-    m = THEMODEL_DATE_RE.search(text)
-    if not m:
-        return None, None, time_text
-    mon1, d1, y1, mon2, d2, y2 = m.groups()
+    m = THEMODEL_DATE_RE_NEW.search(text)
+    if m:
+        d1, mon1, y1, d2, mon2, y2 = m.groups()
+    else:
+        m = THEMODEL_DATE_RE_OLD.search(text)
+        if not m:
+            return None, None, time_text
+        mon1, d1, y1, mon2, d2, y2 = m.groups()
     mon1n = MONTHS.get(mon1.lower()[:3])
     if not mon1n:
         return None, None, time_text
@@ -1511,9 +1528,12 @@ def parse_themodel(soup, source):
         if not (title_tag and meta_tag):
             continue
         href = title_tag.get("href")
-        if not href or href in seen_urls:
+        # different events can share one page URL (a film programme and
+        # its individual screenings), so de-duplicate on URL + title
+        key = (href, clean(title_tag.get_text()))
+        if not href or key in seen_urls:
             continue
-        seen_urls.add(href)
+        seen_urls.add(key)
         start, end, time_text = parse_themodel_date(clean(meta_tag.get_text(" ")))
         if not start:
             continue
@@ -1679,7 +1699,7 @@ SOURCES = [
      "county": "Fermanagh", "url": "https://ardhowen.com/whats-on/shows/",
      "parser": parse_strule},
     {"name": "themodel", "venue": "The Model", "town": "Sligo",
-     "county": "Sligo", "url": "https://www.themodel.ie/whats-on/",
+     "county": "Sligo", "url": "https://www.themodel.ie/whats-on-temp/",
      "parser": parse_themodel},
     {"name": "playhouse", "venue": "The Playhouse", "town": "Derry",
      "county": "Derry", "url": "https://www.derryplayhouse.co.uk/events",
