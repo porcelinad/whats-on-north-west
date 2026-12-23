@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:37Z",
+ "generated_at": "2026-12-23T05:52Z",
  "failed_sources": [
   "Abbey Arts Centre",
   "Hawk's Well Theatre",
@@ -18,33 +18,33 @@
   "craftmonth_tyrone": "2026-12-20T04:51Z",
   "craftmonth_fermanagh": "2026-12-20T04:51Z",
   "heritageweek": "2026-12-22T06:37Z",
-  "allingham": "2026-12-20T04:51Z",
+  "allingham": "2026-12-23T05:52Z",
   "fomhair": "2026-12-22T06:37Z"
  },
  "consecutive_failures": {
-  "an_grianan": 0,
-  "rcc": 0,
-  "balor": 0,
-  "abbey": 15,
+  "an_grianan": 1,
+  "rcc": 1,
+  "balor": 1,
+  "abbey": 16,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
   "nervecentre": 0,
-  "hawkswell": 48,
+  "hawkswell": 49,
   "eaf": 0,
-  "craftmonth_donegal": 0,
-  "craftmonth_derry": 0,
-  "craftmonth_derry_city": 0,
-  "craftmonth_leitrim": 0,
-  "craftmonth_sligo": 0,
-  "craftmonth_tyrone": 0,
-  "craftmonth_fermanagh": 0,
+  "craftmonth_donegal": 1,
+  "craftmonth_derry": 1,
+  "craftmonth_derry_city": 1,
+  "craftmonth_leitrim": 1,
+  "craftmonth_sligo": 1,
+  "craftmonth_tyrone": 1,
+  "craftmonth_fermanagh": 1,
   "heritageweek": 0,
-  "thedock": 0,
+  "thedock": 1,
   "strule": 0,
   "ardhowen": 0,
-  "themodel": 85,
-  "playhouse": 0,
+  "themodel": 86,
+  "playhouse": 1,
   "allingham": 0,
   "fomhair": 0
  },
@@ -370,32 +370,6 @@
    "category": null,
    "id": "6e1c1895f07f",
    "first_seen": "2026-11-03"
-  },
-  {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "It’s a Wonderful Life",
-   "date": "2026-12-22",
-   "time": "6:00 pm",
-   "url": "https://regionalculturalcentre.com/events/its-a-wonderful-life/",
-   "category": "Film",
-   "id": "78a6caf75588",
-   "first_seen": "2026-11-14"
-  },
-  {
-   "source": "strule",
-   "venue": "Strule Arts Centre",
-   "town": "Omagh",
-   "county": "Tyrone",
-   "title": "Beauty & The Beast Jrs presented by Hazel Wand Theatre School",
-   "date": "2026-12-22",
-   "url": "https://struleartscentre.co.uk/show/beauty-the-beast-jrs-presented-by-hazel-wand-theatre-school/",
-   "category": "Musical",
-   "sold_out": true,
-   "id": "13ddc173e3cd",
-   "first_seen": "2026-11-04"
   },
   {
    "source": "st_columbs",
@@ -985,6 +959,19 @@
    "first_seen": "2026-12-11"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Heritage Bites: The Songs of Kennedy – Exhibition Guided Talk",
+   "date": "2027-01-28",
+   "time": "2:00pm",
+   "url": "https://struleartscentre.co.uk/show/heritage-bites-the-songs-of-kennedy-exhibition-guided-talk/",
+   "category": "Spoken Word",
+   "id": "d0d1f97cf16d",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -1559,6 +1546,32 @@
    "venue": "Strule Arts Centre",
    "town": "Omagh",
    "county": "Tyrone",
+   "title": "Session 1 – Marie Jones in conversation with David Grant – presented by Omagh Literary F...",
+   "date": "2027-02-06",
+   "time": "11:00am",
+   "url": "https://struleartscentre.co.uk/show/session-1-marie-jones-in-conversation-with-david-grant-presented-by-omagh-literary-festival/",
+   "category": "Spoken Word",
+   "id": "036c584b5eec",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Session 2 – Ian McElhinney in conversation with David Grant – presented by Omagh Literar...",
+   "date": "2027-02-06",
+   "time": "2:00pm",
+   "url": "https://struleartscentre.co.uk/show/session-2-ian-mcelhinney-in-conversation-with-david-grant-presented-by-omagh-literary-festival/",
+   "category": "Spoken Word",
+   "id": "c0361f46c5c9",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
    "title": "The Tumbling Paddies Theatre Tour",
    "date": "2027-02-06",
    "time": "8:00pm",
@@ -2000,6 +2013,19 @@
    "first_seen": "2026-08-20"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "The Wind Beneath The Stones",
+   "date": "2027-02-25",
+   "time": "7:00pm",
+   "url": "https://struleartscentre.co.uk/show/the-wind-beneath-the-stones/",
+   "category": "Spoken Word",
+   "id": "5b64d8dbdb00",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "an_grianan",
    "venue": "An Grianán Theatre",
    "town": "Letterkenny",
@@ -2207,6 +2233,19 @@
    "category": "Comedy",
    "id": "6df52c9ce069",
    "first_seen": "2026-10-16"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Threads of History: Celebrating IWD, Fashion & Heritage",
+   "date": "2027-03-05",
+   "time": "1:30pm",
+   "url": "https://struleartscentre.co.uk/show/threads-of-history-celebrating-iwd-fashion-heritage/",
+   "category": "Spoken Word",
+   "id": "a909eb753c54",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "strule",
@@ -3091,6 +3130,19 @@
    "first_seen": "2026-12-05"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "The Boondocks",
+   "date": "2027-05-07",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/the-boondocks/",
+   "category": "Music",
+   "id": "422d1d824b1c",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -3180,6 +3232,19 @@
    "first_seen": "2026-11-26"
   },
   {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Vaimpír: Bram Stoker & the Irish Roots of Dracula",
+   "date": "2027-05-15",
+   "time": "7:30pm",
+   "url": "https://struleartscentre.co.uk/show/vaimpir-bram-stoker-the-irish-roots-of-dracula/",
+   "category": "Spoken Word",
+   "id": "5cd556869569",
+   "first_seen": "2026-12-23"
+  },
+  {
    "source": "ardhowen",
    "venue": "Ardhowen Theatre",
    "town": "Enniskillen",
@@ -3231,6 +3296,19 @@
    "category": "Variety",
    "id": "20e498acb28c",
    "first_seen": "2026-08-01"
+  },
+  {
+   "source": "strule",
+   "venue": "Strule Arts Centre",
+   "town": "Omagh",
+   "county": "Tyrone",
+   "title": "Kimmie and Gabriel Rhodes",
+   "date": "2027-05-26",
+   "time": "8:00pm",
+   "url": "https://struleartscentre.co.uk/show/kimmie-and-gabe-rhodes/",
+   "category": "Music",
+   "id": "06b178731138",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "an_grianan",
@@ -3529,13 +3607,13 @@
    "venue": "Strule Arts Centre",
    "town": "Omagh",
    "county": "Tyrone",
-   "title": "Onoir 2027",
+   "title": "Onóir Live in Concert",
    "date": "2027-09-09",
    "time": "8:00pm",
    "url": "https://struleartscentre.co.uk/show/onoir-2027/",
    "category": "Music",
-   "id": "52f5562e32f0",
-   "first_seen": "2026-12-20"
+   "id": "e5f1e4eb4bd6",
+   "first_seen": "2026-12-23"
   },
   {
    "source": "an_grianan",
