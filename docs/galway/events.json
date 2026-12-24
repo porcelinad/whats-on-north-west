@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:34Z",
+ "generated_at": "2026-12-24T06:44Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 20,
-  "monroes": 10,
+  "tht": 21,
+  "monroes": 11,
   "roisindubh": 0,
-  "gfs": 16,
+  "gfs": 17,
   "gac": 0,
-  "mick_lally": 1,
+  "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 67
+  "galway_city_museum": 68
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -40,45 +40,6 @@
    "category": "Exhibition",
    "id": "f5817655fc8e",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "2 Toke Pass",
-   "date": "2026-12-23",
-   "time": "Doors 8pm",
-   "url": "https://monroes.ie/products/2-toke-pass",
-   "category": "Music",
-   "id": "0aef757e45b2",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Dirty Circus",
-   "date": "2026-12-23",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/the-dirty-circus-2026-12-23-200000-81881",
-   "category": "Comedy",
-   "id": "b1f0d3a01243",
-   "first_seen": "2026-11-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh (Top Bar)",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Powerhaus",
-   "date": "2026-12-23",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/powerhaus-2026-12-23-230000-81119",
-   "category": "Music",
-   "id": "fed6aadc0879",
-   "first_seen": "2026-12-15"
   },
   {
    "source": "roisindubh",
@@ -197,6 +158,19 @@
    "category": "Music",
    "id": "d6acbabaf118",
    "first_seen": "2026-11-12"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "AK40 KEVIN + Special Guests",
+   "date": "2026-12-30",
+   "time": "10pm",
+   "url": "https://roisindubh.net/listings/ak40-kevin-special-guests-2026-12-30-220000-81992",
+   "category": "Music",
+   "id": "75307c0dc000",
+   "first_seen": "2026-12-24"
   },
   {
    "source": "monroes",
