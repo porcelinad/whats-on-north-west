@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:42Z",
+ "generated_at": "2026-12-24T05:56Z",
  "failed_sources": [
   "Abbey Arts Centre"
  ],
@@ -23,7 +23,7 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 17,
+  "abbey": 18,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
@@ -365,35 +365,10 @@
    "date": "2026-11-26",
    "end_date": "2027-01-14",
    "time": "5:30 pm",
-   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-23",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-24",
    "category": null,
    "id": "a82a6df66f05",
    "first_seen": "2026-12-23"
-  },
-  {
-   "source": "playhouse",
-   "venue": "The Playhouse",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "The Big Staff Do",
-   "date": "2026-12-12",
-   "end_date": "2026-12-23",
-   "url": "https://www.derryplayhouse.co.uk/event/the-big-staff-do",
-   "category": null,
-   "id": "6e1c1895f07f",
-   "first_seen": "2026-11-03"
-  },
-  {
-   "source": "st_columbs",
-   "venue": "St Columb's Hall",
-   "town": "Derry",
-   "county": "Derry",
-   "title": "Christmas Classics by Tim Burton",
-   "date": "2026-12-23",
-   "url": "https://www.saintcolumbshall.com/whatson/christmas-classics-by-tim-burton/",
-   "category": null,
-   "id": "e1a1198104af",
-   "first_seen": "2026-11-12"
   },
   {
    "source": "an_grianan",
@@ -1622,10 +1597,10 @@
    "date": "2027-02-04",
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-cinema-josephine/",
-   "category": "Film",
    "merged_from": [
     "rcc"
    ],
+   "category": null,
    "id": "8f0de79b8c8d",
    "first_seen": "2026-12-19"
   },
@@ -2630,6 +2605,7 @@
    "url": "https://angrianan.com/event/imelda-may-raised-on-songs-and-stories-the-lock-in/",
    "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873668301",
    "category": "Music",
+   "sold_out": true,
    "id": "b1e982d8dc73",
    "first_seen": "2026-10-23"
   },
@@ -3332,6 +3308,7 @@
    "date": "2027-05-06",
    "url": "https://angrianan.com/event/tommy-tiernan-2027/",
    "category": "Comedy",
+   "sold_out": true,
    "id": "d0dbe52d785d",
    "first_seen": "2026-12-05"
   },
