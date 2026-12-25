@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:44Z",
+ "generated_at": "2026-12-25T06:59Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 21,
-  "monroes": 11,
+  "tht": 22,
+  "monroes": 12,
   "roisindubh": 0,
-  "gfs": 17,
+  "gfs": 18,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 68
+  "galway_city_museum": 69
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
