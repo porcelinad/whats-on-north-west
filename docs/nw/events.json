@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T05:56Z",
+ "generated_at": "2026-12-25T05:52Z",
  "failed_sources": [
   "Abbey Arts Centre"
  ],
@@ -15,15 +15,15 @@
   "craftmonth_sligo": "2026-12-23T15:42Z",
   "craftmonth_tyrone": "2026-12-23T15:42Z",
   "craftmonth_fermanagh": "2026-12-23T15:42Z",
-  "heritageweek": "2026-12-22T06:37Z",
+  "heritageweek": "2026-12-25T05:52Z",
   "allingham": "2026-12-23T05:52Z",
-  "fomhair": "2026-12-22T06:37Z"
+  "fomhair": "2026-12-25T05:52Z"
  },
  "consecutive_failures": {
-  "an_grianan": 0,
-  "rcc": 0,
-  "balor": 0,
-  "abbey": 18,
+  "an_grianan": 1,
+  "rcc": 1,
+  "balor": 1,
+  "abbey": 19,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
@@ -38,7 +38,7 @@
   "craftmonth_tyrone": 0,
   "craftmonth_fermanagh": 0,
   "heritageweek": 0,
-  "thedock": 0,
+  "thedock": 1,
   "strule": 0,
   "ardhowen": 0,
   "themodel": 0,
@@ -365,7 +365,7 @@
    "date": "2026-11-26",
    "end_date": "2027-01-14",
    "time": "5:30 pm",
-   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-24",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-25",
    "category": null,
    "id": "a82a6df66f05",
    "first_seen": "2026-12-23"
@@ -4765,6 +4765,19 @@
    "category": null,
    "id": "050825be44be",
    "first_seen": "2026-12-21"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Villa Rose Hotel",
+   "town": "Stranorlar",
+   "county": "Donegal",
+   "title": "Christmas Candlelight Variety Spectacular",
+   "date": "2027-12-17",
+   "time": "19:30",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/christmas-candlelight-variety-spectacular/",
+   "category": null,
+   "id": "9175c39591b9",
+   "first_seen": "2026-12-25"
   }
  ]
 }
