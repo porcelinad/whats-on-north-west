@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:52Z",
+ "generated_at": "2026-12-26T05:44Z",
  "failed_sources": [
   "Abbey Arts Centre"
  ],
@@ -7,23 +7,23 @@
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-12-20T04:51Z",
-  "hawkswell": "2026-12-23T15:42Z",
-  "craftmonth_donegal": "2026-12-23T15:42Z",
-  "craftmonth_derry": "2026-12-23T15:42Z",
-  "craftmonth_derry_city": "2026-12-23T15:42Z",
-  "craftmonth_leitrim": "2026-12-23T15:42Z",
-  "craftmonth_sligo": "2026-12-23T15:42Z",
-  "craftmonth_tyrone": "2026-12-23T15:42Z",
-  "craftmonth_fermanagh": "2026-12-23T15:42Z",
+  "hawkswell": "2026-12-26T05:44Z",
+  "craftmonth_donegal": "2026-12-26T05:44Z",
+  "craftmonth_derry": "2026-12-26T05:44Z",
+  "craftmonth_derry_city": "2026-12-26T05:44Z",
+  "craftmonth_leitrim": "2026-12-26T05:44Z",
+  "craftmonth_sligo": "2026-12-26T05:44Z",
+  "craftmonth_tyrone": "2026-12-26T05:44Z",
+  "craftmonth_fermanagh": "2026-12-26T05:44Z",
   "heritageweek": "2026-12-25T05:52Z",
-  "allingham": "2026-12-23T05:52Z",
+  "allingham": "2026-12-26T05:44Z",
   "fomhair": "2026-12-25T05:52Z"
  },
  "consecutive_failures": {
-  "an_grianan": 1,
-  "rcc": 1,
-  "balor": 1,
-  "abbey": 19,
+  "an_grianan": 0,
+  "rcc": 0,
+  "balor": 0,
+  "abbey": 20,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
@@ -38,7 +38,7 @@
   "craftmonth_tyrone": 0,
   "craftmonth_fermanagh": 0,
   "heritageweek": 0,
-  "thedock": 1,
+  "thedock": 0,
   "strule": 0,
   "ardhowen": 0,
   "themodel": 0,
@@ -365,7 +365,7 @@
    "date": "2026-11-26",
    "end_date": "2027-01-14",
    "time": "5:30 pm",
-   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-25",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-26",
    "category": null,
    "id": "a82a6df66f05",
    "first_seen": "2026-12-23"
@@ -498,7 +498,7 @@
    "date": "2027-01-07",
    "time": "7:00 pm",
    "url": "https://regionalculturalcentre.com/events/portrait-painting-with-daniel-nelis/",
-   "category": "Workshop",
+   "category": "Literature",
    "id": "8b7b6323bcdb",
    "first_seen": "2026-11-25"
   },
@@ -1597,10 +1597,10 @@
    "date": "2027-02-04",
    "time": "8:00 pm",
    "url": "https://regionalculturalcentre.com/events/rcc-cinema-josephine/",
+   "category": "Film",
    "merged_from": [
     "rcc"
    ],
-   "category": null,
    "id": "8f0de79b8c8d",
    "first_seen": "2026-12-19"
   },
@@ -2985,6 +2985,7 @@
    "time": "7:30pm",
    "url": "https://ardhowen.com/show/andrew-ryan-honest-capacity/",
    "category": "Comedy",
+   "sold_out": true,
    "id": "c85948718fa2",
    "first_seen": "2026-08-01"
   },
