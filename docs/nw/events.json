@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-26T05:44Z",
+ "generated_at": "2026-12-27T05:35Z",
  "failed_sources": [
   "Abbey Arts Centre"
  ],
  "source_last_run": {
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
-  "eaf": "2026-12-20T04:51Z",
+  "eaf": "2026-12-27T05:35Z",
   "hawkswell": "2026-12-26T05:44Z",
   "craftmonth_donegal": "2026-12-26T05:44Z",
   "craftmonth_derry": "2026-12-26T05:44Z",
@@ -23,7 +23,7 @@
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 20,
+  "abbey": 21,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
@@ -365,7 +365,7 @@
    "date": "2026-11-26",
    "end_date": "2027-01-14",
    "time": "5:30 pm",
-   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-26",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-27",
    "category": null,
    "id": "a82a6df66f05",
    "first_seen": "2026-12-23"
@@ -498,7 +498,7 @@
    "date": "2027-01-07",
    "time": "7:00 pm",
    "url": "https://regionalculturalcentre.com/events/portrait-painting-with-daniel-nelis/",
-   "category": "Literature",
+   "category": "Workshop",
    "id": "8b7b6323bcdb",
    "first_seen": "2026-11-25"
   },
@@ -4779,6 +4779,58 @@
    "category": null,
    "id": "9175c39591b9",
    "first_seen": "2026-12-25"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Roe Valley Arts and Cultural Centre",
+   "town": "Limavady",
+   "county": "Derry",
+   "title": "Fused Glass Christmas Decorations for 7-11yrs",
+   "date": "2027-12-19",
+   "time": "11:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/fused-glass-christmas-decorations-for-7-11yrs/",
+   "category": "Kids/Family",
+   "id": "6b95b2fde363",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Roe Valley Arts and Cultural Centre",
+   "town": "Limavady",
+   "county": "Derry",
+   "title": "The Polar Express",
+   "date": "2027-12-19",
+   "time": "13:30",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/the-polar-express/",
+   "category": null,
+   "id": "d7239e9a4954",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "The Great Northern Hotel",
+   "town": "Bundoran",
+   "county": "Donegal",
+   "title": "Onoir Live - Great Northern Hotel, Bundoran",
+   "date": "2027-12-19",
+   "time": "20:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/onoir-live-great-northern-hotel-bundoran/",
+   "category": null,
+   "id": "4c3cf4d6f4d8",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "The Social",
+   "town": "Gweedore",
+   "county": "Donegal",
+   "title": "Mamma Mia - The Live Experience. The Social, Gweedore Donegal",
+   "date": "2027-12-19",
+   "time": "18:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/mamma-mia-the-live-experience-the-social-gweedore-donegal/",
+   "category": null,
+   "id": "ecb28c2d1e97",
+   "first_seen": "2026-12-27"
   }
  ]
 }
