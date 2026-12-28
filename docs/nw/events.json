@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:35Z",
+ "generated_at": "2026-12-28T06:11Z",
  "failed_sources": [
   "Abbey Arts Centre"
  ],
@@ -15,15 +15,15 @@
   "craftmonth_sligo": "2026-12-26T05:44Z",
   "craftmonth_tyrone": "2026-12-26T05:44Z",
   "craftmonth_fermanagh": "2026-12-26T05:44Z",
-  "heritageweek": "2026-12-25T05:52Z",
+  "heritageweek": "2026-12-28T06:11Z",
   "allingham": "2026-12-26T05:44Z",
-  "fomhair": "2026-12-25T05:52Z"
+  "fomhair": "2026-12-28T06:11Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 21,
+  "abbey": 22,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
@@ -365,23 +365,10 @@
    "date": "2026-11-26",
    "end_date": "2027-01-14",
    "time": "5:30 pm",
-   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-27",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-28",
    "category": null,
    "id": "a82a6df66f05",
    "first_seen": "2026-12-23"
-  },
-  {
-   "source": "an_grianan",
-   "venue": "An Grianán Theatre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Nashville Live",
-   "date": "2026-12-27",
-   "url": "https://angrianan.com/event/nashville-live/",
-   "booking_url": "https://angrianan.ticketsolve.com/ticketbooth/shows/873662458/events/128646177/seats?zone=Default",
-   "category": "Music",
-   "id": "a90e69a26b84",
-   "first_seen": "2026-07-14"
   },
   {
    "source": "strule",
@@ -1435,19 +1422,6 @@
    "first_seen": "2026-12-11"
   },
   {
-   "source": "rcc",
-   "venue": "Regional Cultural Centre",
-   "town": "Letterkenny",
-   "county": "Donegal",
-   "title": "Trad Week: Niall de Búrca: Family Storytelling",
-   "date": "2027-01-31",
-   "time": "12:30 pm",
-   "url": "https://regionalculturalcentre.com/events/trad-week-niall-de-burca-family-storytelling/",
-   "category": "Trad Week",
-   "id": "3906c7035ad7",
-   "first_seen": "2026-12-11"
-  },
-  {
    "source": "playhouse",
    "venue": "The Playhouse",
    "town": "Derry",
@@ -1510,6 +1484,19 @@
    ],
    "id": "18fc9c3b00dc",
    "first_seen": "2026-12-12"
+  },
+  {
+   "source": "rcc",
+   "venue": "Regional Cultural Centre",
+   "town": "Letterkenny",
+   "county": "Donegal",
+   "title": "Trad Week: Niall de Búrca: Family Storytelling",
+   "date": "2027-02-01",
+   "time": "12:30 pm",
+   "url": "https://regionalculturalcentre.com/events/trad-week-niall-de-burca-family-storytelling/",
+   "category": "Trad Week",
+   "id": "667b518aee43",
+   "first_seen": "2026-12-28"
   },
   {
    "source": "rcc",
