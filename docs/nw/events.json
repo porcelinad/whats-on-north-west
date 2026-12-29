@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:11Z",
+ "generated_at": "2026-12-29T06:58Z",
  "failed_sources": [
   "Abbey Arts Centre"
  ],
@@ -7,23 +7,23 @@
   "eventbrite_csv_hash": "9c0553cea73a",
   "eventbrite_csv_since": "2026-10-04T18:13Z",
   "eaf": "2026-12-27T05:35Z",
-  "hawkswell": "2026-12-26T05:44Z",
-  "craftmonth_donegal": "2026-12-26T05:44Z",
-  "craftmonth_derry": "2026-12-26T05:44Z",
-  "craftmonth_derry_city": "2026-12-26T05:44Z",
-  "craftmonth_leitrim": "2026-12-26T05:44Z",
-  "craftmonth_sligo": "2026-12-26T05:44Z",
-  "craftmonth_tyrone": "2026-12-26T05:44Z",
-  "craftmonth_fermanagh": "2026-12-26T05:44Z",
+  "hawkswell": "2026-12-29T06:58Z",
+  "craftmonth_donegal": "2026-12-29T06:58Z",
+  "craftmonth_derry": "2026-12-29T06:58Z",
+  "craftmonth_derry_city": "2026-12-29T06:58Z",
+  "craftmonth_leitrim": "2026-12-29T06:58Z",
+  "craftmonth_sligo": "2026-12-29T06:58Z",
+  "craftmonth_tyrone": "2026-12-29T06:58Z",
+  "craftmonth_fermanagh": "2026-12-29T06:58Z",
   "heritageweek": "2026-12-28T06:11Z",
-  "allingham": "2026-12-26T05:44Z",
+  "allingham": "2026-12-29T06:58Z",
   "fomhair": "2026-12-28T06:11Z"
  },
  "consecutive_failures": {
   "an_grianan": 0,
   "rcc": 0,
   "balor": 0,
-  "abbey": 22,
+  "abbey": 23,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
@@ -365,7 +365,7 @@
    "date": "2026-11-26",
    "end_date": "2027-01-14",
    "time": "5:30 pm",
-   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-28",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-29",
    "category": null,
    "id": "a82a6df66f05",
    "first_seen": "2026-12-23"
@@ -4818,6 +4818,19 @@
    "category": null,
    "id": "ecb28c2d1e97",
    "first_seen": "2026-12-27"
+  },
+  {
+   "source": "eventbrite_donegal",
+   "venue": "Roe Valley Arts and Cultural Centre",
+   "town": "Limavady",
+   "county": "Derry",
+   "title": "Northern Skies Studio | A Winter Art Adventure for 7-11yrs",
+   "date": "2027-12-21",
+   "time": "11:00",
+   "url": "https://www.eventbrite.ie/d/ireland--donegal/northern-skies-studio-a-winter-art-adventure-for-7-11yrs/",
+   "category": "Kids/Family",
+   "id": "f35edc26e838",
+   "first_seen": "2026-12-29"
   }
  ]
 }
