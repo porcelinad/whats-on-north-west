@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:26Z",
+ "generated_at": "2026-12-29T07:41Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 25,
-  "monroes": 15,
+  "tht": 26,
+  "monroes": 16,
   "roisindubh": 0,
-  "gfs": 21,
+  "gfs": 22,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 72
+  "galway_city_museum": 73
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -40,32 +40,6 @@
    "category": "Exhibition",
    "id": "f5817655fc8e",
    "first_seen": "2026-11-20"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "The Bogus Pogues",
-   "date": "2026-12-28",
-   "time": "Doors 8pm",
-   "url": "https://monroes.ie/products/the-bogus-pogues",
-   "category": "Music",
-   "id": "aaf713b02583",
-   "first_seen": "2026-11-11"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Róisín Dubh Indie Club with Echo Chamber",
-   "date": "2026-12-28",
-   "time": "9pm",
-   "url": "https://roisindubh.net/listings/r%C3%B3is%C3%ADn-dubh-indie-club-with-echo-chamber-2026-12-28-210000-81954",
-   "category": "Music",
-   "id": "2b75e41f9da9",
-   "first_seen": "2026-12-19"
   },
   {
    "source": "roisindubh",
