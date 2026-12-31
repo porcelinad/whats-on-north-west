@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:09Z",
+ "generated_at": "2026-12-31T06:08Z",
  "failed_sources": [
   "Abbey Arts Centre"
  ],
@@ -15,15 +15,15 @@
   "craftmonth_sligo": "2026-12-29T06:58Z",
   "craftmonth_tyrone": "2026-12-29T06:58Z",
   "craftmonth_fermanagh": "2026-12-29T06:58Z",
-  "heritageweek": "2026-12-28T06:11Z",
+  "heritageweek": "2026-12-31T06:08Z",
   "allingham": "2026-12-29T06:58Z",
-  "fomhair": "2026-12-28T06:11Z"
+  "fomhair": "2026-12-31T06:08Z"
  },
  "consecutive_failures": {
-  "an_grianan": 1,
-  "rcc": 1,
-  "balor": 1,
-  "abbey": 24,
+  "an_grianan": 2,
+  "rcc": 2,
+  "balor": 2,
+  "abbey": 25,
   "eventbrite_donegal": 0,
   "mcgrorys": 0,
   "st_columbs": 0,
@@ -38,7 +38,7 @@
   "craftmonth_tyrone": 0,
   "craftmonth_fermanagh": 0,
   "heritageweek": 0,
-  "thedock": 1,
+  "thedock": 2,
   "strule": 0,
   "ardhowen": 0,
   "themodel": 0,
@@ -365,23 +365,10 @@
    "date": "2026-11-26",
    "end_date": "2027-01-14",
    "time": "5:30 pm",
-   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-30",
+   "url": "https://www.themodel.ie/?event=drawing-sketching-andy-parsons-nov26-jan27&event_date=2026-12-31",
    "category": null,
    "id": "a82a6df66f05",
    "first_seen": "2026-12-23"
-  },
-  {
-   "source": "ardhowen",
-   "venue": "Ardhowen Theatre",
-   "town": "Enniskillen",
-   "county": "Fermanagh",
-   "title": "A Christmas Country with the Stars",
-   "date": "2026-12-30",
-   "time": "8:00pm",
-   "url": "https://ardhowen.com/show/a-christmas-country-with-the-stars/",
-   "category": "Music",
-   "id": "d6eccabf72a5",
-   "first_seen": "2026-08-01"
   },
   {
    "source": "mcgrorys",
