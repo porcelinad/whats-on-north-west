@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:19Z",
+ "generated_at": "2026-12-31T07:24Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 27,
-  "monroes": 17,
+  "tht": 28,
+  "monroes": 18,
   "roisindubh": 0,
-  "gfs": 23,
+  "gfs": 24,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 74
+  "galway_city_museum": 75
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -54,32 +54,6 @@
    "category": "Theatre",
    "id": "b76f320ef222",
    "first_seen": "2026-09-27"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "George Murphy & the Rising Sons",
-   "date": "2026-12-30",
-   "time": "Doors 8pm",
-   "url": "https://monroes.ie/products/george-murphy-the-rising-sons-3",
-   "category": "Music",
-   "id": "d6acbabaf118",
-   "first_seen": "2026-11-12"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "AK40 KEVIN + Special Guests",
-   "date": "2026-12-30",
-   "time": "10pm",
-   "url": "https://roisindubh.net/listings/ak40-kevin-special-guests-2026-12-30-220000-81992",
-   "category": "Music",
-   "id": "75307c0dc000",
-   "first_seen": "2026-12-24"
   },
   {
    "source": "monroes",
