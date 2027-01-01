@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:24Z",
+ "generated_at": "2027-01-01T07:39Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 28,
-  "monroes": 18,
+  "tht": 29,
+  "monroes": 19,
   "roisindubh": 0,
-  "gfs": 24,
+  "gfs": 25,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 75
+  "galway_city_museum": 76
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -54,32 +54,6 @@
    "category": "Theatre",
    "id": "b76f320ef222",
    "first_seen": "2026-09-27"
-  },
-  {
-   "source": "monroes",
-   "venue": "Monroe's Live",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "New Year's Eve with KÍLA",
-   "date": "2026-12-31",
-   "time": "Doors 9pm",
-   "url": "https://monroes.ie/products/new-years-eve-with-kila-26",
-   "category": "Music",
-   "id": "71abbc4c0511",
-   "first_seen": "2026-10-18"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "CLUB GASS – THE ULTIMATE NEW YEAR’S EVE PARTY!",
-   "date": "2026-12-31",
-   "time": "7:30pm",
-   "url": "https://roisindubh.net/listings/club-gass-%E2%80%93-the-ultimate-new-year%E2%80%99s-eve-party%21-2026-12-31-193000-81979",
-   "category": "Music",
-   "id": "bd955b960a7d",
-   "first_seen": "2026-12-15"
   },
   {
    "source": "roisindubh",
@@ -4327,6 +4301,19 @@
    "first_seen": "2026-11-27"
   },
   {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Mack Fleetwood",
+   "date": "2027-12-03",
+   "time": "7:30pm",
+   "url": "https://roisindubh.net/listings/mack-fleetwood-2027-12-03-193000-81584",
+   "category": "Music",
+   "id": "73794f72b340",
+   "first_seen": "2027-01-01"
+  },
+  {
    "source": "leisureland",
    "venue": "Leisureland",
    "town": "Galway City",
@@ -4338,6 +4325,19 @@
    "category": "Music",
    "id": "a0d93bfd2836",
    "first_seen": "2026-12-19"
+  },
+  {
+   "source": "roisindubh",
+   "venue": "Róisín Dubh",
+   "town": "Galway City",
+   "county": "Galway",
+   "title": "Bounce",
+   "date": "2027-12-06",
+   "time": "8pm",
+   "url": "https://roisindubh.net/listings/bounce-2027-12-06-200000-81598",
+   "category": "Music",
+   "id": "3fa4b723a1f3",
+   "first_seen": "2027-01-01"
   },
   {
    "source": "leisureland",
