@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:39Z",
+ "generated_at": "2027-01-02T07:10Z",
  "failed_sources": [
   "Town Hall Theatre",
   "Monroe's Live",
@@ -8,16 +8,16 @@
  ],
  "source_last_run": {},
  "consecutive_failures": {
-  "tht": 29,
-  "monroes": 19,
+  "tht": 30,
+  "monroes": 20,
   "roisindubh": 0,
-  "gfs": 25,
+  "gfs": 26,
   "gac": 0,
   "mick_lally": 0,
   "taibhdhearc": 0,
   "leisureland": 0,
   "musicforgalway": 0,
-  "galway_city_museum": 76
+  "galway_city_museum": 77
  },
  "venue_cache": {
   "https://tht.ie/4891/bothar-na-smaointe": "St. Nicholas Church",
@@ -79,45 +79,6 @@
    "url": "https://roisindubh.net/listings/powerhuas-2027-01-02-230000-81120",
    "category": "Music",
    "id": "266135e9fd91",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "John Conneely Inc.",
-   "date": "2027-01-03",
-   "time": "11:59pm",
-   "url": "https://roisindubh.net/listings/john-conneely-inc.-2027-01-03-235900-80907",
-   "category": "Music",
-   "id": "5b43faabda22",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Open Mic Night",
-   "date": "2027-01-03",
-   "time": "8pm",
-   "url": "https://roisindubh.net/listings/open-mic-night-2027-01-03-200000-81035",
-   "category": "Music",
-   "id": "20770ea0d5e0",
-   "first_seen": "2026-10-04"
-  },
-  {
-   "source": "roisindubh",
-   "venue": "Róisín Dubh",
-   "town": "Galway City",
-   "county": "Galway",
-   "title": "Silent Disco On Tuesdays",
-   "date": "2027-01-05",
-   "time": "11pm",
-   "url": "https://roisindubh.net/listings/silent-disco-on-tuesdays-2027-01-05-200000-81465",
-   "category": "Music",
-   "id": "81998bd9f799",
    "first_seen": "2026-10-04"
   },
   {
